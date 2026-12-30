@@ -1,0 +1,1915 @@
+case_id,activity,timestamp,resource,site
+WO500305,Material Requested,2027-04-06 23:31,planner-S03,S03
+WO500234,Started,2027-04-13 02:09,planner-S03,S03
+WO500152,Completed,2027-03-29 16:53,planner-S10,S10
+WO500285,Planned,2027-03-02 17:27,planner-S01,S01
+WO500217,Material Requested,2027-04-07 18:55,planner-S09,S09
+WO500257,Completed,2027-03-07 00:32,planner-S12,S12
+WO500119,Started,2027-04-11 01:13,planner-S03,S03
+WO500160,Started,2027-03-25 15:14,planner-S09,S09
+WO500182,Material Requested,2027-03-04 01:44,planner-S08,S08
+WO500177,Completed,2027-04-01 08:05,planner-S08,S08
+WO500243,Created,2027-03-02 14:54,planner-S07,S07
+WO500101,Planned,2027-03-24 07:41,planner-S03,S03
+WO500187,Planned,2027-04-10 20:56,planner-S11,S11
+WO500250,Planned,2027-03-14 18:09,planner-S11,S11
+WO500116,Material Requested,2027-03-25 16:45,planner-S02,S02
+WO500308,Created,2027-04-10 10:23,planner-S05,S05
+WO500148,Created,2027-03-13 14:27,planner-S05,S05
+WO500226,Created,2027-03-16 12:05,planner-S02,S02
+WO500294,Material Requested,2027-03-22 01:51,planner-S05,S05
+WO500186,Material Approved,2027-03-11 15:52,planner-S06,S06
+WO500235,Material Approved,2027-04-02 04:26,planner-S03,S03
+WO500281,Material Received,2027-04-03 17:24,planner-S05,S05
+WO500178,Material Received,2027-03-06 00:48,planner-S06,S06
+WO500159,Planned,2027-03-10 16:40,planner-S12,S12
+WO500235,Scheduled,2027-04-03 15:48,planner-S03,S03
+WO500174,Completed,2027-03-12 03:13,planner-S04,S04
+WO500126,Scheduled,2027-04-07 08:14,planner-S06,S06
+WO500230,Created,2027-04-05 13:07,planner-S07,S07
+WO500192,Started,2027-03-07 11:49,planner-S02,S02
+WO500273,Started,2027-04-11 04:17,planner-S08,S08
+WO500260,Scheduled,2027-03-22 11:25,planner-S05,S05
+WO500260,Created,2027-03-17 08:16,planner-S05,S05
+WO500114,Planned,2027-03-09 21:43,planner-S07,S07
+WO500117,Material Received,2027-03-15 00:20,planner-S08,S08
+WO500153,Completed,2027-03-28 23:56,planner-S12,S12
+WO500222,Created,2027-03-07 15:20,planner-S12,S12
+WO500316,Scheduled,2027-04-07 19:42,planner-S06,S06
+WO500140,Created,2027-04-01 10:50,planner-S06,S06
+WO500339,Completed,2027-03-09 05:09,planner-S12,S12
+WO500229,Planned,2027-03-13 19:12,planner-S06,S06
+WO500312,Material Requested,2027-04-03 00:15,planner-S12,S12
+WO500223,Planned,2027-04-09 17:05,planner-S11,S11
+WO500276,Created,2027-04-02 08:42,planner-S11,S11
+WO500186,Material Requested,2027-03-10 17:31,planner-S06,S06
+WO500248,Material Requested,2027-04-07 22:22,planner-S07,S07
+WO500331,Planned,2027-03-20 14:58,planner-S01,S01
+WO500226,Started,2027-03-21 12:39,planner-S02,S02
+WO500230,Scheduled,2027-04-11 23:08,planner-S07,S07
+WO500302,Completed,2027-03-17 00:53,planner-S01,S01
+WO500128,Created,2027-03-07 11:57,planner-S11,S11
+WO500290,Planned,2027-03-14 11:34,planner-S07,S07
+WO500151,Started,2027-04-13 19:54,planner-S11,S11
+WO500328,Material Requested,2027-03-07 19:42,planner-S07,S07
+WO500171,Material Received,2027-04-05 23:06,planner-S07,S07
+WO500148,Material Approved,2027-03-15 10:57,planner-S05,S05
+WO500176,Material Received,2027-04-09 12:55,planner-S01,S01
+WO500234,Material Requested,2027-04-09 22:25,planner-S03,S03
+WO500252,Created,2027-03-04 13:40,planner-S10,S10
+WO500177,Scheduled,2027-03-31 07:31,planner-S08,S08
+WO500275,Started,2027-03-17 13:01,planner-S01,S01
+WO500198,Started,2027-03-30 13:11,planner-S01,S01
+WO500116,Scheduled,2027-04-02 03:07,planner-S02,S02
+WO500146,Material Approved,2027-03-20 00:47,planner-S11,S11
+WO500190,Material Approved,2027-03-19 06:24,planner-S09,S09
+WO500148,Scheduled,2027-03-20 09:36,planner-S05,S05
+WO500254,Scheduled,2027-04-09 11:35,planner-S04,S04
+WO500275,Created,2027-03-11 12:32,planner-S01,S01
+WO500105,Created,2027-04-01 09:27,planner-S02,S02
+WO500235,Material Requested,2027-04-01 16:05,planner-S03,S03
+WO500329,Material Received,2027-03-11 05:21,planner-S10,S10
+WO500128,Planned,2027-03-07 18:39,planner-S11,S11
+WO500187,Scheduled,2027-04-13 03:51,planner-S11,S11
+WO500205,Created,2027-04-02 13:57,planner-S02,S02
+WO500272,Scheduled,2027-03-12 21:25,planner-S02,S02
+WO500158,Material Approved,2027-03-19 08:19,planner-S07,S07
+WO500279,Scheduled,2027-03-11 16:30,planner-S05,S05
+WO500230,Material Received,2027-04-11 14:03,planner-S07,S07
+WO500175,Completed,2027-04-04 13:25,planner-S04,S04
+WO500165,Material Requested,2027-03-23 23:37,planner-S10,S10
+WO500277,Started,2027-04-11 16:37,planner-S08,S08
+WO500139,Material Received,2027-03-10 00:13,planner-S06,S06
+WO500304,Completed,2027-03-07 12:14,planner-S08,S08
+WO500268,Material Approved,2027-03-24 16:59,planner-S03,S03
+WO500143,Created,2027-03-01 08:16,planner-S06,S06
+WO500300,Created,2027-03-31 09:38,planner-S01,S01
+WO500228,Started,2027-03-10 01:40,planner-S02,S02
+WO500140,Started,2027-04-02 23:59,planner-S06,S06
+WO500161,Material Requested,2027-03-02 03:36,planner-S09,S09
+WO500187,Created,2027-04-10 13:49,planner-S11,S11
+WO500171,Completed,2027-04-07 05:33,planner-S07,S07
+WO500146,Material Received,2027-03-20 22:32,planner-S11,S11
+WO500102,Created,2027-03-22 14:41,planner-S03,S03
+WO500274,Scheduled,2027-04-09 14:14,planner-S06,S06
+WO500142,Completed,2027-04-03 07:22,planner-S02,S02
+WO500168,Material Requested,2027-03-10 22:46,planner-S08,S08
+WO500162,Completed,2027-03-03 06:57,planner-S04,S04
+WO500319,Started,2027-03-06 12:29,planner-S10,S10
+WO500217,Scheduled,2027-04-13 06:44,planner-S09,S09
+WO500328,Scheduled,2027-03-13 13:59,planner-S07,S07
+WO500330,Planned,2027-03-30 13:41,planner-S09,S09
+WO500201,Created,2027-03-30 12:19,planner-S01,S01
+WO500288,Started,2027-03-27 09:38,planner-S01,S01
+WO500194,Material Approved,2027-03-29 03:13,planner-S10,S10
+WO500220,Scheduled,2027-04-07 13:01,planner-S12,S12
+WO500218,Material Received,2027-04-11 20:28,planner-S02,S02
+WO500213,Planned,2027-04-05 20:00,planner-S12,S12
+WO500184,Completed,2027-04-05 12:17,planner-S12,S12
+WO500252,Planned,2027-03-04 21:13,planner-S10,S10
+WO500165,Planned,2027-03-23 17:57,planner-S10,S10
+WO500250,Created,2027-03-14 14:38,planner-S11,S11
+WO500281,Created,2027-04-01 09:36,planner-S05,S05
+WO500308,Material Received,2027-04-15 02:03,planner-S05,S05
+WO500222,Completed,2027-03-11 01:54,planner-S12,S12
+WO500328,Planned,2027-03-07 14:54,planner-S07,S07
+WO500121,Material Approved,2027-03-09 05:41,planner-S11,S11
+WO500246,Started,2027-03-06 22:25,planner-S03,S03
+WO500285,Started,2027-03-11 15:31,planner-S01,S01
+WO500117,Planned,2027-03-13 20:11,planner-S08,S08
+WO500288,Material Approved,2027-03-23 00:51,planner-S01,S01
+WO500147,Material Approved,2027-03-28 20:30,planner-S11,S11
+WO500191,Scheduled,2027-04-09 18:42,planner-S09,S09
+WO500125,Planned,2027-03-20 16:45,planner-S03,S03
+WO500239,Material Requested,2027-03-02 22:36,planner-S05,S05
+WO500147,Started,2027-03-31 00:25,planner-S11,S11
+WO500126,Material Approved,2027-04-06 06:12,planner-S06,S06
+WO500175,Material Received,2027-04-02 16:01,planner-S04,S04
+WO500169,Created,2027-03-29 09:05,planner-S08,S08
+WO500255,Material Approved,2027-03-07 23:45,planner-S04,S04
+WO500104,Scheduled,2027-03-19 02:03,planner-S03,S03
+WO500143,Scheduled,2027-03-01 22:02,planner-S06,S06
+WO500246,Material Requested,2027-03-03 22:34,planner-S03,S03
+WO500174,Material Received,2027-03-10 10:52,planner-S04,S04
+WO500287,Material Requested,2027-03-28 16:01,planner-S04,S04
+WO500221,Material Approved,2027-04-03 03:47,planner-S05,S05
+WO500119,Scheduled,2027-04-10 04:32,planner-S03,S03
+WO500231,Scheduled,2027-03-22 22:34,planner-S01,S01
+WO500319,Material Received,2027-03-05 16:22,planner-S10,S10
+WO500333,Created,2027-03-17 14:06,planner-S11,S11
+WO500241,Scheduled,2027-04-03 16:38,planner-S12,S12
+WO500304,Started,2027-03-07 02:14,planner-S08,S08
+WO500313,Material Received,2027-03-28 21:41,planner-S09,S09
+WO500307,Material Received,2027-03-04 11:36,planner-S11,S11
+WO500177,Material Approved,2027-03-30 03:20,planner-S08,S08
+WO500297,Planned,2027-03-29 21:25,planner-S09,S09
+WO500179,Started,2027-03-14 05:04,planner-S09,S09
+WO500110,Created,2027-03-30 08:41,planner-S04,S04
+WO500255,Created,2027-03-06 13:43,planner-S04,S04
+WO500198,Completed,2027-03-30 20:54,planner-S01,S01
+WO500298,Created,2027-03-17 08:48,planner-S01,S01
+WO500132,Material Requested,2027-03-11 12:42,planner-S01,S01
+WO500129,Created,2027-03-01 13:48,planner-S12,S12
+WO500237,Planned,2027-03-06 22:48,planner-S12,S12
+WO500254,Material Requested,2027-04-05 22:16,planner-S04,S04
+WO500274,Material Received,2027-04-09 11:56,planner-S06,S06
+WO500193,Scheduled,2027-03-22 06:46,planner-S06,S06
+WO500172,Created,2027-03-03 09:49,planner-S09,S09
+WO500248,Material Requested,2027-04-08 10:52,planner-S07,S07
+WO500265,Completed,2027-03-21 11:10,planner-S03,S03
+WO500229,Started,2027-03-17 05:26,planner-S06,S06
+WO500200,Scheduled,2027-03-20 22:17,planner-S09,S09
+WO500210,Created,2027-03-07 13:58,planner-S04,S04
+WO500125,Scheduled,2027-03-22 15:55,planner-S03,S03
+WO500326,Scheduled,2027-03-26 00:01,planner-S01,S01
+WO500335,Planned,2027-04-09 09:57,planner-S09,S09
+WO500259,Created,2027-03-03 14:55,planner-S03,S03
+WO500312,Planned,2027-04-02 20:40,planner-S12,S12
+WO500233,Completed,2027-03-24 19:04,planner-S09,S09
+WO500227,Material Received,2027-03-28 19:10,planner-S08,S08
+WO500338,Material Received,2027-03-19 16:23,planner-S02,S02
+WO500298,Planned,2027-03-17 15:17,planner-S01,S01
+WO500196,Completed,2027-03-12 02:48,planner-S03,S03
+WO500247,Created,2027-03-02 10:19,planner-S01,S01
+WO500103,Created,2027-04-09 14:41,planner-S06,S06
+WO500117,Completed,2027-03-16 16:19,planner-S08,S08
+WO500177,Material Requested,2027-03-28 22:24,planner-S08,S08
+WO500126,Completed,2027-04-09 07:43,planner-S06,S06
+WO500296,Planned,2027-04-05 21:55,planner-S03,S03
+WO500101,Material Approved,2027-03-26 05:26,planner-S03,S03
+WO500332,Completed,2027-04-06 10:05,planner-S01,S01
+WO500160,Material Received,2027-03-24 21:59,planner-S09,S09
+WO500183,Material Received,2027-03-22 13:49,planner-S12,S12
+WO500225,Scheduled,2027-04-07 23:07,planner-S06,S06
+WO500322,Completed,2027-04-02 13:14,planner-S07,S07
+WO500260,Planned,2027-03-17 11:37,planner-S05,S05
+WO500180,Material Approved,2027-04-10 17:20,planner-S05,S05
+WO500124,Created,2027-03-08 13:16,planner-S10,S10
+WO500120,Started,2027-03-03 11:55,planner-S11,S11
+WO500169,Scheduled,2027-03-31 22:17,planner-S08,S08
+WO500111,Started,2027-03-25 07:33,planner-S05,S05
+WO500160,Scheduled,2027-03-25 09:04,planner-S09,S09
+WO500250,Material Approved,2027-03-15 18:06,planner-S11,S11
+WO500158,Material Received,2027-03-22 08:38,planner-S07,S07
+WO500339,Created,2027-03-04 10:30,planner-S12,S12
+WO500326,Completed,2027-03-27 19:48,planner-S01,S01
+WO500323,Planned,2027-04-05 15:15,planner-S05,S05
+WO500240,Scheduled,2027-03-23 14:14,planner-S06,S06
+WO500246,Scheduled,2027-03-05 14:32,planner-S03,S03
+WO500290,Scheduled,2027-03-19 00:03,planner-S07,S07
+WO500292,Material Approved,2027-04-07 10:55,planner-S03,S03
+WO500202,Material Received,2027-04-12 13:08,planner-S11,S11
+WO500169,Material Received,2027-03-31 16:27,planner-S08,S08
+WO500132,Planned,2027-03-11 09:22,planner-S01,S01
+WO500292,Scheduled,2027-04-09 01:41,planner-S03,S03
+WO500106,Started,2027-04-13 20:39,planner-S02,S02
+WO500169,Material Approved,2027-03-30 14:08,planner-S08,S08
+WO500109,Completed,2027-04-13 05:58,planner-S05,S05
+WO500286,Completed,2027-04-19 08:25,planner-S09,S09
+WO500195,Planned,2027-03-21 00:06,planner-S04,S04
+WO500280,Scheduled,2027-03-12 02:44,planner-S02,S02
+WO500245,Material Approved,2027-03-19 09:52,planner-S04,S04
+WO500313,Material Requested,2027-03-22 21:49,planner-S09,S09
+WO500302,Started,2027-03-16 13:59,planner-S01,S01
+WO500130,Completed,2027-04-12 21:05,planner-S08,S08
+WO500131,Planned,2027-03-13 15:21,planner-S09,S09
+WO500106,Material Received,2027-04-12 20:38,planner-S02,S02
+WO500157,Created,2027-04-06 08:00,planner-S03,S03
+WO500322,Material Approved,2027-03-28 05:15,planner-S07,S07
+WO500187,Completed,2027-04-14 05:21,planner-S11,S11
+WO500236,Started,2027-03-20 02:54,planner-S10,S10
+WO500321,Scheduled,2027-04-04 08:35,planner-S09,S09
+WO500289,Started,2027-04-01 02:01,planner-S07,S07
+WO500167,Created,2027-03-16 10:00,planner-S05,S05
+WO500166,Scheduled,2027-03-28 00:58,planner-S02,S02
+WO500303,Scheduled,2027-03-26 01:23,planner-S09,S09
+WO500305,Material Received,2027-04-08 13:07,planner-S03,S03
+WO500205,Started,2027-04-04 01:37,planner-S02,S02
+WO500274,Started,2027-04-10 10:02,planner-S06,S06
+WO500223,Completed,2027-04-11 08:30,planner-S11,S11
+WO500335,Material Approved,2027-04-10 22:32,planner-S09,S09
+WO500267,Completed,2027-03-16 01:07,planner-S03,S03
+WO500313,Started,2027-03-30 00:44,planner-S09,S09
+WO500338,Material Approved,2027-03-18 02:31,planner-S02,S02
+WO500138,Started,2027-03-23 20:48,planner-S03,S03
+WO500266,Material Requested,2027-03-11 18:26,planner-S09,S09
+WO500183,Planned,2027-03-20 18:41,planner-S12,S12
+WO500133,Started,2027-04-03 19:22,planner-S08,S08
+WO500311,Scheduled,2027-03-07 06:07,planner-S04,S04
+WO500293,Completed,2027-04-10 16:40,planner-S05,S05
+WO500111,Planned,2027-03-19 19:03,planner-S05,S05
+WO500212,Planned,2027-03-06 09:15,planner-S05,S05
+WO500122,Material Requested,2027-03-12 22:11,planner-S12,S12
+WO500242,Started,2027-03-12 19:39,planner-S08,S08
+WO500137,Scheduled,2027-03-31 12:30,planner-S11,S11
+WO500133,Planned,2027-03-31 16:05,planner-S08,S08
+WO500182,Material Approved,2027-03-05 02:59,planner-S08,S08
+WO500256,Material Requested,2027-03-17 23:01,planner-S07,S07
+WO500248,Started,2027-04-15 21:12,planner-S07,S07
+WO500294,Created,2027-03-21 15:15,planner-S05,S05
+WO500109,Planned,2027-04-08 19:05,planner-S05,S05
+WO500279,Material Approved,2027-03-09 11:48,planner-S05,S05
+WO500234,Material Received,2027-04-11 23:10,planner-S03,S03
+WO500227,Started,2027-03-29 21:37,planner-S08,S08
+WO500300,Material Received,2027-04-05 11:24,planner-S01,S01
+WO500289,Material Approved,2027-03-26 20:58,planner-S07,S07
+WO500128,Scheduled,2027-03-09 21:31,planner-S11,S11
+WO500324,Created,2027-04-09 14:20,planner-S02,S02
+WO500142,Created,2027-03-26 10:17,planner-S02,S02
+WO500289,Material Requested,2027-03-25 17:19,planner-S07,S07
+WO500336,Scheduled,2027-04-07 03:49,planner-S01,S01
+WO500124,Scheduled,2027-03-11 03:49,planner-S10,S10
+WO500100,Planned,2027-03-30 13:13,planner-S02,S02
+WO500249,Scheduled,2027-03-09 10:48,planner-S03,S03
+WO500135,Scheduled,2027-04-08 22:43,planner-S05,S05
+WO500238,Planned,2027-03-19 08:35,planner-S01,S01
+WO500234,Planned,2027-04-09 16:55,planner-S03,S03
+WO500137,Material Approved,2027-03-30 10:01,planner-S11,S11
+WO500155,Material Approved,2027-03-19 23:52,planner-S06,S06
+WO500164,Material Approved,2027-03-20 13:44,planner-S12,S12
+WO500171,Created,2027-03-30 11:46,planner-S07,S07
+WO500167,Planned,2027-03-16 18:04,planner-S05,S05
+WO500293,Material Requested,2027-04-02 17:27,planner-S05,S05
+WO500201,Planned,2027-03-30 16:58,planner-S01,S01
+WO500190,Planned,2027-03-18 15:29,planner-S09,S09
+WO500128,Started,2027-03-10 15:45,planner-S11,S11
+WO500316,Created,2027-04-04 14:49,planner-S06,S06
+WO500167,Material Received,2027-03-23 18:12,planner-S05,S05
+WO500309,Scheduled,2027-03-08 20:15,planner-S01,S01
+WO500177,Planned,2027-03-28 17:49,planner-S08,S08
+WO500175,Material Approved,2027-03-29 08:15,planner-S04,S04
+WO500127,Completed,2027-03-10 06:28,planner-S10,S10
+WO500217,Planned,2027-04-07 16:51,planner-S09,S09
+WO500191,Material Approved,2027-04-04 02:31,planner-S09,S09
+WO500334,Created,2027-04-03 13:20,planner-S09,S09
+WO500126,Material Requested,2027-04-04 22:05,planner-S06,S06
+WO500255,Scheduled,2027-03-14 02:42,planner-S04,S04
+WO500134,Started,2027-03-03 05:49,planner-S09,S09
+WO500338,Planned,2027-03-16 19:13,planner-S02,S02
+WO500273,Material Received,2027-04-10 04:20,planner-S08,S08
+WO500211,Material Received,2027-03-16 16:24,planner-S12,S12
+WO500308,Planned,2027-04-10 14:55,planner-S05,S05
+WO500261,Completed,2027-03-10 18:22,planner-S02,S02
+WO500132,Material Approved,2027-03-12 18:28,planner-S01,S01
+WO500324,Material Approved,2027-04-11 02:28,planner-S02,S02
+WO500303,Created,2027-03-19 10:20,planner-S09,S09
+WO500248,Completed,2027-04-16 08:37,planner-S07,S07
+WO500338,Material Requested,2027-03-16 22:17,planner-S02,S02
+WO500304,Planned,2027-03-04 14:50,planner-S08,S08
+WO500270,Material Requested,2027-03-13 00:42,planner-S09,S09
+WO500292,Completed,2027-04-10 10:52,planner-S03,S03
+WO500194,Material Requested,2027-03-28 01:35,planner-S10,S10
+WO500102,Started,2027-03-26 15:08,planner-S03,S03
+WO500144,Scheduled,2027-04-02 14:55,planner-S03,S03
+WO500147,Created,2027-03-27 12:33,planner-S11,S11
+WO500184,Planned,2027-04-01 13:48,planner-S12,S12
+WO500170,Created,2027-03-14 07:37,planner-S12,S12
+WO500109,Material Approved,2027-04-10 12:23,planner-S05,S05
+WO500168,Material Received,2027-03-13 01:43,planner-S08,S08
+WO500210,Material Requested,2027-03-08 06:09,planner-S04,S04
+WO500179,Planned,2027-03-08 13:10,planner-S09,S09
+WO500129,Scheduled,2027-03-03 15:50,planner-S12,S12
+WO500241,Material Requested,2027-04-01 23:00,planner-S12,S12
+WO500244,Material Requested,2027-03-25 01:43,planner-S09,S09
+WO500146,Completed,2027-03-23 07:18,planner-S11,S11
+WO500197,Started,2027-03-08 07:18,planner-S09,S09
+WO500227,Material Approved,2027-03-27 20:54,planner-S08,S08
+WO500182,Material Received,2027-03-05 14:40,planner-S08,S08
+WO500286,Material Approved,2027-04-12 10:57,planner-S09,S09
+WO500317,Completed,2027-03-08 03:13,planner-S04,S04
+WO500256,Planned,2027-03-17 20:29,planner-S07,S07
+WO500247,Planned,2027-03-02 16:26,planner-S01,S01
+WO500277,Completed,2027-04-12 04:51,planner-S08,S08
+WO500293,Started,2027-04-10 08:09,planner-S05,S05
+WO500234,Material Approved,2027-04-11 05:21,planner-S03,S03
+WO500158,Planned,2027-03-17 16:35,planner-S07,S07
+WO500295,Material Approved,2027-03-19 04:46,planner-S09,S09
+WO500178,Started,2027-03-07 07:54,planner-S06,S06
+WO500173,Material Requested,2027-04-06 21:15,planner-S11,S11
+WO500120,Created,2027-03-02 07:59,planner-S11,S11
+WO500187,Material Requested,2027-04-11 00:53,planner-S11,S11
+WO500128,Completed,2027-03-10 22:56,planner-S11,S11
+WO500202,Planned,2027-04-10 14:33,planner-S11,S11
+WO500332,Material Received,2027-04-04 21:48,planner-S01,S01
+WO500147,Material Requested,2027-03-28 02:39,planner-S11,S11
+WO500221,Scheduled,2027-04-05 19:53,planner-S05,S05
+WO500199,Completed,2027-04-03 07:09,planner-S07,S07
+WO500138,Scheduled,2027-03-22 20:05,planner-S03,S03
+WO500113,Completed,2027-03-31 03:05,planner-S04,S04
+WO500177,Material Received,2027-03-31 01:02,planner-S08,S08
+WO500232,Material Requested,2027-03-26 21:16,planner-S02,S02
+WO500184,Material Requested,2027-04-01 18:18,planner-S12,S12
+WO500252,Material Approved,2027-03-07 08:07,planner-S10,S10
+WO500167,Material Requested,2027-03-16 23:02,planner-S05,S05
+WO500252,Completed,2027-03-09 06:42,planner-S10,S10
+WO500146,Created,2027-03-18 14:31,planner-S11,S11
+WO500208,Material Received,2027-04-12 08:31,planner-S09,S09
+WO500246,Completed,2027-03-07 07:23,planner-S03,S03
+WO500207,Material Requested,2027-03-19 03:59,planner-S07,S07
+WO500282,Created,2027-03-19 12:58,planner-S08,S08
+WO500281,Started,2027-04-04 15:57,planner-S05,S05
+WO500336,Material Requested,2027-04-05 05:46,planner-S01,S01
+WO500119,Completed,2027-04-11 14:17,planner-S03,S03
+WO500140,Scheduled,2027-04-01 21:39,planner-S06,S06
+WO500338,Scheduled,2027-03-20 01:36,planner-S02,S02
+WO500188,Planned,2027-03-25 20:12,planner-S02,S02
+WO500222,Started,2027-03-10 11:40,planner-S12,S12
+WO500117,Scheduled,2027-03-15 10:16,planner-S08,S08
+WO500281,Material Requested,2027-04-01 19:12,planner-S05,S05
+WO500193,Material Requested,2027-03-19 04:47,planner-S06,S06
+WO500226,Material Received,2027-03-20 11:33,planner-S02,S02
+WO500133,Material Received,2027-04-02 13:57,planner-S08,S08
+WO500261,Scheduled,2027-03-09 20:40,planner-S02,S02
+WO500308,Material Approved,2027-04-11 18:29,planner-S05,S05
+WO500289,Material Received,2027-03-31 00:28,planner-S07,S07
+WO500111,Material Requested,2027-03-19 23:24,planner-S05,S05
+WO500198,Material Requested,2027-03-26 01:42,planner-S01,S01
+WO500253,Material Requested,2027-03-29 23:30,planner-S07,S07
+WO500127,Material Received,2027-03-08 18:49,planner-S10,S10
+WO500200,Created,2027-03-16 11:10,planner-S09,S09
+WO500335,Completed,2027-04-14 18:27,planner-S09,S09
+WO500286,Planned,2027-04-10 18:55,planner-S09,S09
+WO500197,Planned,2027-03-01 18:35,planner-S09,S09
+WO500281,Completed,2027-04-04 23:59,planner-S05,S05
+WO500321,Material Approved,2027-04-03 01:16,planner-S09,S09
+WO500330,Completed,2027-04-06 03:42,planner-S09,S09
+WO500116,Material Received,2027-04-01 17:14,planner-S02,S02
+WO500297,Material Requested,2027-03-30 01:21,planner-S09,S09
+WO500220,Started,2027-04-08 00:22,planner-S12,S12
+WO500237,Material Received,2027-03-09 04:10,planner-S12,S12
+WO500120,Completed,2027-03-03 16:09,planner-S11,S11
+WO500181,Scheduled,2027-04-12 21:20,planner-S06,S06
+WO500277,Scheduled,2027-04-10 15:28,planner-S08,S08
+WO500129,Material Approved,2027-03-02 12:44,planner-S12,S12
+WO500211,Started,2027-03-17 13:35,planner-S12,S12
+WO500322,Planned,2027-03-26 18:03,planner-S07,S07
+WO500297,Started,2027-04-05 13:51,planner-S09,S09
+WO500273,Created,2027-04-07 14:11,planner-S08,S08
+WO500194,Material Received,2027-03-30 02:46,planner-S10,S10
+WO500206,Scheduled,2027-04-07 10:24,planner-S06,S06
+WO500104,Started,2027-03-19 12:57,planner-S03,S03
+WO500139,Scheduled,2027-03-10 06:39,planner-S06,S06
+WO500117,Material Requested,2027-03-14 03:23,planner-S08,S08
+WO500330,Scheduled,2027-04-05 12:51,planner-S09,S09
+WO500224,Material Received,2027-04-10 11:51,planner-S07,S07
+WO500270,Material Received,2027-03-17 20:32,planner-S09,S09
+WO500329,Planned,2027-03-09 15:14,planner-S10,S10
+WO500141,Material Approved,2027-04-01 20:41,planner-S12,S12
+WO500207,Completed,2027-03-24 17:10,planner-S07,S07
+WO500171,Material Approved,2027-04-01 01:15,planner-S07,S07
+WO500332,Material Approved,2027-04-01 21:06,planner-S01,S01
+WO500177,Started,2027-03-31 21:22,planner-S08,S08
+WO500129,Material Requested,2027-03-01 23:44,planner-S12,S12
+WO500337,Planned,2027-03-29 18:45,planner-S10,S10
+WO500271,Started,2027-04-06 18:10,planner-S03,S03
+WO500307,Material Requested,2027-03-02 21:38,planner-S11,S11
+WO500339,Scheduled,2027-03-07 23:12,planner-S12,S12
+WO500294,Planned,2027-03-21 21:44,planner-S05,S05
+WO500311,Material Requested,2027-03-03 00:28,planner-S04,S04
+WO500310,Planned,2027-03-25 12:10,planner-S05,S05
+WO500245,Material Requested,2027-03-18 01:32,planner-S04,S04
+WO500194,Completed,2027-03-31 16:06,planner-S10,S10
+WO500256,Scheduled,2027-03-25 06:03,planner-S07,S07
+WO500137,Material Received,2027-03-31 07:22,planner-S11,S11
+WO500247,Scheduled,2027-03-08 11:15,planner-S01,S01
+WO500108,Created,2027-03-10 09:19,planner-S09,S09
+WO500192,Material Received,2027-03-05 18:18,planner-S02,S02
+WO500297,Completed,2027-04-06 04:29,planner-S09,S09
+WO500294,Material Approved,2027-03-23 03:47,planner-S05,S05
+WO500241,Completed,2027-04-05 04:31,planner-S12,S12
+WO500306,Material Approved,2027-03-20 07:10,planner-S04,S04
+WO500203,Material Received,2027-03-22 01:58,planner-S04,S04
+WO500282,Material Received,2027-03-22 07:52,planner-S08,S08
+WO500145,Started,2027-03-12 00:04,planner-S06,S06
+WO500285,Material Approved,2027-03-03 07:08,planner-S01,S01
+WO500283,Created,2027-04-10 09:17,planner-S06,S06
+WO500233,Started,2027-03-24 06:35,planner-S09,S09
+WO500106,Planned,2027-04-09 15:06,planner-S02,S02
+WO500215,Material Received,2027-04-06 04:52,planner-S01,S01
+WO500208,Scheduled,2027-04-12 12:47,planner-S09,S09
+WO500183,Started,2027-03-23 15:02,planner-S12,S12
+WO500224,Created,2027-04-06 15:21,planner-S07,S07
+WO500246,Created,2027-03-03 09:11,planner-S03,S03
+WO500320,Material Received,2027-03-21 00:50,planner-S07,S07
+WO500244,Scheduled,2027-04-01 00:32,planner-S09,S09
+WO500119,Planned,2027-04-07 13:38,planner-S03,S03
+WO500199,Material Received,2027-04-02 00:53,planner-S07,S07
+WO500251,Scheduled,2027-03-16 18:55,planner-S07,S07
+WO500192,Created,2027-03-01 11:20,planner-S02,S02
+WO500184,Created,2027-04-01 09:25,planner-S12,S12
+WO500258,Started,2027-03-28 05:08,planner-S06,S06
+WO500333,Material Received,2027-03-20 16:33,planner-S11,S11
+WO500193,Material Requested,2027-03-19 23:38,planner-S06,S06
+WO500246,Planned,2027-03-03 20:37,planner-S03,S03
+WO500191,Material Received,2027-04-09 12:22,planner-S09,S09
+WO500280,Material Received,2027-03-11 20:05,planner-S02,S02
+WO500284,Completed,2027-03-12 04:53,planner-S07,S07
+WO500197,Material Requested,2027-03-02 01:22,planner-S09,S09
+WO500189,Created,2027-04-08 12:00,planner-S03,S03
+WO500231,Planned,2027-03-19 18:29,planner-S01,S01
+WO500324,Material Received,2027-04-15 21:46,planner-S02,S02
+WO500330,Started,2027-04-05 18:44,planner-S09,S09
+WO500318,Planned,2027-03-06 22:28,planner-S01,S01
+WO500254,Created,2027-04-05 09:46,planner-S04,S04
+WO500328,Created,2027-03-07 10:05,planner-S07,S07
+WO500139,Started,2027-03-11 05:50,planner-S06,S06
+WO500215,Material Requested,2027-04-01 00:43,planner-S01,S01
+WO500146,Planned,2027-03-18 22:26,planner-S11,S11
+WO500216,Created,2027-03-29 13:43,planner-S09,S09
+WO500299,Material Approved,2027-03-23 07:23,planner-S04,S04
+WO500290,Material Requested,2027-03-13 19:28,planner-S07,S07
+WO500259,Material Requested,2027-03-03 22:43,planner-S03,S03
+WO500308,Scheduled,2027-04-15 14:02,planner-S05,S05
+WO500185,Completed,2027-03-05 14:16,planner-S11,S11
+WO500219,Material Requested,2027-03-08 20:47,planner-S05,S05
+WO500292,Planned,2027-04-06 07:14,planner-S03,S03
+WO500115,Material Approved,2027-03-20 17:51,planner-S03,S03
+WO500231,Started,2027-03-23 12:49,planner-S01,S01
+WO500239,Started,2027-03-09 07:15,planner-S05,S05
+WO500300,Material Approved,2027-04-02 05:45,planner-S01,S01
+WO500236,Completed,2027-03-20 15:38,planner-S10,S10
+WO500198,Material Approved,2027-03-27 03:39,planner-S01,S01
+WO500127,Created,2027-03-06 10:38,planner-S10,S10
+WO500109,Material Received,2027-04-11 18:40,planner-S05,S05
+WO500300,Planned,2027-03-31 17:53,planner-S01,S01
+WO500163,Completed,2027-03-17 04:07,planner-S08,S08
+WO500208,Material Approved,2027-04-06 18:05,planner-S09,S09
+WO500162,Created,2027-03-01 10:22,planner-S04,S04
+WO500321,Planned,2027-04-01 18:05,planner-S09,S09
+WO500101,Started,2027-03-28 05:18,planner-S03,S03
+WO500204,Material Requested,2027-03-02 22:20,planner-S08,S08
+WO500285,Material Received,2027-03-10 15:03,planner-S01,S01
+WO500328,Material Received,2027-03-13 06:26,planner-S07,S07
+WO500324,Started,2027-04-16 13:31,planner-S02,S02
+WO500236,Scheduled,2027-03-19 07:57,planner-S10,S10
+WO500311,Created,2027-03-02 15:16,planner-S04,S04
+WO500193,Planned,2027-03-18 23:42,planner-S06,S06
+WO500245,Scheduled,2027-03-25 06:01,planner-S04,S04
+WO500157,Material Approved,2027-04-07 23:26,planner-S03,S03
+WO500290,Material Requested,2027-03-14 13:36,planner-S07,S07
+WO500302,Planned,2027-03-10 20:56,planner-S01,S01
+WO500250,Material Received,2027-03-16 06:05,planner-S11,S11
+WO500132,Started,2027-03-16 18:58,planner-S01,S01
+WO500332,Scheduled,2027-04-05 05:20,planner-S01,S01
+WO500117,Material Approved,2027-03-14 16:41,planner-S08,S08
+WO500332,Planned,2027-03-31 23:40,planner-S01,S01
+WO500329,Material Approved,2027-03-10 22:02,planner-S10,S10
+WO500339,Material Requested,2027-03-05 11:02,planner-S12,S12
+WO500319,Material Requested,2027-03-02 20:40,planner-S10,S10
+WO500236,Material Requested,2027-03-16 20:14,planner-S10,S10
+WO500273,Scheduled,2027-04-10 14:02,planner-S08,S08
+WO500212,Started,2027-03-13 10:33,planner-S05,S05
+WO500286,Material Requested,2027-04-11 13:36,planner-S09,S09
+WO500307,Scheduled,2027-03-04 22:42,planner-S11,S11
+WO500214,Material Requested,2027-04-03 21:29,planner-S05,S05
+WO500150,Created,2027-03-18 14:33,planner-S09,S09
+WO500194,Planned,2027-03-27 20:10,planner-S10,S10
+WO500313,Scheduled,2027-03-29 06:42,planner-S09,S09
+WO500305,Material Approved,2027-04-07 11:36,planner-S03,S03
+WO500329,Material Requested,2027-03-09 22:54,planner-S10,S10
+WO500274,Planned,2027-04-05 22:51,planner-S06,S06
+WO500331,Started,2027-03-25 19:03,planner-S01,S01
+WO500150,Material Received,2027-03-23 06:49,planner-S09,S09
+WO500229,Material Approved,2027-03-15 01:23,planner-S06,S06
+WO500303,Completed,2027-03-27 09:55,planner-S09,S09
+WO500154,Created,2027-04-07 12:20,planner-S09,S09
+WO500229,Scheduled,2027-03-16 02:44,planner-S06,S06
+WO500323,Scheduled,2027-04-11 00:32,planner-S05,S05
+WO500141,Created,2027-03-30 12:33,planner-S12,S12
+WO500180,Created,2027-04-09 09:28,planner-S05,S05
+WO500108,Material Received,2027-03-14 10:34,planner-S09,S09
+WO500107,Started,2027-04-04 06:06,planner-S07,S07
+WO500296,Completed,2027-04-09 04:06,planner-S03,S03
+WO500321,Material Received,2027-04-04 00:35,planner-S09,S09
+WO500267,Planned,2027-03-14 17:07,planner-S03,S03
+WO500335,Material Requested,2027-04-09 14:51,planner-S09,S09
+WO500115,Material Requested,2027-03-19 19:49,planner-S03,S03
+WO500240,Material Approved,2027-03-22 05:41,planner-S06,S06
+WO500253,Started,2027-04-03 07:11,planner-S07,S07
+WO500103,Completed,2027-04-14 05:31,planner-S06,S06
+WO500226,Planned,2027-03-16 17:10,planner-S02,S02
+WO500225,Created,2027-04-07 14:58,planner-S06,S06
+WO500145,Material Requested,2027-03-08 00:48,planner-S06,S06
+WO500277,Created,2027-04-08 13:58,planner-S08,S08
+WO500197,Material Approved,2027-03-03 01:05,planner-S09,S09
+WO500202,Scheduled,2027-04-12 19:00,planner-S11,S11
+WO500209,Scheduled,2027-04-12 12:28,planner-S02,S02
+WO500325,Completed,2027-04-06 19:04,planner-S06,S06
+WO500242,Created,2027-03-09 13:01,planner-S08,S08
+WO500232,Started,2027-03-31 21:13,planner-S02,S02
+WO500180,Scheduled,2027-04-12 22:31,planner-S05,S05
+WO500114,Scheduled,2027-03-10 03:54,planner-S07,S07
+WO500271,Completed,2027-04-07 04:46,planner-S03,S03
+WO500117,Started,2027-03-16 04:58,planner-S08,S08
+WO500156,Created,2027-03-06 13:56,planner-S03,S03
+WO500319,Created,2027-03-02 11:04,planner-S10,S10
+WO500289,Scheduled,2027-03-31 05:55,planner-S07,S07
+WO500183,Scheduled,2027-03-22 22:15,planner-S12,S12
+WO500238,Material Approved,2027-03-20 11:01,planner-S01,S01
+WO500138,Material Approved,2027-03-21 12:04,planner-S03,S03
+WO500272,Completed,2027-03-14 01:55,planner-S02,S02
+WO500183,Material Approved,2027-03-21 19:57,planner-S12,S12
+WO500124,Planned,2027-03-08 20:11,planner-S10,S10
+WO500268,Created,2027-03-23 14:22,planner-S03,S03
+WO500202,Completed,2027-04-13 09:31,planner-S11,S11
+WO500121,Scheduled,2027-03-10 03:25,planner-S11,S11
+WO500297,Material Approved,2027-03-31 07:27,planner-S09,S09
+WO500190,Started,2027-03-23 03:32,planner-S09,S09
+WO500232,Planned,2027-03-26 17:21,planner-S02,S02
+WO500158,Created,2027-03-17 14:02,planner-S07,S07
+WO500153,Material Approved,2027-03-27 02:34,planner-S12,S12
+WO500164,Material Received,2027-03-21 07:55,planner-S12,S12
+WO500187,Material Received,2027-04-12 21:57,planner-S11,S11
+WO500124,Material Requested,2027-03-09 14:39,planner-S10,S10
+WO500290,Material Received,2027-03-18 17:58,planner-S07,S07
+WO500257,Material Received,2027-03-05 15:41,planner-S12,S12
+WO500180,Planned,2027-04-09 16:22,planner-S05,S05
+WO500263,Planned,2027-03-14 13:03,planner-S04,S04
+WO500130,Scheduled,2027-04-11 23:55,planner-S08,S08
+WO500236,Material Approved,2027-03-18 03:45,planner-S10,S10
+WO500136,Scheduled,2027-03-21 17:30,planner-S06,S06
+WO500270,Created,2027-03-12 11:41,planner-S09,S09
+WO500233,Scheduled,2027-03-23 19:57,planner-S09,S09
+WO500255,Started,2027-03-15 02:51,planner-S04,S04
+WO500163,Created,2027-03-15 08:11,planner-S08,S08
+WO500166,Started,2027-03-28 17:40,planner-S02,S02
+WO500157,Planned,2027-04-06 16:29,planner-S03,S03
+WO500152,Planned,2027-03-27 19:17,planner-S10,S10
+WO500158,Started,2027-03-23 11:41,planner-S07,S07
+WO500255,Material Received,2027-03-13 19:54,planner-S04,S04
+WO500203,Completed,2027-03-23 17:18,planner-S04,S04
+WO500282,Completed,2027-03-23 23:09,planner-S08,S08
+WO500260,Material Requested,2027-03-17 15:19,planner-S05,S05
+WO500102,Material Requested,2027-03-23 03:28,planner-S03,S03
+WO500169,Material Requested,2027-03-29 16:38,planner-S08,S08
+WO500131,Created,2027-03-13 12:23,planner-S09,S09
+WO500265,Created,2027-03-19 09:33,planner-S03,S03
+WO500249,Planned,2027-03-06 18:30,planner-S03,S03
+WO500157,Completed,2027-04-10 09:37,planner-S03,S03
+WO500307,Completed,2027-03-06 07:18,planner-S11,S11
+WO500295,Material Requested,2027-03-18 10:19,planner-S09,S09
+WO500321,Created,2027-04-01 11:10,planner-S09,S09
+WO500301,Scheduled,2027-04-08 00:58,planner-S10,S10
+WO500157,Scheduled,2027-04-09 03:34,planner-S03,S03
+WO500333,Material Requested,2027-03-18 02:02,planner-S11,S11
+WO500106,Completed,2027-04-14 08:21,planner-S02,S02
+WO500207,Started,2027-03-24 13:42,planner-S07,S07
+WO500113,Scheduled,2027-03-29 08:43,planner-S04,S04
+WO500207,Planned,2027-03-18 22:52,planner-S07,S07
+WO500195,Material Approved,2027-03-22 02:49,planner-S04,S04
+WO500320,Scheduled,2027-03-21 07:00,planner-S07,S07
+WO500283,Completed,2027-04-14 21:30,planner-S06,S06
+WO500236,Created,2027-03-16 10:18,planner-S10,S10
+WO500119,Planned,2027-04-06 18:59,planner-S03,S03
+WO500178,Completed,2027-03-07 19:18,planner-S06,S06
+WO500226,Scheduled,2027-03-20 21:28,planner-S02,S02
+WO500259,Scheduled,2027-03-06 02:40,planner-S03,S03
+WO500192,Material Requested,2027-03-01 19:38,planner-S02,S02
+WO500246,Material Received,2027-03-05 06:39,planner-S03,S03
+WO500174,Material Requested,2027-03-05 22:58,planner-S04,S04
+WO500323,Created,2027-04-05 08:44,planner-S05,S05
+WO500125,Material Approved,2027-03-21 12:59,planner-S03,S03
+WO500199,Material Approved,2027-03-29 05:34,planner-S07,S07
+WO500290,Started,2027-03-19 08:52,planner-S07,S07
+WO500168,Created,2027-03-10 07:41,planner-S08,S08
+WO500226,Material Approved,2027-03-18 11:03,planner-S02,S02
+WO500160,Material Requested,2027-03-19 19:52,planner-S09,S09
+WO500111,Completed,2027-03-25 18:47,planner-S05,S05
+WO500134,Completed,2027-03-03 13:28,planner-S09,S09
+WO500154,Completed,2027-04-13 21:28,planner-S09,S09
+WO500222,Material Received,2027-03-09 22:33,planner-S12,S12
+WO500236,Planned,2027-03-16 16:25,planner-S10,S10
+WO500208,Planned,2027-04-05 19:26,planner-S09,S09
+WO500308,Started,2027-04-16 05:41,planner-S05,S05
+WO500152,Scheduled,2027-03-28 03:05,planner-S10,S10
+WO500241,Started,2027-04-04 16:50,planner-S12,S12
+WO500254,Completed,2027-04-10 12:37,planner-S04,S04
+WO500151,Material Received,2027-04-12 21:55,planner-S11,S11
+WO500214,Material Approved,2027-04-05 10:02,planner-S05,S05
+WO500254,Started,2027-04-10 07:21,planner-S04,S04
+WO500161,Material Approved,2027-03-03 11:30,planner-S09,S09
+WO500334,Planned,2027-04-03 20:39,planner-S09,S09
+WO500289,Planned,2027-03-25 13:51,planner-S07,S07
+WO500183,Created,2027-03-20 10:19,planner-S12,S12
+WO500313,Planned,2027-03-22 18:26,planner-S09,S09
+WO500298,Started,2027-03-24 10:04,planner-S01,S01
+WO500218,Scheduled,2027-04-12 06:11,planner-S02,S02
+WO500121,Completed,2027-03-11 02:37,planner-S11,S11
+WO500179,Material Requested,2027-03-08 18:18,planner-S09,S09
+WO500237,Created,2027-03-06 14:58,planner-S12,S12
+WO500188,Scheduled,2027-03-29 19:54,planner-S02,S02
+WO500198,Planned,2027-03-25 19:59,planner-S01,S01
+WO500153,Created,2027-03-26 08:07,planner-S12,S12
+WO500280,Material Approved,2027-03-06 20:42,planner-S02,S02
+WO500196,Material Received,2027-03-10 15:49,planner-S03,S03
+WO500242,Material Requested,2027-03-09 19:42,planner-S08,S08
+WO500283,Material Requested,2027-04-10 20:26,planner-S06,S06
+WO500253,Planned,2027-03-30 11:26,planner-S07,S07
+WO500225,Completed,2027-04-09 10:22,planner-S06,S06
+WO500253,Planned,2027-03-29 18:55,planner-S07,S07
+WO500107,Material Requested,2027-03-30 16:44,planner-S07,S07
+WO500292,Material Requested,2027-04-06 07:45,planner-S03,S03
+WO500206,Material Received,2027-04-07 02:26,planner-S06,S06
+WO500279,Completed,2027-03-13 11:02,planner-S05,S05
+WO500216,Started,2027-04-05 04:35,planner-S09,S09
+WO500188,Material Requested,2027-03-26 01:08,planner-S02,S02
+WO500215,Material Approved,2027-04-02 10:59,planner-S01,S01
+WO500300,Completed,2027-04-07 12:14,planner-S01,S01
+WO500116,Completed,2027-04-03 12:15,planner-S02,S02
+WO500301,Created,2027-04-05 11:18,planner-S10,S10
+WO500150,Started,2027-03-24 07:07,planner-S09,S09
+WO500215,Completed,2027-04-08 06:04,planner-S01,S01
+WO500181,Started,2027-04-13 17:46,planner-S06,S06
+WO500304,Created,2027-03-04 14:10,planner-S08,S08
+WO500278,Completed,2027-03-15 16:11,planner-S06,S06
+WO500288,Scheduled,2027-03-26 15:35,planner-S01,S01
+WO500214,Material Requested,2027-04-04 11:20,planner-S05,S05
+WO500141,Planned,2027-03-30 18:47,planner-S12,S12
+WO500318,Material Requested,2027-03-07 03:54,planner-S01,S01
+WO500232,Scheduled,2027-03-31 09:24,planner-S02,S02
+WO500174,Created,2027-03-05 12:23,planner-S04,S04
+WO500162,Scheduled,2027-03-02 02:47,planner-S04,S04
+WO500114,Created,2027-03-09 13:28,planner-S07,S07
+WO500295,Material Received,2027-03-20 20:49,planner-S09,S09
+WO500333,Completed,2027-03-21 22:14,planner-S11,S11
+WO500121,Material Received,2027-03-09 21:30,planner-S11,S11
+WO500131,Started,2027-03-20 02:25,planner-S09,S09
+WO500244,Material Received,2027-03-31 19:24,planner-S09,S09
+WO500333,Started,2027-03-21 11:06,planner-S11,S11
+WO500276,Started,2027-04-05 17:49,planner-S11,S11
+WO500100,Scheduled,2027-03-30 21:08,planner-S02,S02
+WO500288,Material Received,2027-03-26 07:30,planner-S01,S01
+WO500101,Planned,2027-03-23 17:52,planner-S03,S03
+WO500150,Scheduled,2027-03-23 12:43,planner-S09,S09
+WO500203,Planned,2027-03-19 18:57,planner-S04,S04
+WO500211,Planned,2027-03-14 18:05,planner-S12,S12
+WO500320,Material Approved,2027-03-16 08:45,planner-S07,S07
+WO500153,Material Requested,2027-03-26 16:37,planner-S12,S12
+WO500122,Scheduled,2027-03-15 05:03,planner-S12,S12
+WO500170,Completed,2027-03-16 07:59,planner-S12,S12
+WO500319,Scheduled,2027-03-05 23:15,planner-S10,S10
+WO500290,Material Approved,2027-03-15 11:03,planner-S07,S07
+WO500128,Material Requested,2027-03-07 23:35,planner-S11,S11
+WO500212,Material Requested,2027-03-06 00:51,planner-S05,S05
+WO500282,Scheduled,2027-03-22 18:22,planner-S08,S08
+WO500134,Scheduled,2027-03-02 23:36,planner-S09,S09
+WO500115,Scheduled,2027-03-21 23:06,planner-S03,S03
+WO500326,Created,2027-03-19 13:46,planner-S01,S01
+WO500204,Completed,2027-03-07 10:12,planner-S08,S08
+WO500265,Scheduled,2027-03-19 17:55,planner-S03,S03
+WO500168,Planned,2027-03-10 17:33,planner-S08,S08
+WO500185,Started,2027-03-05 03:02,planner-S11,S11
+WO500114,Started,2027-03-10 22:24,planner-S07,S07
+WO500334,Completed,2027-04-09 02:47,planner-S09,S09
+WO500239,Completed,2027-03-09 21:19,planner-S05,S05
+WO500305,Planned,2027-04-06 18:58,planner-S03,S03
+WO500232,Material Approved,2027-03-27 18:34,planner-S02,S02
+WO500172,Planned,2027-03-03 14:50,planner-S09,S09
+WO500277,Material Received,2027-04-10 03:48,planner-S08,S08
+WO500316,Completed,2027-04-09 03:36,planner-S06,S06
+WO500193,Completed,2027-03-23 22:27,planner-S06,S06
+WO500287,Started,2027-04-04 12:02,planner-S04,S04
+WO500324,Completed,2027-04-17 00:16,planner-S02,S02
+WO500259,Material Approved,2027-03-04 23:01,planner-S03,S03
+WO500234,Completed,2027-04-13 09:00,planner-S03,S03
+WO500137,Completed,2027-04-01 14:04,planner-S11,S11
+WO500185,Planned,2027-03-01 18:12,planner-S11,S11
+WO500184,Material Received,2027-04-03 20:41,planner-S12,S12
+WO500306,Planned,2027-03-19 18:31,planner-S04,S04
+WO500338,Created,2027-03-16 11:26,planner-S02,S02
+WO500129,Started,2027-03-03 18:00,planner-S12,S12
+WO500276,Scheduled,2027-04-04 22:33,planner-S11,S11
+WO500108,Started,2027-03-15 15:19,planner-S09,S09
+WO500220,Completed,2027-04-08 08:46,planner-S12,S12
+WO500219,Started,2027-03-13 23:01,planner-S05,S05
+WO500289,Created,2027-03-25 08:32,planner-S07,S07
+WO500256,Created,2027-03-17 13:27,planner-S07,S07
+WO500195,Created,2027-03-20 14:44,planner-S04,S04
+WO500105,Completed,2027-04-07 21:48,planner-S02,S02
+WO500218,Material Approved,2027-04-05 03:36,planner-S02,S02
+WO500227,Scheduled,2027-03-29 06:41,planner-S08,S08
+WO500339,Planned,2027-03-05 07:33,planner-S12,S12
+WO500153,Planned,2027-03-26 12:08,planner-S12,S12
+WO500314,Material Requested,2027-04-05 17:08,planner-S10,S10
+WO500279,Material Requested,2027-03-08 16:23,planner-S05,S05
+WO500287,Created,2027-03-28 08:09,planner-S04,S04
+WO500229,Created,2027-03-13 13:00,planner-S06,S06
+WO500281,Material Approved,2027-04-02 01:41,planner-S05,S05
+WO500298,Material Requested,2027-03-17 19:38,planner-S01,S01
+WO500306,Completed,2027-03-23 12:03,planner-S04,S04
+WO500116,Started,2027-04-03 03:05,planner-S02,S02
+WO500286,Material Received,2027-04-17 18:53,planner-S09,S09
+WO500156,Material Received,2027-03-08 12:14,planner-S03,S03
+WO500262,Created,2027-03-24 11:26,planner-S02,S02
+WO500323,Material Requested,2027-04-05 20:12,planner-S05,S05
+WO500285,Created,2027-03-02 11:26,planner-S01,S01
+WO500116,Created,2027-03-25 09:34,planner-S02,S02
+WO500306,Scheduled,2027-03-22 16:57,planner-S04,S04
+WO500278,Scheduled,2027-03-14 04:47,planner-S06,S06
+WO500216,Planned,2027-03-29 18:01,planner-S09,S09
+WO500318,Completed,2027-03-13 13:24,planner-S01,S01
+WO500190,Material Requested,2027-03-18 17:48,planner-S09,S09
+WO500312,Created,2027-04-02 12:47,planner-S12,S12
+WO500151,Created,2027-04-10 13:44,planner-S11,S11
+WO500254,Planned,2027-04-06 06:10,planner-S04,S04
+WO500269,Material Approved,2027-04-02 14:47,planner-S09,S09
+WO500232,Material Received,2027-03-31 02:39,planner-S02,S02
+WO500102,Planned,2027-03-22 23:10,planner-S03,S03
+WO500224,Material Approved,2027-04-07 22:01,planner-S07,S07
+WO500251,Material Requested,2027-03-12 18:43,planner-S07,S07
+WO500265,Started,2027-03-21 02:25,planner-S03,S03
+WO500324,Material Requested,2027-04-09 23:25,planner-S02,S02
+WO500284,Planned,2027-03-04 22:14,planner-S07,S07
+WO500163,Scheduled,2027-03-15 20:20,planner-S08,S08
+WO500175,Started,2027-04-04 05:35,planner-S04,S04
+WO500284,Material Approved,2027-03-06 03:09,planner-S07,S07
+WO500180,Completed,2027-04-14 12:23,planner-S05,S05
+WO500155,Started,2027-03-21 01:46,planner-S06,S06
+WO500104,Created,2027-03-18 12:31,planner-S03,S03
+WO500299,Material Received,2027-03-27 02:43,planner-S04,S04
+WO500182,Scheduled,2027-03-05 20:40,planner-S08,S08
+WO500318,Material Approved,2027-03-08 14:16,planner-S01,S01
+WO500333,Planned,2027-03-17 20:07,planner-S11,S11
+WO500267,Scheduled,2027-03-14 20:56,planner-S03,S03
+WO500198,Scheduled,2027-03-29 16:55,planner-S01,S01
+WO500115,Planned,2027-03-19 14:51,planner-S03,S03
+WO500136,Created,2027-03-19 07:38,planner-S06,S06
+WO500157,Started,2027-04-09 23:37,planner-S03,S03
+WO500242,Scheduled,2027-03-11 23:30,planner-S08,S08
+WO500143,Planned,2027-03-01 19:44,planner-S06,S06
+WO500321,Material Requested,2027-04-01 23:23,planner-S09,S09
+WO500168,Completed,2027-03-14 03:21,planner-S08,S08
+WO500251,Created,2027-03-12 08:08,planner-S07,S07
+WO500213,Completed,2027-04-08 22:47,planner-S12,S12
+WO500176,Started,2027-04-11 03:55,planner-S01,S01
+WO500112,Planned,2027-03-01 17:33,planner-S03,S03
+WO500326,Material Received,2027-03-25 15:45,planner-S01,S01
+WO500136,Completed,2027-03-22 13:40,planner-S06,S06
+WO500224,Planned,2027-04-06 20:11,planner-S07,S07
+WO500305,Completed,2027-04-10 13:01,planner-S03,S03
+WO500283,Material Received,2027-04-13 00:24,planner-S06,S06
+WO500148,Material Received,2027-03-20 03:40,planner-S05,S05
+WO500245,Created,2027-03-17 14:40,planner-S04,S04
+WO500159,Material Received,2027-03-12 15:30,planner-S12,S12
+WO500323,Started,2027-04-11 06:21,planner-S05,S05
+WO500268,Started,2027-03-26 08:18,planner-S03,S03
+WO500260,Material Approved,2027-03-18 09:57,planner-S05,S05
+WO500173,Planned,2027-04-06 19:15,planner-S11,S11
+WO500183,Completed,2027-03-23 23:08,planner-S12,S12
+WO500186,Scheduled,2027-03-13 06:25,planner-S06,S06
+WO500123,Completed,2027-03-31 06:51,planner-S03,S03
+WO500101,Material Requested,2027-03-23 23:44,planner-S03,S03
+WO500182,Started,2027-03-07 00:13,planner-S08,S08
+WO500213,Created,2027-04-05 12:06,planner-S12,S12
+WO500262,Completed,2027-04-03 00:20,planner-S02,S02
+WO500231,Material Received,2027-03-22 11:56,planner-S01,S01
+WO500286,Created,2027-04-10 14:23,planner-S09,S09
+WO500155,Scheduled,2027-03-20 12:41,planner-S06,S06
+WO500295,Completed,2027-03-22 14:20,planner-S09,S09
+WO500132,Scheduled,2027-03-16 12:07,planner-S01,S01
+WO500231,Material Requested,2027-03-20 01:13,planner-S01,S01
+WO500262,Material Received,2027-04-01 01:27,planner-S02,S02
+WO500266,Planned,2027-03-11 14:27,planner-S09,S09
+WO500130,Planned,2027-04-08 19:06,planner-S08,S08
+WO500318,Scheduled,2027-03-12 09:06,planner-S01,S01
+WO500264,Material Approved,2027-03-21 11:39,planner-S02,S02
+WO500282,Planned,2027-03-19 17:54,planner-S08,S08
+WO500111,Material Received,2027-03-24 13:56,planner-S05,S05
+WO500249,Created,2027-03-06 08:18,planner-S03,S03
+WO500326,Planned,2027-03-19 15:01,planner-S01,S01
+WO500273,Planned,2027-04-07 21:50,planner-S08,S08
+WO500263,Scheduled,2027-03-20 17:47,planner-S04,S04
+WO500200,Material Requested,2027-03-16 23:39,planner-S09,S09
+WO500105,Scheduled,2027-04-07 01:55,planner-S02,S02
+WO500193,Planned,2027-03-19 18:38,planner-S06,S06
+WO500176,Material Approved,2027-04-05 03:54,planner-S01,S01
+WO500107,Completed,2027-04-04 15:08,planner-S07,S07
+WO500326,Material Approved,2027-03-20 22:35,planner-S01,S01
+WO500257,Scheduled,2027-03-05 20:02,planner-S12,S12
+WO500187,Material Approved,2027-04-11 21:31,planner-S11,S11
+WO500116,Planned,2027-03-25 14:29,planner-S02,S02
+WO500150,Material Approved,2027-03-19 11:28,planner-S09,S09
+WO500192,Material Approved,2027-03-03 01:06,planner-S02,S02
+WO500205,Completed,2027-04-04 16:54,planner-S02,S02
+WO500144,Created,2027-04-02 08:07,planner-S03,S03
+WO500112,Started,2027-03-04 19:55,planner-S03,S03
+WO500164,Scheduled,2027-03-21 10:43,planner-S12,S12
+WO500256,Completed,2027-03-25 21:42,planner-S07,S07
+WO500287,Planned,2027-03-28 13:55,planner-S04,S04
+WO500325,Started,2027-04-06 14:06,planner-S06,S06
+WO500164,Material Requested,2027-03-19 20:02,planner-S12,S12
+WO500149,Scheduled,2027-03-09 23:25,planner-S05,S05
+WO500200,Completed,2027-03-21 22:55,planner-S09,S09
+WO500127,Planned,2027-03-06 15:41,planner-S10,S10
+WO500258,Planned,2027-03-25 18:32,planner-S06,S06
+WO500261,Created,2027-03-03 14:12,planner-S02,S02
+WO500171,Scheduled,2027-04-05 23:36,planner-S07,S07
+WO500335,Material Received,2027-04-13 06:53,planner-S09,S09
+WO500229,Material Requested,2027-03-13 20:30,planner-S06,S06
+WO500156,Material Requested,2027-03-07 00:45,planner-S03,S03
+WO500189,Material Approved,2027-04-09 19:58,planner-S03,S03
+WO500294,Scheduled,2027-03-25 08:14,planner-S05,S05
+WO500118,Material Requested,2027-03-11 22:27,planner-S01,S01
+WO500203,Created,2027-03-19 13:46,planner-S04,S04
+WO500171,Planned,2027-03-30 19:43,planner-S07,S07
+WO500204,Created,2027-03-02 10:41,planner-S08,S08
+WO500262,Material Approved,2027-03-25 13:35,planner-S02,S02
+WO500181,Material Received,2027-04-12 11:37,planner-S06,S06
+WO500155,Created,2027-03-18 09:14,planner-S06,S06
+WO500277,Material Requested,2027-04-08 23:51,planner-S08,S08
+WO500219,Created,2027-03-08 14:06,planner-S05,S05
+WO500169,Completed,2027-04-01 22:44,planner-S08,S08
+WO500146,Scheduled,2027-03-21 08:21,planner-S11,S11
+WO500288,Material Requested,2027-03-21 21:17,planner-S01,S01
+WO500275,Material Requested,2027-03-11 19:27,planner-S01,S01
+WO500271,Planned,2027-04-03 20:03,planner-S03,S03
+WO500335,Planned,2027-04-08 21:40,planner-S09,S09
+WO500195,Completed,2027-03-26 10:48,planner-S04,S04
+WO500309,Started,2027-03-09 19:57,planner-S01,S01
+WO500326,Started,2027-03-27 07:50,planner-S01,S01
+WO500305,Started,2027-04-09 22:59,planner-S03,S03
+WO500317,Started,2027-03-07 21:18,planner-S04,S04
+WO500275,Planned,2027-03-11 16:43,planner-S01,S01
+WO500211,Material Requested,2027-03-14 22:24,planner-S12,S12
+WO500249,Material Received,2027-03-09 01:50,planner-S03,S03
+WO500127,Started,2027-03-09 19:54,planner-S10,S10
+WO500203,Scheduled,2027-03-22 07:42,planner-S04,S04
+WO500196,Started,2027-03-11 17:06,planner-S03,S03
+WO500125,Started,2027-03-23 09:21,planner-S03,S03
+WO500135,Completed,2027-04-10 08:41,planner-S05,S05
+WO500288,Planned,2027-03-21 17:27,planner-S01,S01
+WO500311,Started,2027-03-08 00:33,planner-S04,S04
+WO500324,Scheduled,2027-04-16 01:55,planner-S02,S02
+WO500180,Material Received,2027-04-12 14:24,planner-S05,S05
+WO500312,Started,2027-04-06 01:15,planner-S12,S12
+WO500214,Scheduled,2027-04-11 05:37,planner-S05,S05
+WO500119,Material Requested,2027-04-07 19:51,planner-S03,S03
+WO500182,Planned,2027-03-03 20:58,planner-S08,S08
+WO500196,Planned,2027-03-08 11:43,planner-S03,S03
+WO500147,Planned,2027-03-27 19:40,planner-S11,S11
+WO500185,Planned,2027-03-02 10:43,planner-S11,S11
+WO500295,Scheduled,2027-03-21 03:01,planner-S09,S09
+WO500261,Started,2027-03-10 15:05,planner-S02,S02
+WO500199,Created,2027-03-27 15:15,planner-S07,S07
+WO500200,Material Received,2027-03-20 10:36,planner-S09,S09
+WO500264,Material Received,2027-03-25 02:39,planner-S02,S02
+WO500155,Planned,2027-03-18 21:53,planner-S06,S06
+WO500142,Material Requested,2027-03-26 19:18,planner-S02,S02
+WO500230,Material Approved,2027-04-07 02:33,planner-S07,S07
+WO500269,Planned,2027-04-01 12:27,planner-S09,S09
+WO500150,Completed,2027-03-24 21:20,planner-S09,S09
+WO500224,Started,2027-04-11 08:16,planner-S07,S07
+WO500123,Material Received,2027-03-29 12:54,planner-S03,S03
+WO500301,Planned,2027-04-05 15:04,planner-S10,S10
+WO500279,Material Received,2027-03-11 06:35,planner-S05,S05
+WO500131,Completed,2027-03-20 12:57,planner-S09,S09
+WO500101,Completed,2027-03-28 15:10,planner-S03,S03
+WO500325,Material Received,2027-04-05 23:17,planner-S06,S06
+WO500148,Completed,2027-03-21 21:02,planner-S05,S05
+WO500270,Completed,2027-03-19 15:20,planner-S09,S09
+WO500303,Material Received,2027-03-25 15:11,planner-S09,S09
+WO500260,Material Received,2027-03-22 04:40,planner-S05,S05
+WO500263,Material Approved,2027-03-16 00:55,planner-S04,S04
+WO500276,Material Approved,2027-04-03 10:34,planner-S11,S11
+WO500328,Started,2027-03-14 16:18,planner-S07,S07
+WO500286,Scheduled,2027-04-18 01:22,planner-S09,S09
+WO500185,Material Requested,2027-03-01 21:50,planner-S11,S11
+WO500257,Material Requested,2027-03-03 18:59,planner-S12,S12
+WO500200,Material Approved,2027-03-18 10:19,planner-S09,S09
+WO500178,Material Approved,2027-03-05 04:24,planner-S06,S06
+WO500193,Created,2027-03-18 13:37,planner-S06,S06
+WO500241,Material Approved,2027-04-02 11:05,planner-S12,S12
+WO500120,Scheduled,2027-03-03 00:28,planner-S11,S11
+WO500325,Planned,2027-04-03 17:50,planner-S06,S06
+WO500228,Scheduled,2027-03-08 22:55,planner-S02,S02
+WO500181,Planned,2027-04-10 17:35,planner-S06,S06
+WO500127,Material Approved,2027-03-07 19:23,planner-S10,S10
+WO500158,Scheduled,2027-03-22 18:58,planner-S07,S07
+WO500137,Started,2027-04-01 00:46,planner-S11,S11
+WO500317,Planned,2027-03-02 12:38,planner-S04,S04
+WO500181,Material Approved,2027-04-11 21:25,planner-S06,S06
+WO500316,Planned,2027-04-04 22:38,planner-S06,S06
+WO500121,Started,2027-03-10 18:24,planner-S11,S11
+WO500302,Planned,2027-03-11 15:38,planner-S01,S01
+WO500330,Material Requested,2027-03-30 19:07,planner-S09,S09
+WO500210,Completed,2027-03-14 21:23,planner-S04,S04
+WO500170,Planned,2027-03-14 15:57,planner-S12,S12
+WO500218,Material Requested,2027-04-04 02:00,planner-S02,S02
+WO500238,Material Requested,2027-03-18 20:39,planner-S01,S01
+WO500160,Material Approved,2027-03-21 06:10,planner-S09,S09
+WO500201,Completed,2027-04-01 03:08,planner-S01,S01
+WO500155,Material Requested,2027-03-18 17:38,planner-S06,S06
+WO500233,Material Requested,2027-03-18 18:00,planner-S09,S09
+WO500117,Created,2027-03-13 13:01,planner-S08,S08
+WO500153,Material Received,2027-03-28 00:10,planner-S12,S12
+WO500295,Planned,2027-03-17 17:51,planner-S09,S09
+WO500211,Completed,2027-03-18 01:52,planner-S12,S12
+WO500212,Scheduled,2027-03-12 16:23,planner-S05,S05
+WO500293,Planned,2027-04-02 13:38,planner-S05,S05
+WO500310,Material Requested,2027-03-26 05:01,planner-S05,S05
+WO500185,Scheduled,2027-03-04 03:38,planner-S11,S11
+WO500179,Material Approved,2027-03-10 01:05,planner-S09,S09
+WO500123,Material Requested,2027-03-28 02:32,planner-S03,S03
+WO500311,Material Approved,2027-03-04 00:15,planner-S04,S04
+WO500243,Material Requested,2027-03-02 23:24,planner-S07,S07
+WO500187,Started,2027-04-13 21:26,planner-S11,S11
+WO500177,Created,2027-03-28 08:52,planner-S08,S08
+WO500173,Scheduled,2027-04-08 11:10,planner-S11,S11
+WO500304,Material Requested,2027-03-04 19:32,planner-S08,S08
+WO500206,Planned,2027-04-05 16:30,planner-S06,S06
+WO500168,Scheduled,2027-03-13 06:58,planner-S08,S08
+WO500102,Scheduled,2027-03-26 03:09,planner-S03,S03
+WO500108,Planned,2027-03-10 14:30,planner-S09,S09
+WO500105,Material Approved,2027-04-03 01:49,planner-S02,S02
+WO500271,Material Approved,2027-04-04 18:09,planner-S03,S03
+WO500109,Material Requested,2027-04-08 21:04,planner-S05,S05
+WO500235,Created,2027-04-01 07:56,planner-S03,S03
+WO500304,Material Approved,2027-03-05 09:23,planner-S08,S08
+WO500281,Planned,2027-04-01 17:08,planner-S05,S05
+WO500238,Scheduled,2027-03-24 16:51,planner-S01,S01
+WO500287,Material Approved,2027-03-29 18:07,planner-S04,S04
+WO500230,Completed,2027-04-12 23:26,planner-S07,S07
+WO500219,Scheduled,2027-03-13 03:17,planner-S05,S05
+WO500126,Started,2027-04-08 18:50,planner-S06,S06
+WO500210,Started,2027-03-14 12:27,planner-S04,S04
+WO500138,Created,2027-03-19 09:57,planner-S03,S03
+WO500336,Created,2027-04-04 11:55,planner-S01,S01
+WO500108,Material Requested,2027-03-10 17:38,planner-S09,S09
+WO500119,Material Received,2027-04-09 22:01,planner-S03,S03
+WO500197,Created,2027-03-01 12:55,planner-S09,S09
+WO500310,Material Approved,2027-03-27 00:39,planner-S05,S05
+WO500215,Planned,2027-03-31 17:04,planner-S01,S01
+WO500192,Planned,2027-03-01 15:54,planner-S02,S02
+WO500100,Completed,2027-04-01 05:33,planner-S02,S02
+WO500266,Started,2027-03-16 09:01,planner-S09,S09
+WO500126,Material Received,2027-04-07 00:29,planner-S06,S06
+WO500273,Material Requested,2027-04-08 03:39,planner-S08,S08
+WO500322,Material Requested,2027-03-26 20:09,planner-S07,S07
+WO500329,Created,2027-03-09 12:10,planner-S10,S10
+WO500303,Planned,2027-03-19 18:07,planner-S09,S09
+WO500122,Created,2027-03-12 14:42,planner-S12,S12
+WO500230,Planned,2027-04-05 19:20,planner-S07,S07
+WO500108,Completed,2027-03-15 16:32,planner-S09,S09
+WO500166,Created,2027-03-22 10:57,planner-S02,S02
+WO500179,Material Received,2027-03-13 03:59,planner-S09,S09
+WO500233,Material Approved,2027-03-19 03:43,planner-S09,S09
+WO500238,Started,2027-03-25 08:06,planner-S01,S01
+WO500247,Material Approved,2027-03-04 04:15,planner-S01,S01
+WO500119,Created,2027-04-06 12:28,planner-S03,S03
+WO500276,Material Requested,2027-04-02 17:07,planner-S11,S11
+WO500293,Created,2027-04-02 07:43,planner-S05,S05
+WO500136,Planned,2027-03-19 12:27,planner-S06,S06
+WO500213,Material Requested,2027-04-05 23:04,planner-S12,S12
+WO500282,Started,2027-03-23 11:11,planner-S08,S08
+WO500264,Created,2027-03-19 11:33,planner-S02,S02
+WO500335,Started,2027-04-14 06:25,planner-S09,S09
+WO500291,Scheduled,2027-04-04 02:27,planner-S08,S08
+WO500185,Created,2027-03-01 12:28,planner-S11,S11
+WO500209,Material Received,2027-04-11 23:49,planner-S02,S02
+WO500110,Started,2027-04-07 16:10,planner-S04,S04
+WO500198,Material Received,2027-03-29 11:21,planner-S01,S01
+WO500211,Created,2027-03-14 11:43,planner-S12,S12
+WO500303,Material Approved,2027-03-20 20:32,planner-S09,S09
+WO500141,Material Received,2027-04-02 10:14,planner-S12,S12
+WO500143,Completed,2027-03-02 18:40,planner-S06,S06
+WO500293,Material Received,2027-04-09 04:49,planner-S05,S05
+WO500172,Completed,2027-03-09 04:38,planner-S09,S09
+WO500189,Material Requested,2027-04-08 22:19,planner-S03,S03
+WO500103,Scheduled,2027-04-13 01:46,planner-S06,S06
+WO500315,Started,2027-03-28 23:17,planner-S02,S02
+WO500270,Scheduled,2027-03-18 09:34,planner-S09,S09
+WO500148,Planned,2027-03-13 21:27,planner-S05,S05
+WO500279,Created,2027-03-08 10:30,planner-S05,S05
+WO500235,Completed,2027-04-04 18:14,planner-S03,S03
+WO500201,Started,2027-03-31 15:24,planner-S01,S01
+WO500122,Material Approved,2027-03-14 05:29,planner-S12,S12
+WO500219,Completed,2027-03-14 03:29,planner-S05,S05
+WO500215,Planned,2027-03-30 18:56,planner-S01,S01
+WO500280,Started,2027-03-12 21:22,planner-S02,S02
+WO500115,Started,2027-03-22 19:44,planner-S03,S03
+WO500165,Started,2027-03-27 11:50,planner-S10,S10
+WO500315,Material Requested,2027-03-22 20:17,planner-S02,S02
+WO500103,Material Received,2027-04-12 13:03,planner-S06,S06
+WO500331,Scheduled,2027-03-25 07:15,planner-S01,S01
+WO500320,Created,2027-03-15 08:39,planner-S07,S07
+WO500258,Material Requested,2027-03-26 00:00,planner-S06,S06
+WO500270,Started,2027-03-19 04:22,planner-S09,S09
+WO500203,Material Requested,2027-03-19 23:18,planner-S04,S04
+WO500118,Planned,2027-03-11 19:50,planner-S01,S01
+WO500164,Completed,2027-03-22 21:27,planner-S12,S12
+WO500235,Material Received,2027-04-03 10:21,planner-S03,S03
+WO500190,Created,2027-03-18 07:32,planner-S09,S09
+WO500329,Scheduled,2027-03-11 12:46,planner-S10,S10
+WO500255,Completed,2027-03-15 16:57,planner-S04,S04
+WO500217,Material Approved,2027-04-09 11:36,planner-S09,S09
+WO500167,Completed,2027-03-25 12:01,planner-S05,S05
+WO500269,Material Requested,2027-04-01 16:01,planner-S09,S09
+WO500314,Material Approved,2027-04-06 10:15,planner-S10,S10
+WO500252,Planned,2027-03-05 18:24,planner-S10,S10
+WO500331,Material Approved,2027-03-21 17:55,planner-S01,S01
+WO500214,Material Received,2027-04-11 00:22,planner-S05,S05
+WO500290,Completed,2027-03-19 19:43,planner-S07,S07
+WO500128,Material Approved,2027-03-08 21:46,planner-S11,S11
+WO500311,Material Received,2027-03-06 23:04,planner-S04,S04
+WO500147,Material Received,2027-03-29 18:04,planner-S11,S11
+WO500135,Material Requested,2027-04-02 22:45,planner-S05,S05
+WO500154,Material Received,2027-04-11 23:07,planner-S09,S09
+WO500133,Completed,2027-04-04 01:05,planner-S08,S08
+WO500248,Scheduled,2027-04-14 21:41,planner-S07,S07
+WO500298,Scheduled,2027-03-23 09:17,planner-S01,S01
+WO500216,Scheduled,2027-04-04 09:30,planner-S09,S09
+WO500139,Material Requested,2027-03-08 21:39,planner-S06,S06
+WO500262,Scheduled,2027-04-01 14:21,planner-S02,S02
+WO500124,Material Requested,2027-03-09 00:33,planner-S10,S10
+WO500158,Completed,2027-03-23 20:26,planner-S07,S07
+WO500118,Created,2027-03-11 10:47,planner-S01,S01
+WO500280,Completed,2027-03-13 05:05,planner-S02,S02
+WO500130,Material Approved,2027-04-10 18:57,planner-S08,S08
+WO500309,Planned,2027-03-08 16:28,planner-S01,S01
+WO500108,Scheduled,2027-03-14 14:49,planner-S09,S09
+WO500269,Started,2027-04-07 00:22,planner-S09,S09
+WO500238,Planned,2027-03-18 16:22,planner-S01,S01
+WO500283,Started,2027-04-14 06:02,planner-S06,S06
+WO500325,Material Approved,2027-04-04 22:25,planner-S06,S06
+WO500303,Material Requested,2027-03-20 02:42,planner-S09,S09
+WO500112,Material Approved,2027-03-02 22:12,planner-S03,S03
+WO500262,Material Requested,2027-03-24 18:16,planner-S02,S02
+WO500146,Started,2027-03-22 16:16,planner-S11,S11
+WO500221,Material Received,2027-04-05 09:54,planner-S05,S05
+WO500204,Scheduled,2027-03-05 22:44,planner-S08,S08
+WO500139,Material Approved,2027-03-09 08:35,planner-S06,S06
+WO500253,Completed,2027-04-03 19:18,planner-S07,S07
+WO500294,Started,2027-03-26 11:15,planner-S05,S05
+WO500250,Scheduled,2027-03-16 12:52,planner-S11,S11
+WO500122,Planned,2027-03-12 19:29,planner-S12,S12
+WO500110,Completed,2027-04-07 22:00,planner-S04,S04
+WO500110,Scheduled,2027-04-06 13:50,planner-S04,S04
+WO500135,Material Received,2027-04-08 14:59,planner-S05,S05
+WO500206,Material Requested,2027-04-05 20:40,planner-S06,S06
+WO500197,Scheduled,2027-03-07 05:09,planner-S09,S09
+WO500139,Planned,2027-03-08 16:54,planner-S06,S06
+WO500301,Material Received,2027-04-07 15:50,planner-S10,S10
+WO500118,Completed,2027-03-18 16:14,planner-S01,S01
+WO500213,Material Received,2027-04-07 20:51,planner-S12,S12
+WO500230,Material Requested,2027-04-05 23:30,planner-S07,S07
+WO500207,Created,2027-03-18 15:25,planner-S07,S07
+WO500194,Started,2027-03-31 07:44,planner-S10,S10
+WO500292,Material Received,2027-04-08 16:16,planner-S03,S03
+WO500156,Completed,2027-03-09 15:47,planner-S03,S03
+WO500172,Started,2027-03-08 15:30,planner-S09,S09
+WO500237,Completed,2027-03-11 02:03,planner-S12,S12
+WO500124,Completed,2027-03-12 13:59,planner-S10,S10
+WO500264,Planned,2027-03-19 23:03,planner-S02,S02
+WO500215,Scheduled,2027-04-06 16:25,planner-S01,S01
+WO500274,Created,2027-04-05 15:08,planner-S06,S06
+WO500222,Material Approved,2027-03-09 01:19,planner-S12,S12
+WO500221,Planned,2027-04-01 22:26,planner-S05,S05
+WO500218,Planned,2027-04-03 22:01,planner-S02,S02
+WO500314,Completed,2027-04-09 06:58,planner-S10,S10
+WO500165,Material Approved,2027-03-25 08:16,planner-S10,S10
+WO500288,Created,2027-03-21 12:16,planner-S01,S01
+WO500296,Created,2027-04-05 13:07,planner-S03,S03
+WO500102,Completed,2027-03-27 05:12,planner-S03,S03
+WO500146,Material Requested,2027-03-19 00:51,planner-S11,S11
+WO500119,Material Requested,2027-04-06 23:11,planner-S03,S03
+WO500333,Scheduled,2027-03-20 18:13,planner-S11,S11
+WO500321,Started,2027-04-04 22:46,planner-S09,S09
+WO500337,Created,2027-03-29 10:08,planner-S10,S10
+WO500123,Scheduled,2027-03-29 22:36,planner-S03,S03
+WO500312,Material Approved,2027-04-03 15:09,planner-S12,S12
+WO500166,Material Requested,2027-03-22 18:39,planner-S02,S02
+WO500144,Started,2027-04-03 06:52,planner-S03,S03
+WO500337,Completed,2027-03-31 10:15,planner-S10,S10
+WO500269,Created,2027-04-01 07:46,planner-S09,S09
+WO500211,Scheduled,2027-03-16 21:29,planner-S12,S12
+WO500152,Created,2027-03-27 12:52,planner-S10,S10
+WO500195,Scheduled,2027-03-24 17:07,planner-S04,S04
+WO500189,Scheduled,2027-04-10 16:24,planner-S03,S03
+WO500114,Completed,2027-03-11 05:22,planner-S07,S07
+WO500336,Planned,2027-04-04 23:17,planner-S01,S01
+WO500217,Created,2027-04-07 12:28,planner-S09,S09
+WO500334,Material Approved,2027-04-05 02:21,planner-S09,S09
+WO500112,Material Requested,2027-03-01 23:20,planner-S03,S03
+WO500327,Created,2027-03-03 12:31,planner-S09,S09
+WO500327,Material Requested,2027-03-03 22:44,planner-S09,S09
+WO500339,Material Approved,2027-03-06 17:34,planner-S12,S12
+WO500158,Material Requested,2027-03-17 19:46,planner-S07,S07
+WO500251,Started,2027-03-17 12:31,planner-S07,S07
+WO500151,Planned,2027-04-10 20:25,planner-S11,S11
+WO500214,Planned,2027-04-04 06:31,planner-S05,S05
+WO500174,Planned,2027-03-05 19:52,planner-S04,S04
+WO500280,Planned,2027-03-05 17:50,planner-S02,S02
+WO500193,Material Approved,2027-03-20 18:07,planner-S06,S06
+WO500155,Material Requested,2027-03-19 02:39,planner-S06,S06
+WO500113,Started,2027-03-30 18:18,planner-S04,S04
+WO500274,Completed,2027-04-11 04:07,planner-S06,S06
+WO500149,Material Requested,2027-03-04 23:35,planner-S05,S05
+WO500176,Completed,2027-04-11 12:18,planner-S01,S01
+WO500100,Started,2027-03-31 20:49,planner-S02,S02
+WO500231,Created,2027-03-19 11:54,planner-S01,S01
+WO500112,Material Received,2027-03-04 01:12,planner-S03,S03
+WO500244,Completed,2027-04-02 06:17,planner-S09,S09
+WO500103,Material Requested,2027-04-10 14:04,planner-S06,S06
+WO500103,Planned,2027-04-09 21:30,planner-S06,S06
+WO500264,Started,2027-03-26 14:01,planner-S02,S02
+WO500329,Started,2027-03-12 16:23,planner-S10,S10
+WO500163,Planned,2027-03-15 12:57,planner-S08,S08
+WO500216,Material Approved,2027-03-30 18:33,planner-S09,S09
+WO500136,Material Requested,2027-03-19 15:19,planner-S06,S06
+WO500335,Scheduled,2027-04-13 15:46,planner-S09,S09
+WO500203,Started,2027-03-23 02:37,planner-S04,S04
+WO500330,Material Received,2027-04-05 10:36,planner-S09,S09
+WO500306,Started,2027-03-23 07:26,planner-S04,S04
+WO500182,Planned,2027-03-03 13:17,planner-S08,S08
+WO500290,Planned,2027-03-13 18:58,planner-S07,S07
+WO500210,Material Received,2027-03-13 07:22,planner-S04,S04
+WO500239,Material Received,2027-03-07 20:33,planner-S05,S05
+WO500271,Material Requested,2027-04-03 21:26,planner-S03,S03
+WO500108,Material Approved,2027-03-11 19:11,planner-S09,S09
+WO500189,Completed,2027-04-11 16:01,planner-S03,S03
+WO500140,Completed,2027-04-03 07:24,planner-S06,S06
+WO500226,Planned,2027-03-17 08:09,planner-S02,S02
+WO500111,Created,2027-03-19 14:30,planner-S05,S05
+WO500157,Material Requested,2027-04-06 21:38,planner-S03,S03
+WO500247,Material Requested,2027-03-02 20:46,planner-S01,S01
+WO500255,Planned,2027-03-06 17:51,planner-S04,S04
+WO500159,Started,2027-03-14 04:17,planner-S12,S12
+WO500209,Planned,2027-04-08 13:08,planner-S02,S02
+WO500279,Planned,2027-03-08 12:50,planner-S05,S05
+WO500106,Scheduled,2027-04-13 01:20,planner-S02,S02
+WO500241,Created,2027-04-01 15:29,planner-S12,S12
+WO500129,Planned,2027-03-01 18:37,planner-S12,S12
+WO500204,Planned,2027-03-02 14:21,planner-S08,S08
+WO500191,Planned,2027-04-02 15:55,planner-S09,S09
+WO500220,Material Approved,2027-04-06 09:36,planner-S12,S12
+WO500238,Material Requested,2027-03-19 14:43,planner-S01,S01
+WO500242,Planned,2027-03-09 16:28,planner-S08,S08
+WO500233,Material Received,2027-03-23 05:32,planner-S09,S09
+WO500120,Planned,2027-03-02 16:27,planner-S11,S11
+WO500160,Planned,2027-03-19 16:06,planner-S09,S09
+WO500299,Started,2027-03-28 13:12,planner-S04,S04
+WO500238,Material Received,2027-03-24 14:51,planner-S01,S01
+WO500327,Material Approved,2027-03-05 04:39,planner-S09,S09
+WO500319,Planned,2027-03-02 16:42,planner-S10,S10
+WO500124,Planned,2027-03-09 11:11,planner-S10,S10
+WO500148,Started,2027-03-21 05:28,planner-S05,S05
+WO500311,Planned,2027-03-02 21:02,planner-S04,S04
+WO500301,Started,2027-04-09 03:43,planner-S10,S10
+WO500172,Scheduled,2027-03-07 16:43,planner-S09,S09
+WO500153,Scheduled,2027-03-28 03:54,planner-S12,S12
+WO500318,Material Received,2027-03-12 01:09,planner-S01,S01
+WO500139,Completed,2027-03-11 19:58,planner-S06,S06
+WO500204,Material Approved,2027-03-04 03:28,planner-S08,S08
+WO500135,Planned,2027-04-02 16:44,planner-S05,S05
+WO500248,Material Approved,2027-04-09 05:23,planner-S07,S07
+WO500330,Material Approved,2027-03-31 19:35,planner-S09,S09
+WO500101,Material Requested,2027-03-24 10:42,planner-S03,S03
+WO500291,Planned,2027-04-03 20:55,planner-S08,S08
+WO500308,Completed,2027-04-16 16:53,planner-S05,S05
+WO500274,Material Approved,2027-04-07 19:11,planner-S06,S06
+WO500115,Completed,2027-03-23 05:20,planner-S03,S03
+WO500147,Completed,2027-03-31 08:52,planner-S11,S11
+WO500154,Scheduled,2027-04-12 08:29,planner-S09,S09
+WO500142,Material Approved,2027-03-28 00:35,planner-S02,S02
+WO500269,Material Received,2027-04-05 22:44,planner-S09,S09
+WO500317,Scheduled,2027-03-06 12:07,planner-S04,S04
+WO500267,Created,2027-03-14 10:32,planner-S03,S03
+WO500205,Planned,2027-04-02 21:55,planner-S02,S02
+WO500166,Completed,2027-03-29 10:25,planner-S02,S02
+WO500312,Completed,2027-04-06 13:41,planner-S12,S12
+WO500292,Started,2027-04-10 03:38,planner-S03,S03
+WO500315,Created,2027-03-22 10:17,planner-S02,S02
+WO500310,Started,2027-03-30 13:03,planner-S05,S05
+WO500277,Planned,2027-04-08 19:32,planner-S08,S08
+WO500322,Created,2027-03-26 12:00,planner-S07,S07
+WO500195,Planned,2027-03-21 12:22,planner-S04,S04
+WO500322,Material Received,2027-03-31 15:47,planner-S07,S07
+WO500256,Started,2027-03-25 15:10,planner-S07,S07
+WO500317,Material Received,2027-03-06 07:44,planner-S04,S04
+WO500161,Planned,2027-03-02 00:36,planner-S09,S09
+WO500240,Started,2027-03-24 01:36,planner-S06,S06
+WO500226,Material Requested,2027-03-16 23:08,planner-S02,S02
+WO500213,Scheduled,2027-04-08 05:02,planner-S12,S12
+WO500249,Completed,2027-03-10 16:12,planner-S03,S03
+WO500221,Material Requested,2027-04-02 04:05,planner-S05,S05
+WO500208,Material Requested,2027-04-06 01:21,planner-S09,S09
+WO500243,Material Approved,2027-03-04 15:08,planner-S07,S07
+WO500202,Material Requested,2027-04-10 17:34,planner-S11,S11
+WO500123,Material Approved,2027-03-28 23:47,planner-S03,S03
+WO500144,Planned,2027-04-02 13:43,planner-S03,S03
+WO500272,Created,2027-03-12 12:38,planner-S02,S02
+WO500184,Started,2027-04-05 07:21,planner-S12,S12
+WO500339,Material Requested,2027-03-04 19:27,planner-S12,S12
+WO500118,Material Approved,2027-03-12 18:40,planner-S01,S01
+WO500105,Started,2027-04-07 12:54,planner-S02,S02
+WO500200,Planned,2027-03-16 18:02,planner-S09,S09
+WO500164,Created,2027-03-19 07:46,planner-S12,S12
+WO500305,Scheduled,2027-04-08 17:40,planner-S03,S03
+WO500154,Started,2027-04-13 17:32,planner-S09,S09
+WO500248,Planned,2027-04-07 19:22,planner-S07,S07
+WO500189,Planned,2027-04-08 17:41,planner-S03,S03
+WO500130,Started,2027-04-12 12:09,planner-S08,S08
+WO500284,Scheduled,2027-03-11 10:45,planner-S07,S07
+WO500272,Planned,2027-03-12 18:29,planner-S02,S02
+WO500165,Created,2027-03-23 11:00,planner-S10,S10
+WO500193,Material Received,2027-03-21 20:31,planner-S06,S06
+WO500247,Started,2027-03-09 09:42,planner-S01,S01
+WO500246,Material Approved,2027-03-04 14:14,planner-S03,S03
+WO500339,Started,2027-03-08 16:14,planner-S12,S12
+WO500216,Completed,2027-04-05 13:43,planner-S09,S09
+WO500125,Completed,2027-03-23 22:31,planner-S03,S03
+WO500225,Started,2027-04-09 02:41,planner-S06,S06
+WO500209,Created,2027-04-08 08:55,planner-S02,S02
+WO500241,Planned,2027-04-01 20:43,planner-S12,S12
+WO500331,Created,2027-03-20 08:37,planner-S01,S01
+WO500259,Planned,2027-03-03 20:35,planner-S03,S03
+WO500222,Scheduled,2027-03-10 03:50,planner-S12,S12
+WO500170,Scheduled,2027-03-14 21:47,planner-S12,S12
+WO500258,Completed,2027-03-28 16:15,planner-S06,S06
+WO500176,Created,2027-04-03 14:11,planner-S01,S01
+WO500232,Created,2027-03-26 11:15,planner-S02,S02
+WO500141,Scheduled,2027-04-02 17:01,planner-S12,S12
+WO500106,Material Requested,2027-04-09 19:07,planner-S02,S02
+WO500259,Completed,2027-03-07 18:55,planner-S03,S03
+WO500287,Material Received,2027-04-02 19:06,planner-S04,S04
+WO500176,Planned,2027-04-04 09:33,planner-S01,S01
+WO500189,Started,2027-04-11 08:41,planner-S03,S03
+WO500271,Material Received,2027-04-05 11:02,planner-S03,S03
+WO500248,Created,2027-04-07 13:35,planner-S07,S07
+WO500178,Planned,2027-03-03 13:42,planner-S06,S06
+WO500215,Material Requested,2027-03-30 22:37,planner-S01,S01
+WO500325,Scheduled,2027-04-06 04:01,planner-S06,S06
+WO500252,Started,2027-03-08 16:53,planner-S10,S10
+WO500231,Material Approved,2027-03-20 13:37,planner-S01,S01
+WO500261,Material Approved,2027-03-05 05:43,planner-S02,S02
+WO500304,Scheduled,2027-03-06 08:32,planner-S08,S08
+WO500154,Material Requested,2027-04-07 20:21,planner-S09,S09
+WO500152,Started,2027-03-28 23:31,planner-S10,S10
+WO500235,Started,2027-04-04 12:04,planner-S03,S03
+WO500206,Completed,2027-04-08 15:27,planner-S06,S06
+WO500237,Material Requested,2027-03-07 03:34,planner-S12,S12
+WO500227,Planned,2027-03-26 18:34,planner-S08,S08
+WO500161,Material Received,2027-03-07 07:07,planner-S09,S09
+WO500301,Completed,2027-04-09 16:58,planner-S10,S10
+WO500303,Started,2027-03-26 23:55,planner-S09,S09
+WO500123,Created,2027-03-27 14:09,planner-S03,S03
+WO500185,Material Requested,2027-03-02 11:45,planner-S11,S11
+WO500269,Completed,2027-04-07 05:54,planner-S09,S09
+WO500129,Completed,2027-03-04 07:42,planner-S12,S12
+WO500225,Planned,2027-04-07 20:24,planner-S06,S06
+WO500102,Material Approved,2027-03-24 12:32,planner-S03,S03
+WO500134,Planned,2027-03-02 15:48,planner-S09,S09
+WO500322,Started,2027-04-02 01:53,planner-S07,S07
+WO500261,Planned,2027-03-03 23:07,planner-S02,S02
+WO500169,Planned,2027-03-29 11:42,planner-S08,S08
+WO500130,Material Requested,2027-04-09 17:20,planner-S08,S08
+WO500145,Completed,2027-03-12 05:33,planner-S06,S06
+WO500164,Started,2027-03-22 05:46,planner-S12,S12
+WO500154,Planned,2027-04-07 17:00,planner-S09,S09
+WO500243,Started,2027-03-08 10:35,planner-S07,S07
+WO500269,Scheduled,2027-04-06 06:33,planner-S09,S09
+WO500306,Created,2027-03-19 10:23,planner-S04,S04
+WO500161,Started,2027-03-08 17:19,planner-S09,S09
+WO500296,Scheduled,2027-04-08 04:09,planner-S03,S03
+WO500148,Material Requested,2027-03-14 03:39,planner-S05,S05
+WO500282,Material Approved,2027-03-21 11:06,planner-S08,S08
+WO500141,Completed,2027-04-04 08:54,planner-S12,S12
+WO500181,Material Requested,2027-04-10 21:39,planner-S06,S06
+WO500227,Material Requested,2027-03-27 00:09,planner-S08,S08
+WO500176,Material Requested,2027-04-04 13:53,planner-S01,S01
+WO500253,Created,2027-03-29 13:06,planner-S07,S07
+WO500254,Material Requested,2027-04-06 09:34,planner-S04,S04
+WO500229,Completed,2027-03-17 15:21,planner-S06,S06
+WO500237,Material Approved,2027-03-08 03:45,planner-S12,S12
+WO500241,Material Received,2027-04-03 09:46,planner-S12,S12
+WO500218,Created,2027-04-03 14:43,planner-S02,S02
+WO500176,Scheduled,2027-04-09 20:35,planner-S01,S01
+WO500268,Material Received,2027-03-25 08:38,planner-S03,S03
+WO500174,Started,2027-03-11 17:12,planner-S04,S04
+WO500292,Planned,2027-04-05 13:47,planner-S03,S03
+WO500206,Started,2027-04-08 04:45,planner-S06,S06
+WO500207,Scheduled,2027-03-24 00:03,planner-S07,S07
+WO500169,Started,2027-04-01 15:34,planner-S08,S08
+WO500255,Material Requested,2027-03-06 21:07,planner-S04,S04
+WO500186,Started,2027-03-13 19:14,planner-S06,S06
+WO500221,Created,2027-04-01 14:36,planner-S05,S05
+WO500175,Planned,2027-03-27 17:37,planner-S04,S04
+WO500207,Material Received,2027-03-23 17:08,planner-S07,S07
+WO500197,Material Received,2027-03-06 23:57,planner-S09,S09
+WO500243,Material Received,2027-03-07 16:46,planner-S07,S07
+WO500167,Material Approved,2027-03-17 22:21,planner-S05,S05
+WO500278,Started,2027-03-14 22:16,planner-S06,S06
+WO500253,Scheduled,2027-04-02 18:17,planner-S07,S07
+WO500175,Scheduled,2027-04-03 04:23,planner-S04,S04
+WO500196,Material Requested,2027-03-08 18:05,planner-S03,S03
+WO500291,Completed,2027-04-05 10:49,planner-S08,S08
+WO500263,Planned,2027-03-13 18:33,planner-S04,S04
+WO500276,Material Received,2027-04-04 15:19,planner-S11,S11
+WO500240,Created,2027-03-20 14:39,planner-S06,S06
+WO500325,Material Requested,2027-04-03 20:27,planner-S06,S06
+WO500131,Material Received,2027-03-19 01:40,planner-S09,S09
+WO500220,Material Requested,2027-04-05 22:25,planner-S12,S12
+WO500202,Material Approved,2027-04-11 23:28,planner-S11,S11
+WO500287,Scheduled,2027-04-03 04:02,planner-S04,S04
+WO500327,Completed,2027-03-09 23:37,planner-S09,S09
+WO500214,Planned,2027-04-03 18:58,planner-S05,S05
+WO500211,Material Approved,2027-03-15 21:43,planner-S12,S12
+WO500267,Started,2027-03-15 14:58,planner-S03,S03
+WO500191,Started,2027-04-10 10:49,planner-S09,S09
+WO500161,Created,2027-03-01 14:43,planner-S09,S09
+WO500318,Created,2027-03-06 14:24,planner-S01,S01
+WO500334,Material Received,2027-04-08 03:53,planner-S09,S09
+WO500324,Planned,2027-04-09 20:19,planner-S02,S02
+WO500314,Scheduled,2027-04-07 17:53,planner-S10,S10
+WO500223,Scheduled,2027-04-10 01:36,planner-S11,S11
+WO500313,Material Requested,2027-03-22 16:34,planner-S09,S09
+WO500189,Material Received,2027-04-10 15:44,planner-S03,S03
+WO500283,Planned,2027-04-10 15:38,planner-S06,S06
+WO500217,Completed,2027-04-15 01:54,planner-S09,S09
+WO500310,Scheduled,2027-03-29 18:13,planner-S05,S05
+WO500204,Started,2027-03-06 22:31,planner-S08,S08
+WO500166,Planned,2027-03-22 14:55,planner-S02,S02
+WO500243,Planned,2027-03-02 19:19,planner-S07,S07
+WO500333,Material Approved,2027-03-19 11:20,planner-S11,S11
+WO500224,Scheduled,2027-04-10 20:31,planner-S07,S07
+WO500222,Material Requested,2027-03-08 00:23,planner-S12,S12
+WO500196,Created,2027-03-08 08:05,planner-S03,S03
+WO500303,Material Requested,2027-03-19 21:54,planner-S09,S09
+WO500173,Material Received,2027-04-08 01:02,planner-S11,S11
+WO500284,Material Requested,2027-03-05 02:47,planner-S07,S07
+WO500286,Started,2027-04-18 22:12,planner-S09,S09
+WO500275,Scheduled,2027-03-16 15:56,planner-S01,S01
+WO500110,Material Received,2027-04-06 05:07,planner-S04,S04
+WO500176,Material Requested,2027-04-04 02:17,planner-S01,S01
+WO500159,Created,2027-03-10 11:21,planner-S12,S12
+WO500323,Material Received,2027-04-10 20:48,planner-S05,S05
+WO500310,Completed,2027-03-31 03:43,planner-S05,S05
+WO500190,Scheduled,2027-03-22 14:19,planner-S09,S09
+WO500339,Planned,2027-03-04 13:49,planner-S12,S12
+WO500330,Created,2027-03-30 07:45,planner-S09,S09
+WO500111,Scheduled,2027-03-24 23:07,planner-S05,S05
+WO500258,Material Approved,2027-03-26 18:10,planner-S06,S06
+WO500159,Completed,2027-03-14 14:06,planner-S12,S12
+WO500331,Material Received,2027-03-24 22:08,planner-S01,S01
+WO500202,Started,2027-04-13 04:00,planner-S11,S11
+WO500296,Material Approved,2027-04-06 16:48,planner-S03,S03
+WO500135,Started,2027-04-09 21:27,planner-S05,S05
+WO500138,Material Requested,2027-03-19 21:26,planner-S03,S03
+WO500109,Scheduled,2027-04-12 01:42,planner-S05,S05
+WO500305,Created,2027-04-06 12:04,planner-S03,S03
+WO500336,Started,2027-04-08 00:30,planner-S01,S01
+WO500101,Scheduled,2027-03-27 18:19,planner-S03,S03
+WO500292,Created,2027-04-05 08:13,planner-S03,S03
+WO500271,Created,2027-04-03 13:58,planner-S03,S03
+WO500150,Planned,2027-03-18 17:41,planner-S09,S09
+WO500250,Material Requested,2027-03-14 22:18,planner-S11,S11
+WO500104,Planned,2027-03-18 19:06,planner-S03,S03
+WO500217,Started,2027-04-14 11:47,planner-S09,S09
+WO500244,Material Approved,2027-03-25 20:11,planner-S09,S09
+WO500137,Created,2027-03-28 13:19,planner-S11,S11
+WO500193,Started,2027-03-23 13:43,planner-S06,S06
+WO500259,Material Received,2027-03-05 18:06,planner-S03,S03
+WO500111,Material Approved,2027-03-20 20:07,planner-S05,S05
+WO500224,Completed,2027-04-11 16:39,planner-S07,S07
+WO500236,Material Received,2027-03-18 23:08,planner-S10,S10
+WO500192,Completed,2027-03-07 23:19,planner-S02,S02
+WO500223,Created,2027-04-09 12:11,planner-S11,S11
+WO500138,Planned,2027-03-19 18:20,planner-S03,S03
+WO500294,Material Received,2027-03-25 01:42,planner-S05,S05
+WO500176,Planned,2027-04-04 00:35,planner-S01,S01
+WO500251,Material Received,2027-03-16 13:52,planner-S07,S07
+WO500132,Completed,2027-03-17 10:31,planner-S01,S01
+WO500156,Scheduled,2027-03-09 01:24,planner-S03,S03
+WO500216,Material Requested,2027-03-29 21:02,planner-S09,S09
+WO500297,Material Received,2027-04-04 19:01,planner-S09,S09
+WO500307,Material Approved,2027-03-03 10:35,planner-S11,S11
+WO500214,Completed,2027-04-11 14:59,planner-S05,S05
+WO500127,Material Requested,2027-03-06 19:46,planner-S10,S10
+WO500168,Material Approved,2027-03-11 23:11,planner-S08,S08
+WO500185,Material Approved,2027-03-03 08:31,planner-S11,S11
+WO500306,Material Requested,2027-03-19 21:14,planner-S04,S04
+WO500125,Created,2027-03-20 12:34,planner-S03,S03
+WO500239,Scheduled,2027-03-08 08:35,planner-S05,S05
+WO500313,Planned,2027-03-22 12:09,planner-S09,S09
+WO500331,Material Requested,2027-03-20 19:16,planner-S01,S01
+WO500245,Started,2027-03-26 03:59,planner-S04,S04
+WO500279,Started,2027-03-12 20:53,planner-S05,S05
+WO500116,Material Approved,2027-03-26 16:35,planner-S02,S02
+WO500317,Created,2027-03-02 11:54,planner-S04,S04
+WO500240,Material Requested,2027-03-20 23:44,planner-S06,S06
+WO500179,Scheduled,2027-03-13 13:37,planner-S09,S09
+WO500240,Material Received,2027-03-23 04:41,planner-S06,S06
+WO500320,Planned,2027-03-15 11:00,planner-S07,S07
+WO500150,Material Requested,2027-03-18 21:03,planner-S09,S09
+WO500195,Started,2027-03-25 18:47,planner-S04,S04
+WO500300,Material Requested,2027-03-31 20:35,planner-S01,S01
+WO500302,Material Received,2027-03-15 22:36,planner-S01,S01
+WO500250,Started,2027-03-17 19:23,planner-S11,S11
+WO500224,Material Requested,2027-04-07 00:59,planner-S07,S07
+WO500338,Started,2027-03-20 16:44,planner-S02,S02
+WO500316,Started,2027-04-08 15:44,planner-S06,S06
+WO500192,Scheduled,2027-03-06 00:32,planner-S02,S02
+WO500160,Created,2027-03-19 09:47,planner-S09,S09
+WO500296,Started,2027-04-08 17:27,planner-S03,S03
+WO500228,Completed,2027-03-10 13:41,planner-S02,S02
+WO500304,Material Received,2027-03-06 04:52,planner-S08,S08
+WO500112,Scheduled,2027-03-04 07:13,planner-S03,S03
+WO500268,Planned,2027-03-23 20:07,planner-S03,S03
+WO500204,Material Received,2027-03-05 14:51,planner-S08,S08
+WO500257,Material Approved,2027-03-04 15:05,planner-S12,S12
+WO500265,Planned,2027-03-19 14:47,planner-S03,S03
+WO500220,Planned,2027-04-05 18:25,planner-S12,S12
+WO500163,Started,2027-03-16 23:39,planner-S08,S08
+WO500186,Material Received,2027-03-12 17:24,planner-S06,S06
+WO500190,Completed,2027-03-23 22:11,planner-S09,S09
+WO500168,Started,2027-03-13 21:57,planner-S08,S08
+WO500103,Material Approved,2027-04-11 13:52,planner-S06,S06
+WO500138,Planned,2027-03-20 06:05,planner-S03,S03
+WO500206,Material Approved,2027-04-06 13:33,planner-S06,S06
+WO500126,Created,2027-04-04 12:10,planner-S06,S06
+WO500253,Material Requested,2027-03-30 16:11,planner-S07,S07
+WO500260,Started,2027-03-23 01:37,planner-S05,S05
+WO500275,Completed,2027-03-18 04:08,planner-S01,S01
+WO500273,Material Approved,2027-04-09 11:24,planner-S08,S08
+WO500238,Completed,2027-03-25 17:50,planner-S01,S01
+WO500213,Started,2027-04-08 11:43,planner-S12,S12
+WO500210,Planned,2027-03-07 23:49,planner-S04,S04
+WO500183,Material Requested,2027-03-20 23:36,planner-S12,S12
+WO500188,Material Received,2027-03-29 14:44,planner-S02,S02
+WO500258,Scheduled,2027-03-27 16:19,planner-S06,S06
+WO500245,Completed,2027-03-26 14:05,planner-S04,S04
+WO500253,Material Received,2027-04-02 08:21,planner-S07,S07
+WO500142,Material Received,2027-04-02 07:50,planner-S02,S02
+WO500270,Planned,2027-03-12 19:27,planner-S09,S09
+WO500191,Created,2027-04-02 13:52,planner-S09,S09
+WO500145,Scheduled,2027-03-10 18:59,planner-S06,S06
+WO500250,Completed,2027-03-18 06:32,planner-S11,S11
+WO500156,Material Approved,2027-03-07 12:41,planner-S03,S03
+WO500194,Scheduled,2027-03-30 11:05,planner-S10,S10
+WO500151,Material Requested,2027-04-11 02:27,planner-S11,S11
+WO500258,Created,2027-03-25 13:54,planner-S06,S06
+WO500317,Material Approved,2027-03-03 03:02,planner-S04,S04
+WO500310,Created,2027-03-25 09:33,planner-S05,S05
+WO500282,Material Requested,2027-03-19 21:11,planner-S08,S08
+WO500145,Planned,2027-03-07 19:25,planner-S06,S06
+WO500131,Material Approved,2027-03-14 22:54,planner-S09,S09
+WO500101,Created,2027-03-23 12:34,planner-S03,S03
+WO500100,Created,2027-03-30 08:10,planner-S02,S02
+WO500121,Created,2027-03-07 12:00,planner-S11,S11
+WO500261,Material Requested,2027-03-04 01:59,planner-S02,S02
+WO500186,Created,2027-03-10 07:30,planner-S06,S06
+WO500263,Material Requested,2027-03-13 23:11,planner-S04,S04
+WO500244,Planned,2027-03-24 19:48,planner-S09,S09
+WO500191,Material Requested,2027-04-02 18:11,planner-S09,S09
+WO500155,Completed,2027-03-21 06:04,planner-S06,S06
+WO500307,Created,2027-03-02 11:13,planner-S11,S11
+WO500312,Scheduled,2027-04-05 02:08,planner-S12,S12
+WO500317,Material Requested,2027-03-02 16:45,planner-S04,S04
+WO500107,Scheduled,2027-04-02 23:54,planner-S07,S07
+WO500336,Completed,2027-04-08 14:05,planner-S01,S01
+WO500263,Material Requested,2027-03-14 18:24,planner-S04,S04
+WO500167,Scheduled,2027-03-24 02:42,planner-S05,S05
+WO500182,Material Requested,2027-03-03 15:35,planner-S08,S08
+WO500105,Planned,2027-04-01 12:58,planner-S02,S02
+WO500295,Material Requested,2027-03-17 23:38,planner-S09,S09
+WO500210,Material Approved,2027-03-09 17:43,planner-S04,S04
+WO500307,Planned,2027-03-02 18:20,planner-S11,S11
+WO500134,Created,2027-03-02 11:54,planner-S09,S09
+WO500264,Scheduled,2027-03-25 13:52,planner-S02,S02
+WO500124,Started,2027-03-12 00:57,planner-S10,S10
+WO500263,Started,2027-03-21 19:34,planner-S04,S04
+WO500200,Started,2027-03-21 11:33,planner-S09,S09
+WO500209,Material Approved,2027-04-08 23:27,planner-S02,S02
+WO500252,Material Requested,2027-03-05 23:49,planner-S10,S10
+WO500276,Completed,2027-04-06 01:29,planner-S11,S11
+WO500144,Completed,2027-04-03 16:08,planner-S03,S03
+WO500131,Material Requested,2027-03-13 18:12,planner-S09,S09
+WO500320,Started,2027-03-22 03:48,planner-S07,S07
+WO500149,Started,2027-03-10 16:39,planner-S05,S05
+WO500162,Started,2027-03-02 21:55,planner-S04,S04
+WO500268,Scheduled,2027-03-25 17:54,planner-S03,S03
+WO500103,Planned,2027-04-10 11:17,planner-S06,S06
+WO500315,Material Approved,2027-03-23 16:14,planner-S02,S02
+WO500128,Material Received,2027-03-09 14:36,planner-S11,S11
+WO500266,Created,2027-03-11 11:23,planner-S09,S09
+WO500177,Material Requested,2027-03-29 14:49,planner-S08,S08
+WO500316,Material Approved,2027-04-06 03:38,planner-S06,S06
+WO500315,Planned,2027-03-22 17:28,planner-S02,S02
+WO500149,Planned,2027-03-04 20:49,planner-S05,S05
+WO500141,Material Requested,2027-03-30 22:39,planner-S12,S12
+WO500328,Completed,2027-03-14 16:48,planner-S07,S07
+WO500181,Created,2027-04-10 12:50,planner-S06,S06
+WO500136,Material Received,2027-03-21 09:46,planner-S06,S06
+WO500147,Scheduled,2027-03-30 06:19,planner-S11,S11
+WO500215,Started,2027-04-07 16:10,planner-S01,S01
+WO500132,Material Received,2027-03-16 09:44,planner-S01,S01
+WO500249,Material Approved,2027-03-08 00:57,planner-S03,S03
+WO500181,Completed,2027-04-14 04:48,planner-S06,S06
+WO500137,Planned,2027-03-28 16:48,planner-S11,S11
+WO500118,Started,2027-03-18 02:59,planner-S01,S01
+WO500135,Material Approved,2027-04-03 21:56,planner-S05,S05
+WO500121,Material Requested,2027-03-07 21:30,planner-S11,S11
+WO500299,Scheduled,2027-03-27 14:48,planner-S04,S04
+WO500234,Created,2027-04-09 11:43,planner-S03,S03
+WO500119,Material Approved,2027-04-08 18:52,planner-S03,S03
+WO500302,Material Requested,2027-03-11 01:19,planner-S01,S01
+WO500156,Planned,2027-03-06 23:14,planner-S03,S03
+WO500320,Material Requested,2027-03-15 15:17,planner-S07,S07
+WO500278,Planned,2027-03-13 22:34,planner-S06,S06
+WO500323,Material Approved,2027-04-06 13:58,planner-S05,S05
+WO500138,Material Requested,2027-03-20 11:58,planner-S03,S03
+WO500278,Created,2027-03-13 12:37,planner-S06,S06
+WO500291,Started,2027-04-05 00:08,planner-S08,S08
+WO500275,Material Approved,2027-03-12 10:13,planner-S01,S01
+WO500251,Completed,2027-03-18 04:46,planner-S07,S07
+WO500256,Material Received,2027-03-25 00:36,planner-S07,S07
+WO500135,Created,2027-04-02 08:34,planner-S05,S05
+WO500254,Planned,2027-04-05 17:36,planner-S04,S04
+WO500140,Planned,2027-04-01 16:06,planner-S06,S06
+WO500252,Material Received,2027-03-07 20:00,planner-S10,S10
+WO500166,Material Received,2027-03-27 19:32,planner-S02,S02
+WO500319,Material Approved,2027-03-04 18:55,planner-S10,S10
+WO500210,Scheduled,2027-03-13 15:20,planner-S04,S04
+WO500142,Planned,2027-03-26 15:29,planner-S02,S02
+WO500107,Material Approved,2027-04-01 04:08,planner-S07,S07
+WO500296,Material Received,2027-04-07 19:06,planner-S03,S03
+WO500212,Material Approved,2027-03-07 10:10,planner-S05,S05
+WO500166,Material Approved,2027-03-23 20:09,planner-S02,S02
+WO500103,Started,2027-04-13 20:40,planner-S06,S06
+WO500113,Material Approved,2027-03-26 19:51,planner-S04,S04
+WO500285,Scheduled,2027-03-10 20:11,planner-S01,S01
+WO500214,Started,2027-04-11 06:44,planner-S05,S05
+WO500209,Started,2027-04-13 11:50,planner-S02,S02
+WO500270,Material Approved,2027-03-14 04:50,planner-S09,S09
+WO500216,Material Received,2027-04-04 06:58,planner-S09,S09
+WO500206,Created,2027-04-05 14:14,planner-S06,S06
+WO500188,Material Approved,2027-03-26 14:06,planner-S02,S02
+WO500102,Material Received,2027-03-25 14:54,planner-S03,S03
+WO500237,Started,2027-03-10 19:50,planner-S12,S12
+WO500142,Started,2027-04-02 20:27,planner-S02,S02
+WO500266,Completed,2027-03-16 19:35,planner-S09,S09
+WO500302,Material Requested,2027-03-11 20:03,planner-S01,S01
+WO500296,Material Requested,2027-04-06 00:11,planner-S03,S03
+WO500212,Material Requested,2027-03-06 09:45,planner-S05,S05
+WO500284,Material Received,2027-03-10 23:49,planner-S07,S07
+WO500238,Created,2027-03-18 09:21,planner-S01,S01
+WO500332,Started,2027-04-06 00:54,planner-S01,S01
+WO500112,Created,2027-03-01 10:56,planner-S03,S03
+WO500286,Material Requested,2027-04-11 00:21,planner-S09,S09
+WO500137,Material Requested,2027-03-28 20:32,planner-S11,S11
+WO500327,Planned,2027-03-03 19:25,planner-S09,S09
+WO500195,Material Received,2027-03-24 06:28,planner-S04,S04
+WO500336,Material Received,2027-04-07 00:37,planner-S01,S01
+WO500320,Completed,2027-03-22 15:20,planner-S07,S07
+WO500310,Planned,2027-03-26 01:39,planner-S05,S05
+WO500162,Planned,2027-03-01 22:08,planner-S04,S04
+WO500252,Material Requested,2027-03-05 03:01,planner-S10,S10
+WO500248,Material Received,2027-04-14 11:44,planner-S07,S07
+WO500149,Completed,2027-03-10 22:56,planner-S05,S05
+WO500145,Created,2027-03-07 14:08,planner-S06,S06
+WO500159,Scheduled,2027-03-13 03:19,planner-S12,S12
+WO500149,Material Approved,2027-03-06 06:54,planner-S05,S05
+WO500199,Planned,2027-03-27 20:30,planner-S07,S07
+WO500336,Material Approved,2027-04-06 00:54,planner-S01,S01
+WO500110,Material Requested,2027-03-30 18:23,planner-S04,S04
+WO500212,Completed,2027-03-13 23:55,planner-S05,S05
+WO500301,Material Approved,2027-04-06 17:03,planner-S10,S10
+WO500258,Material Received,2027-03-27 10:14,planner-S06,S06
+WO500126,Planned,2027-04-04 15:42,planner-S06,S06
+WO500171,Material Requested,2027-03-31 00:03,planner-S07,S07
+WO500195,Material Requested,2027-03-21 02:45,planner-S04,S04
+WO500142,Scheduled,2027-04-02 11:29,planner-S02,S02
+WO500159,Material Approved,2027-03-11 08:11,planner-S12,S12
+WO500327,Scheduled,2027-03-08 22:54,planner-S09,S09
+WO500251,Planned,2027-03-12 14:30,planner-S07,S07
+WO500314,Material Received,2027-04-07 09:42,planner-S10,S10
+WO500172,Material Requested,2027-03-03 19:16,planner-S09,S09
+WO500307,Started,2027-03-06 01:25,planner-S11,S11
+WO500274,Material Requested,2027-04-06 03:20,planner-S06,S06
+WO500321,Completed,2027-04-05 02:00,planner-S09,S09
+WO500145,Material Approved,2027-03-09 05:37,planner-S06,S06
+WO500132,Created,2027-03-11 08:52,planner-S01,S01
+WO500226,Completed,2027-03-22 04:17,planner-S02,S02
+WO500263,Created,2027-03-13 13:36,planner-S04,S04
+WO500184,Scheduled,2027-04-04 05:23,planner-S12,S12
+WO500178,Material Requested,2027-03-03 19:28,planner-S06,S06
+WO500208,Completed,2027-04-13 16:46,planner-S09,S09
+WO500185,Material Received,2027-03-04 02:07,planner-S11,S11
+WO500177,Planned,2027-03-29 09:57,planner-S08,S08
+WO500138,Completed,2027-03-23 21:27,planner-S03,S03
+WO500133,Material Approved,2027-04-02 05:36,planner-S08,S08
+WO500133,Material Requested,2027-03-31 21:47,planner-S08,S08
+WO500332,Material Requested,2027-04-01 02:09,planner-S01,S01
+WO500334,Started,2027-04-08 19:51,planner-S09,S09
+WO500167,Started,2027-03-24 23:36,planner-S05,S05
+WO500291,Created,2027-04-03 13:18,planner-S08,S08
+WO500115,Material Received,2027-03-21 16:39,planner-S03,S03
+WO500125,Material Requested,2027-03-20 21:10,planner-S03,S03
+WO500113,Created,2027-03-25 12:01,planner-S04,S04
+WO500280,Material Requested,2027-03-06 01:27,planner-S02,S02
+WO500222,Planned,2027-03-07 23:24,planner-S12,S12
+WO500107,Created,2027-03-30 09:05,planner-S07,S07
+WO500122,Started,2027-03-16 05:25,planner-S12,S12
+WO500309,Created,2027-03-08 08:28,planner-S01,S01
+WO500334,Material Requested,2027-04-03 22:28,planner-S09,S09
+WO500316,Material Requested,2027-04-05 02:11,planner-S06,S06
+WO500316,Material Received,2027-04-07 13:10,planner-S06,S06
+WO500281,Scheduled,2027-04-03 19:10,planner-S05,S05
+WO500220,Created,2027-04-05 11:51,planner-S12,S12
+WO500257,Planned,2027-03-03 16:21,planner-S12,S12
+WO500113,Material Requested,2027-03-25 23:42,planner-S04,S04
+WO500209,Material Requested,2027-04-08 16:01,planner-S02,S02
+WO500298,Completed,2027-03-24 17:50,planner-S01,S01
+WO500280,Created,2027-03-05 13:10,planner-S02,S02
+WO500157,Material Received,2027-04-08 22:19,planner-S03,S03
+WO500276,Planned,2027-04-02 13:34,planner-S11,S11
+WO500240,Planned,2027-03-20 22:51,planner-S06,S06
+WO500328,Material Approved,2027-03-08 21:49,planner-S07,S07
+WO500257,Created,2027-03-03 13:37,planner-S12,S12
+WO500127,Scheduled,2027-03-08 22:54,planner-S10,S10
+WO500203,Material Approved,2027-03-20 06:17,planner-S04,S04
+WO500311,Completed,2027-03-08 04:39,planner-S04,S04
+WO500322,Scheduled,2027-03-31 23:02,planner-S07,S07
+WO500242,Material Received,2027-03-11 09:57,planner-S08,S08
+WO500161,Scheduled,2027-03-07 14:04,planner-S09,S09
+WO500179,Completed,2027-03-14 16:13,planner-S09,S09
+WO500199,Scheduled,2027-04-02 08:53,planner-S07,S07
+WO500221,Started,2027-04-06 10:54,planner-S05,S05
+WO500130,Material Requested,2027-04-09 00:40,planner-S08,S08
+WO500215,Created,2027-03-30 09:08,planner-S01,S01
+WO500219,Material Approved,2027-03-10 00:47,planner-S05,S05
+WO500173,Started,2027-04-09 09:32,planner-S11,S11
+WO500223,Started,2027-04-10 23:05,planner-S11,S11
+WO500121,Planned,2027-03-07 16:35,planner-S11,S11
+WO500107,Planned,2027-03-30 12:58,planner-S07,S07
+WO500263,Material Received,2027-03-20 06:23,planner-S04,S04
+WO500130,Planned,2027-04-09 14:36,planner-S08,S08
+WO500201,Scheduled,2027-03-30 23:39,planner-S01,S01
+WO500297,Scheduled,2027-04-05 02:21,planner-S09,S09
+WO500323,Completed,2027-04-11 21:36,planner-S05,S05
+WO500124,Material Received,2027-03-10 23:59,planner-S10,S10
+WO500227,Completed,2027-03-30 05:04,planner-S08,S08
+WO500212,Planned,2027-03-05 20:03,planner-S05,S05
+WO500213,Material Approved,2027-04-07 05:22,planner-S12,S12
+WO500247,Material Received,2027-03-08 08:05,planner-S01,S01
+WO500244,Created,2027-03-24 13:05,planner-S09,S09
+WO500249,Material Requested,2027-03-06 21:36,planner-S03,S03
+WO500143,Started,2027-03-02 03:06,planner-S06,S06
+WO500175,Material Requested,2027-03-27 22:28,planner-S04,S04
+WO500207,Material Approved,2027-03-20 08:49,planner-S07,S07
+WO500218,Completed,2027-04-13 16:57,planner-S02,S02
+WO500310,Material Received,2027-03-29 12:45,planner-S05,S05
+WO500151,Material Approved,2027-04-12 03:15,planner-S11,S11
+WO500105,Material Requested,2027-04-01 18:21,planner-S02,S02
+WO500184,Material Approved,2027-04-02 14:34,planner-S12,S12
+WO500220,Material Received,2027-04-07 05:57,planner-S12,S12
+WO500196,Scheduled,2027-03-10 22:23,planner-S03,S03
+WO500208,Started,2027-04-13 07:44,planner-S09,S09
+WO500133,Scheduled,2027-04-02 19:28,planner-S08,S08
+WO500118,Material Received,2027-03-16 21:04,planner-S01,S01
+WO500337,Scheduled,2027-03-29 23:31,planner-S10,S10
+WO500179,Created,2027-03-08 09:55,planner-S09,S09
+WO500249,Started,2027-03-10 09:16,planner-S03,S03
+WO500130,Material Received,2027-04-11 16:06,planner-S08,S08
+WO500268,Material Requested,2027-03-23 20:48,planner-S03,S03
+WO500101,Material Received,2027-03-27 08:25,planner-S03,S03
+WO500292,Material Requested,2027-04-05 17:57,planner-S03,S03
+WO500293,Scheduled,2027-04-09 12:36,planner-S05,S05
+WO500325,Created,2027-04-03 08:51,planner-S06,S06
+WO500266,Material Approved,2027-03-12 23:30,planner-S09,S09
+WO500262,Started,2027-04-02 15:21,planner-S02,S02
+WO500165,Scheduled,2027-03-26 10:54,planner-S10,S10
+WO500212,Created,2027-03-05 12:45,planner-S05,S05
+WO500239,Material Approved,2027-03-03 04:42,planner-S05,S05
+WO500122,Material Received,2027-03-15 03:40,planner-S12,S12
+WO500266,Material Received,2027-03-15 06:50,planner-S09,S09
+WO500106,Created,2027-04-09 08:36,planner-S02,S02
+WO500327,Material Received,2027-03-08 14:52,planner-S09,S09
+WO500299,Material Requested,2027-03-22 01:58,planner-S04,S04
+WO500260,Completed,2027-03-23 09:51,planner-S05,S05
+WO500295,Planned,2027-03-18 07:50,planner-S09,S09
+WO500190,Material Received,2027-03-22 13:09,planner-S09,S09
+WO500118,Scheduled,2027-03-17 04:34,planner-S01,S01
+WO500164,Planned,2027-03-19 15:22,planner-S12,S12
+WO500283,Material Approved,2027-04-11 22:58,planner-S06,S06
+WO500295,Started,2027-03-22 02:28,planner-S09,S09
+WO500198,Created,2027-03-25 11:08,planner-S01,S01
+WO500314,Started,2027-04-08 20:37,planner-S10,S10
+WO500199,Started,2027-04-02 21:02,planner-S07,S07
+WO500303,Planned,2027-03-20 00:04,planner-S09,S09
+WO500112,Completed,2027-03-04 23:41,planner-S03,S03
+WO500194,Created,2027-03-27 14:13,planner-S10,S10
+WO500329,Completed,2027-03-13 08:20,planner-S10,S10
+WO500248,Planned,2027-04-08 08:54,planner-S07,S07
+WO500218,Started,2027-04-13 05:48,planner-S02,S02
+WO500313,Material Approved,2027-03-23 13:19,planner-S09,S09
+WO500284,Created,2027-03-04 14:45,planner-S07,S07
+WO500295,Created,2027-03-17 12:43,planner-S09,S09
+WO500245,Material Received,2027-03-24 22:08,planner-S04,S04
+WO500234,Scheduled,2027-04-12 08:20,planner-S03,S03
+WO500129,Material Received,2027-03-03 12:23,planner-S12,S12
+WO500247,Completed,2027-03-09 22:02,planner-S01,S01
+WO500309,Completed,2027-03-10 06:59,planner-S01,S01
+WO500253,Material Approved,2027-03-31 23:39,planner-S07,S07
+WO500285,Completed,2027-03-12 03:34,planner-S01,S01
+WO500155,Planned,2027-03-18 14:55,planner-S06,S06
+WO500123,Started,2027-03-30 17:34,planner-S03,S03
+WO500290,Created,2027-03-13 10:30,planner-S07,S07
+WO500159,Material Requested,2027-03-10 22:31,planner-S12,S12
+WO500186,Planned,2027-03-10 13:56,planner-S06,S06
+WO500261,Material Received,2027-03-09 17:36,planner-S02,S02
+WO500327,Started,2027-03-09 14:00,planner-S09,S09
+WO500172,Material Received,2027-03-07 10:40,planner-S09,S09
+WO500293,Material Approved,2027-04-03 22:53,planner-S05,S05
+WO500277,Material Approved,2027-04-09 13:47,planner-S08,S08
+WO500302,Material Approved,2027-03-13 07:06,planner-S01,S01
+WO500188,Started,2027-03-30 02:01,planner-S02,S02
+WO500171,Started,2027-04-06 22:25,planner-S07,S07
+WO500110,Material Approved,2027-04-01 00:57,planner-S04,S04
+WO500315,Scheduled,2027-03-28 02:12,planner-S02,S02
+WO500332,Created,2027-03-31 15:28,planner-S01,S01
+WO500155,Material Received,2027-03-20 04:50,planner-S06,S06
+WO500228,Created,2027-03-08 08:21,planner-S02,S02
+WO500251,Material Approved,2027-03-13 14:00,planner-S07,S07
+WO500302,Scheduled,2027-03-16 05:54,planner-S01,S01
+WO500110,Planned,2027-03-30 16:47,planner-S04,S04
+WO500195,Material Requested,2027-03-21 16:27,planner-S04,S04
+WO500180,Started,2027-04-14 03:04,planner-S05,S05
+WO500297,Created,2027-03-29 14:04,planner-S09,S09
+WO500217,Material Received,2027-04-12 18:24,planner-S09,S09
+WO500335,Created,2027-04-08 12:34,planner-S09,S09
+WO500136,Material Approved,2027-03-20 19:51,planner-S06,S06
+WO500230,Started,2027-04-12 14:58,planner-S07,S07
+WO500239,Planned,2027-03-02 18:11,planner-S05,S05
+WO500205,Scheduled,2027-04-03 00:09,planner-S02,S02
+WO500151,Completed,2027-04-14 09:42,planner-S11,S11
+WO500141,Started,2027-04-04 02:19,planner-S12,S12
+WO500271,Scheduled,2027-04-05 20:06,planner-S03,S03
+WO500174,Material Approved,2027-03-06 05:45,planner-S04,S04
+WO500232,Completed,2027-04-01 04:10,planner-S02,S02
+WO500319,Completed,2027-03-06 19:51,planner-S10,S10
+WO500107,Material Received,2027-04-02 15:19,planner-S07,S07
+WO500300,Started,2027-04-07 09:42,planner-S01,S01
+WO500313,Created,2027-03-22 08:39,planner-S09,S09
+WO500331,Completed,2027-03-26 02:05,planner-S01,S01
+WO500173,Material Approved,2027-04-07 14:21,planner-S11,S11
+WO500228,Planned,2027-03-08 16:19,planner-S02,S02
+WO500178,Created,2027-03-03 07:55,planner-S06,S06
+WO500170,Started,2027-03-15 23:28,planner-S12,S12
+WO500313,Completed,2027-03-30 13:07,planner-S09,S09
+WO500289,Completed,2027-04-01 15:12,planner-S07,S07
+WO500182,Created,2027-03-03 12:18,planner-S08,S08
+WO500294,Completed,2027-03-26 19:57,planner-S05,S05
+WO500161,Completed,2027-03-09 02:42,planner-S09,S09
+WO500339,Material Received,2027-03-07 14:36,planner-S12,S12
+WO500326,Material Requested,2027-03-19 16:03,planner-S01,S01
+WO500299,Completed,2027-03-28 19:31,planner-S04,S04
+WO500335,Material Requested,2027-04-09 01:50,planner-S09,S09
+WO500178,Scheduled,2027-03-06 08:59,planner-S06,S06
+WO500123,Planned,2027-03-27 21:04,planner-S03,S03
+WO500180,Material Requested,2027-04-09 19:01,planner-S05,S05
+WO500165,Completed,2027-03-27 22:54,planner-S10,S10
+WO500202,Created,2027-04-10 08:40,planner-S11,S11
+WO500272,Started,2027-03-13 16:05,planner-S02,S02
+WO500122,Completed,2027-03-16 22:40,planner-S12,S12
+WO500172,Material Approved,2027-03-04 20:10,planner-S09,S09
+WO500273,Completed,2027-04-11 15:56,planner-S08,S08
+WO500113,Material Received,2027-03-29 03:26,planner-S04,S04
+WO500109,Started,2027-04-12 20:05,planner-S05,S05
+WO500182,Completed,2027-03-07 08:11,planner-S08,S08
+WO500235,Planned,2027-04-01 12:56,planner-S03,S03
+WO500115,Created,2027-03-19 08:18,planner-S03,S03
+WO500221,Completed,2027-04-06 19:01,planner-S05,S05
+WO500314,Created,2027-04-05 07:35,planner-S10,S10
+WO500242,Material Approved,2027-03-10 13:19,planner-S08,S08
+WO500173,Completed,2027-04-09 22:16,planner-S11,S11
+WO500306,Material Received,2027-03-22 07:02,planner-S04,S04
+WO500242,Completed,2027-03-13 08:15,planner-S08,S08
+WO500229,Material Received,2027-03-15 20:01,planner-S06,S06
+WO500240,Completed,2027-03-24 09:26,planner-S06,S06
+WO500156,Started,2027-03-09 07:58,planner-S03,S03
+WO500315,Completed,2027-03-29 08:44,planner-S02,S02
+WO500243,Scheduled,2027-03-07 20:52,planner-S07,S07
+WO500145,Material Received,2027-03-10 14:39,planner-S06,S06
+WO500315,Material Received,2027-03-27 19:29,planner-S02,S02
+WO500153,Started,2027-03-28 06:14,planner-S12,S12
+WO500262,Planned,2027-03-24 16:02,planner-S02,S02
+WO500130,Created,2027-04-08 11:52,planner-S08,S08
+WO500149,Material Received,2027-03-09 19:15,planner-S05,S05
+WO500254,Material Received,2027-04-09 04:25,planner-S04,S04
+WO500283,Scheduled,2027-04-13 12:43,planner-S06,S06
+WO500151,Scheduled,2027-04-13 09:50,planner-S11,S11
+WO500318,Started,2027-03-12 23:16,planner-S01,S01
+WO500263,Completed,2027-03-22 06:54,planner-S04,S04
+WO500300,Scheduled,2027-04-05 23:12,planner-S01,S01
+WO500231,Completed,2027-03-23 22:23,planner-S01,S01
+WO500138,Material Received,2027-03-22 11:10,planner-S03,S03
+WO500256,Material Approved,2027-03-18 12:50,planner-S07,S07
+WO500308,Material Requested,2027-04-10 18:49,planner-S05,S05
+WO500174,Scheduled,2027-03-10 20:55,planner-S04,S04
+WO500287,Completed,2027-04-04 20:33,planner-S04,S04
+WO500226,Material Requested,2027-03-17 11:15,planner-S02,S02
+WO500208,Created,2027-04-05 11:56,planner-S09,S09
+WO500188,Created,2027-03-25 13:04,planner-S02,S02
+WO500286,Planned,2027-04-11 08:53,planner-S09,S09
+WO500257,Started,2027-03-06 14:34,planner-S12,S12
+WO500302,Created,2027-03-10 15:22,planner-S01,S01
+WO500175,Created,2027-03-27 08:06,planner-S04,S04
+WO500103,Material Requested,2027-04-10 00:47,planner-S06,S06
+WO500266,Scheduled,2027-03-15 15:32,planner-S09,S09
+WO500227,Created,2027-03-26 11:15,planner-S08,S08
+WO500243,Completed,2027-03-08 19:17,planner-S07,S07
+WO500191,Completed,2027-04-10 21:21,planner-S09,S09
+WO500133,Created,2027-03-31 13:49,planner-S08,S08
+WO500219,Material Received,2027-03-12 17:03,planner-S05,S05
+WO500301,Material Requested,2027-04-05 17:35,planner-S10,S10
+WO500196,Material Approved,2027-03-10 05:05,planner-S03,S03
+WO500136,Started,2027-03-22 07:08,planner-S06,S06
+WO500337,Started,2027-03-31 02:43,planner-S10,S10
+WO500237,Scheduled,2027-03-09 11:42,planner-S12,S12
+WO500264,Completed,2027-03-27 00:54,planner-S02,S02
+WO500285,Material Requested,2027-03-02 20:50,planner-S01,S01
+WO500299,Planned,2027-03-21 19:04,planner-S04,S04
+WO500160,Completed,2027-03-25 22:07,planner-S09,S09
+WO500252,Scheduled,2027-03-08 03:59,planner-S10,S10
+WO500254,Material Approved,2027-04-07 10:12,planner-S04,S04
+WO500125,Material Received,2027-03-22 13:38,planner-S03,S03
+WO500275,Material Received,2027-03-16 06:56,planner-S01,S01
+WO500212,Material Received,2027-03-12 12:12,planner-S05,S05
+WO500173,Created,2027-04-06 10:49,planner-S11,S11
+WO500113,Planned,2027-03-25 20:09,planner-S04,S04
+WO500209,Completed,2027-04-13 19:46,planner-S02,S02
+WO500288,Completed,2027-03-27 16:26,planner-S01,S01
+WO500298,Material Approved,2027-03-19 03:36,planner-S01,S01
+WO500298,Material Received,2027-03-23 07:26,planner-S01,S01
+WO500214,Created,2027-04-03 10:16,planner-S05,S05
+WO500124,Material Approved,2027-03-10 05:02,planner-S10,S10
+WO500154,Material Approved,2027-04-08 17:36,planner-S09,S09
+WO500233,Planned,2027-03-18 13:56,planner-S09,S09
+WO500239,Created,2027-03-02 12:33,planner-S05,S05
+WO500245,Planned,2027-03-17 21:00,planner-S04,S04
+WO500188,Completed,2027-03-30 18:02,planner-S02,S02
+WO500299,Created,2027-03-21 12:09,planner-S04,S04
+WO500259,Started,2027-03-07 06:27,planner-S03,S03
+WO500199,Material Requested,2027-03-27 21:56,planner-S07,S07
+WO500149,Created,2027-03-04 13:05,planner-S05,S05
+WO500104,Completed,2027-03-19 22:53,planner-S03,S03
+WO500244,Started,2027-04-01 22:02,planner-S09,S09
+WO500105,Material Received,2027-04-06 22:03,planner-S02,S02
+WO500197,Completed,2027-03-09 03:08,planner-S09,S09
+WO500165,Material Received,2027-03-26 01:47,planner-S10,S10
+WO500186,Completed,2027-03-14 05:16,planner-S06,S06
+WO500139,Created,2027-03-08 07:46,planner-S06,S06
+WO500109,Created,2027-04-08 11:09,planner-S05,S05
+WO500338,Completed,2027-03-20 22:59,planner-S02,S02
+WO500106,Material Approved,2027-04-10 10:52,planner-S02,S02
+WO500268,Completed,2027-03-26 15:29,planner-S03,S03
+WO500219,Planned,2027-03-08 16:58,planner-S05,S05
+WO500310,Material Requested,2027-03-25 15:35,planner-S05,S05
+WO500314,Planned,2027-04-05 12:16,planner-S10,S10
+WO500131,Scheduled,2027-03-19 07:03,planner-S09,S09
+WO500334,Scheduled,2027-04-08 08:49,planner-S09,S09
+WO500312,Material Received,2027-04-04 17:33,planner-S12,S12
+WO500284,Started,2027-03-11 22:27,planner-S07,S07
+WO500264,Material Requested,2027-03-20 01:00,planner-S02,S02
+WO500233,Created,2027-03-18 08:52,planner-S09,S09

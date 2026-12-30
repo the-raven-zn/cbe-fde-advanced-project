@@ -1,0 +1,7 @@
+user_id,name,role,site,clearance
+U1,Planner at Depot East,planner,S07,Internal
+U2,Planner at Basin South,planner,S02,Internal
+U3,Supervisor at Depot East,supervisor,S07,Confidential
+U4,HSE officer at Basin South,hse_officer,S02,Restricted
+U5,Compliance officer,compliance,HQ,Restricted
+U6,AP lead,ap_lead,HQ,Confidential

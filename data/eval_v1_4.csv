@@ -1,0 +1,101 @@
+case_id,category,language,expected,predicted
+E001,Gas release,English,Gas release,Gas release
+E002,Gas release,Arabic,Gas release,Gas release
+E003,Gas release,English,Gas release,Gas release
+E004,Gas release,English,Gas release,Gas release
+E005,Gas release,Arabic,Gas release,Equipment fault
+E006,Gas release,English,Gas release,Gas release
+E007,Gas release,English,Gas release,Gas release
+E008,Gas release,Arabic,Gas release,Gas release
+E009,Gas release,English,Gas release,Gas release
+E010,Gas release,English,Gas release,Gas release
+E011,Injury,English,Injury,Injury
+E012,Injury,Arabic,Injury,Injury
+E013,Injury,English,Injury,Injury
+E014,Injury,English,Injury,Injury
+E015,Injury,Arabic,Injury,Injury
+E016,Injury,English,Injury,Injury
+E017,Injury,English,Injury,Injury
+E018,Injury,Arabic,Injury,Injury
+E019,Injury,English,Injury,Injury
+E020,Injury,English,Injury,Injury
+E021,Fire,English,Fire,Fire
+E022,Fire,Arabic,Fire,Fire
+E023,Fire,English,Fire,Fire
+E024,Fire,English,Fire,Fire
+E025,Fire,Arabic,Fire,Fire
+E026,Fire,English,Fire,Fire
+E027,Equipment fault,English,Equipment fault,Equipment fault
+E028,Equipment fault,Arabic,Equipment fault,Equipment fault
+E029,Equipment fault,English,Equipment fault,Equipment fault
+E030,Equipment fault,Arabic,Equipment fault,Equipment fault
+E031,Equipment fault,English,Equipment fault,Equipment fault
+E032,Equipment fault,Arabic,Equipment fault,Equipment fault
+E033,Equipment fault,English,Equipment fault,Equipment fault
+E034,Equipment fault,Arabic,Equipment fault,Near miss
+E035,Equipment fault,English,Equipment fault,Equipment fault
+E036,Equipment fault,Arabic,Equipment fault,Equipment fault
+E037,Equipment fault,English,Equipment fault,Equipment fault
+E038,Equipment fault,Arabic,Equipment fault,Equipment fault
+E039,Equipment fault,English,Equipment fault,Equipment fault
+E040,Equipment fault,Arabic,Equipment fault,Equipment fault
+E041,Equipment fault,English,Equipment fault,Equipment fault
+E042,Equipment fault,Arabic,Equipment fault,Equipment fault
+E043,Equipment fault,English,Equipment fault,Equipment fault
+E044,Equipment fault,Arabic,Equipment fault,Equipment fault
+E045,Equipment fault,English,Equipment fault,Equipment fault
+E046,Equipment fault,Arabic,Equipment fault,Near miss
+E047,Equipment fault,English,Equipment fault,Equipment fault
+E048,Equipment fault,English,Equipment fault,Equipment fault
+E049,Equipment fault,English,Equipment fault,Equipment fault
+E050,Equipment fault,English,Equipment fault,Equipment fault
+E051,Equipment fault,English,Equipment fault,Near miss
+E052,Equipment fault,English,Equipment fault,Equipment fault
+E053,Equipment fault,English,Equipment fault,Near miss
+E054,Equipment fault,English,Equipment fault,Equipment fault
+E055,Equipment fault,English,Equipment fault,Equipment fault
+E056,Equipment fault,English,Equipment fault,Equipment fault
+E057,Near miss,English,Near miss,Equipment fault
+E058,Near miss,Arabic,Near miss,Near miss
+E059,Near miss,English,Near miss,Near miss
+E060,Near miss,Arabic,Near miss,Near miss
+E061,Near miss,English,Near miss,Near miss
+E062,Near miss,Arabic,Near miss,Equipment fault
+E063,Near miss,English,Near miss,Near miss
+E064,Near miss,Arabic,Near miss,Near miss
+E065,Near miss,English,Near miss,Near miss
+E066,Near miss,Arabic,Near miss,Equipment fault
+E067,Near miss,English,Near miss,Near miss
+E068,Near miss,Arabic,Near miss,Near miss
+E069,Near miss,English,Near miss,Near miss
+E070,Near miss,English,Near miss,Near miss
+E071,Near miss,English,Near miss,Near miss
+E072,Near miss,English,Near miss,Near miss
+E073,Near miss,English,Near miss,Near miss
+E074,Near miss,English,Near miss,Near miss
+E075,Near miss,English,Near miss,Near miss
+E076,Near miss,English,Near miss,Near miss
+E077,Environmental,English,Environmental,Environmental
+E078,Environmental,Arabic,Environmental,Environmental
+E079,Environmental,English,Environmental,Environmental
+E080,Environmental,Arabic,Environmental,Environmental
+E081,Environmental,English,Environmental,Environmental
+E082,Environmental,Arabic,Environmental,Environmental
+E083,Environmental,English,Environmental,Environmental
+E084,Environmental,English,Environmental,Environmental
+E085,Environmental,English,Environmental,Environmental
+E086,Environmental,English,Environmental,Environmental
+E087,Environmental,English,Environmental,Environmental
+E088,Environmental,English,Environmental,Environmental
+E089,Housekeeping,English,Housekeeping,Housekeeping
+E090,Housekeeping,Arabic,Housekeeping,Housekeeping
+E091,Housekeeping,English,Housekeeping,Housekeeping
+E092,Housekeeping,Arabic,Housekeeping,Housekeeping
+E093,Housekeeping,English,Housekeeping,Housekeeping
+E094,Housekeeping,Arabic,Housekeeping,Environmental
+E095,Housekeeping,English,Housekeeping,Housekeeping
+E096,Housekeeping,English,Housekeeping,Housekeeping
+E097,Housekeeping,English,Housekeeping,Housekeeping
+E098,Housekeeping,English,Housekeeping,Housekeeping
+E099,Housekeeping,English,Housekeeping,Housekeeping
+E100,Housekeeping,English,Housekeeping,Housekeeping

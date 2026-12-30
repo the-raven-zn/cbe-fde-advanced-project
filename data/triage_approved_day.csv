@@ -1,0 +1,31 @@
+triage_ref,source_id,approved_time,category,urgency
+TR5001,CMP7001,08:00,Near miss,P3
+TR5002,CMP7002,08:07,Housekeeping,P2
+TR5003,CMP7003,08:14,Near miss,P2
+TR5004,CMP7004,08:21,Equipment fault,P2
+TR5005,CMP7005,08:28,Near miss,P1
+TR5006,CMP7006,08:35,Environmental,P2
+TR5007,CMP7007,09:42,Housekeeping,P2
+TR5008,CMP7008,09:49,Housekeeping,P3
+TR5009,CMP7009,09:56,Housekeeping,P3
+TR5010,CMP7010,09:03,Housekeeping,P2
+TR5011,CMP7011,09:10,Housekeeping,P2
+TR5012,CMP7012,09:17,Housekeeping,P1
+TR5013,CMP7013,10:24,Near miss,P2
+TR5014,CMP7014,10:31,Pressure alarm,P3
+TR5015,CMP7015,10:38,Housekeeping,P3
+TR5016,CMP7016,10:45,Equipment fault,P3
+TR5017,CMP7017,10:52,Equipment fault,P2
+TR5018,CMP7018,10:59,Housekeeping,P3
+TR5019,CMP7019,11:06,Equipment fault,P2
+TR5020,CMP7020,11:13,Pressure alarm,P2
+TR5021,CMP7021,11:20,Equipment fault,P1
+TR5022,CMP7022,11:27,Housekeeping,P2
+TR5023,CMP7023,11:34,Environmental,P2
+TR5024,CMP7024,11:41,Environmental,P2
+TR5025,CMP7025,12:48,Environmental,P2
+TR5026,CMP7026,12:55,Housekeeping,P2
+TR5027,CMP7027,12:02,Near miss,P3
+TR5028,CMP7028,12:09,Environmental,P3
+TR5029,CMP7029,12:16,Pressure alarm,P3
+TR5030,CMP7030,12:23,Housekeeping,P2

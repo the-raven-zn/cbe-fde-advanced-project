@@ -1,0 +1,6 @@
+line,name,type,first_result_cost_usd,full_cost_usd,value_low_usd_year,value_high_usd_year,months_to_first_result,confidence,depends_on
+G,Gateway and test harness,foundation,210000,210000,0,0,3,High,none
+D,"Data fix (equipment tags, vendor IDs, photo links)",foundation,260000,520000,0,0,6,Medium,none
+P1,Waiting-for-material tracker (I01),project,120000,120000,900000,1600000,3,High,none
+P2,Invoice reading and match preparation (I04),project,140000,340000,700000,1200000,6,Medium,G; partly D
+P3,Work-order planning assistant (I03),project,380000,1100000,3200000,5800000,12,Low,G; D; pattern from P2

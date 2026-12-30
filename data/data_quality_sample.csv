@@ -1,0 +1,301 @@
+wo_id,site,equipment_tag,vendor_id,sap_vendor_name,procurement_vendor_name,notes_text,photo_file
+WO500100,S05,P-1946B,V100021,Falak Bearings Trading,Falak Bearings Trading,Check pump bearing noise,WO500100_1.jpg
+WO500101,S01,P-2800B,V100091,Sahar Pumps Trading,Sahar Pumps Trading,Check motor bearing noise,IMG_2221.jpg
+WO500102,S05,V-2757B,V100392,Wadi Fittings Supplies,Wadi Fittings Supplies,Check valve bearing noise,IMG_1470.jpg
+WO500103,S08,F-3682B,V100154,Najm Steel Engineering,Nejm Steel Engineering,Routine inspection of pump,IMG_1316.jpg
+WO500104,S11,E-2949A,V100308,Al Faris Services,Alfares Services,Check valve bearing noise,WO500104_1.jpg
+WO500105,S11,P-4636,V100252,Basin Tools Supplies,Basin Tools Supplies,Check motor bearing noise,IMG_4882.jpg
+WO500106,S01,F-4550,V100315,Horizon Safety Industrial,Horizon Safety Industrial,فحص دوري للمعدة,IMG_4600.jpg
+WO500107,S02,M-4591B,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,Check motor bearing noise,IMG_5963.jpg
+WO500108,S01,,V100322,Zahra Controls Industrial,Zahra Controls Industrial,"Replace seal on compressor P-1082, vibration high",IMG_5690.jpg
+WO500109,S12,C-2607B,V100203,Al Faris Trading,Al Faris Trading,Check filter bearing noise,WO500109_1.jpg
+WO500110,S11,M-4111,V100259,Najm Steel Supplies,Najm Steel Supplies,Check pump bearing noise,WO500110_1.jpg
+WO500111,S02,,V100189,Qamar Cables Industrial,Qamar Cables Industrial,"Replace seal on motor F-4553, vibration high",IMG_1893.jpg
+WO500112,S05,,V100126,Falak Bearings Industrial,Falak Bearings Industrial,"Replace seal on compressor P-4179B, vibration high",
+WO500113,S03,,V100350,Falak Bearings Services,Falak Bearings Services,"Replace seal on compressor C-2912, vibration high",
+WO500114,S07,E-2513B,V100266,Sahar Pumps Engineering,Sahar Pumps Engineering,Routine inspection of pump,
+WO500115,S10,,V100357,Nahr Electric Engineering,Nahr Electric Engineering,"Replace seal on motor C-2732B, vibration high",
+WO500116,S12,E-1401,V100259,Najm Steel Supplies,Najm Steel Supplies,Routine inspection of motor,
+WO500117,S02,C-3420,V100378,Delta Seals Industrial,Delta Seals Industrial,Routine inspection of compressor,IMG_7574.jpg
+WO500118,S07,,V100007,Nahr Electric Industrial,Nahr Electric Industrial,استبدال الختم للمعدة F-1636 بسبب الاهتزاز,IMG_4868.jpg
+WO500119,S08,P-3629A,V100413,Noor Gaskets Engineering,Noor Gaskets Engineering,فحص دوري للمعدة,IMG_9016.jpg
+WO500120,S03,E-4739B,V100210,Basin Tools Trading,Basin Tools Trading,Routine inspection of pump,IMG_6114.jpg
+WO500121,S08,M-2120A,V200039,Falak Bearings Trading,Falak Bearings Trading,Routine inspection of filter,WO500121_1.jpg
+WO500122,S04,,V100035,Zahra Controls Services,ZAHRA CONTROLS SERVICES CO.,"Replace seal on pump P-2495B, vibration high",WO500122_1.jpg
+WO500123,S05,P-2962B,V100259,Najm Steel Supplies,Najm Steel Supplies,Check pump bearing noise,WO500123_1.jpg
+WO500124,S08,,V100140,Wadi Fittings Trading,Wadi Fittings Trading,استبدال الختم للمعدة M-4854B بسبب الاهتزاز,IMG_8443.jpg
+WO500125,S01,F-1465A,V100371,Sahar Pumps Services,Sahhar Pumps Services,Check pump bearing noise,IMG_2731.jpg
+WO500126,S04,P-2307B,V100182,Noor Gaskets Supplies,NoorGasketsSupplies Est.,فحص دوري للمعدة,IMG_8399.jpg
+WO500127,S06,E-1984B,V100301,Qamar Cables Engineering,Qamar Cables Engineering,فحص دوري للمعدة,IMG_8094.jpg
+WO500128,S03,P-3153A,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,Routine inspection of filter,IMG_3811.jpg
+WO500129,S03,,V100231,Noor Gaskets Trading,Noor Gaskets Trading,"Replace seal on compressor C-3270B, vibration high",WO500129_1.jpg
+WO500130,S07,V-1815A,V100140,Wadi Fittings Trading,Wadi Fittings Trading,Check filter bearing noise,IMG_1888.jpg
+WO500131,S11,,V100161,Zahra Controls Trading,Zahra Controls Trading,"Replace seal on compressor P-2568B, vibration high",IMG_4799.jpg
+WO500132,S02,P-4835,V100161,Zahra Controls Trading,Zahra Controls Trading,Routine inspection of motor,IMG_6405.jpg
+WO500133,S03,V-2312,V200039,Falak Bearings Trading,Falak Bearings Trading,Routine inspection of pump,WO500133_1.jpg
+WO500134,S11,E-4586B,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,Routine inspection of motor,IMG_7267.jpg
+WO500135,S12,V-4909,V100280,Basin Tools Services,Basin Tools Services,Routine inspection of compressor,IMG_5288.jpg
+WO500136,S08,M-1272B,V100210,Basin Tools Trading,Basin Tools Trading,Routine inspection of filter,IMG_1622.jpg
+WO500137,S02,M-3104,V100294,Zahra Controls Engineering,Zahra Controls Engineering,Routine inspection of pump,IMG_8916.jpg
+WO500138,S06,M-1711B,V100413,Noor Gaskets Engineering,Noor Gaskets Engineering,فحص دوري للمعدة,IMG_5587.jpg
+WO500139,S11,,V100175,Noor Gaskets Services,Noor Gaskets Services,استبدال الختم للمعدة C-3437B بسبب الاهتزاز,IMG_8225.jpg
+WO500140,S07,F-4589,V100231,Noor Gaskets Trading,Noor Gaskets Trading,Routine inspection of filter,WO500140_1.jpg
+WO500141,S06,M-3514B,V100399,Qamar Cables Trading,Qamar Cables Trading,فحص دوري للمعدة,IMG_8755.jpg
+WO500142,S06,,V100077,Nahr Electric Trading,Nahr Electric Trading,"Replace seal on motor C-2141B, vibration high",WO500142_1.jpg
+WO500143,S04,,V100042,Al Faris Engineering,Alfares Engineering,فحص دوري للمعدة,IMG_7496.jpg
+WO500144,S02,E-2011B,V100252,Basin Tools Supplies,Basin Tools Supplies,فحص دوري للمعدة,
+WO500145,S06,,V100077,Nahr Electric Trading,Nahr Electric Trading,"Replace seal on compressor M-1671A, vibration high",WO500145_1.jpg
+WO500146,S10,,V100406,Gulf Valve Supplies,Gulf Valve Supplies,"Replace seal on motor C-4150B, vibration high",IMG_3691.jpg
+WO500147,S07,,V100350,Falak Bearings Services,Falak Bearings Services,"Replace seal on compressor V-4691, vibration high",IMG_8381.jpg
+WO500148,S11,,V100147,Rimal Hoses Services,RIMAL HOSES SERVICES CO.,"Replace seal on pump P-3658, vibration high",WO500148_1.jpg
+WO500149,S04,E-4023B,V100343,Delta Seals Trading,Delta Seals Trading,فحص دوري للمعدة,IMG_6879.jpg
+WO500150,S07,M-3610B,V100371,Sahar Pumps Services,Sahhar Pumps Services,Routine inspection of pump,IMG_4292.jpg
+WO500151,S04,,V100350,Falak Bearings Services,Falak Bearings Services,"Replace seal on filter C-3827A, vibration high",IMG_1619.jpg
+WO500152,S09,C-1192B,V100203,Al Faris Trading,Al Faris Trading,Routine inspection of compressor,IMG_7832.jpg
+WO500153,S12,P-2710A,V100077,Nahr Electric Trading,Nahr Electric Trading,Check filter bearing noise,
+WO500154,S03,,V100154,Najm Steel Engineering,Nejm Steel Engineering,استبدال الختم للمعدة V-1501B بسبب الاهتزاز,
+WO500155,S10,E-4858B,V100322,Zahra Controls Industrial,Zahra Controls Industrial,Routine inspection of valve,IMG_8150.jpg
+WO500156,S12,,V200052,Delta Seals Supplies,Delta Seals Supplies,"Replace seal on motor F-4081B, vibration high",
+WO500157,S12,V-4984,V100126,Falak Bearings Industrial,Falak Bearings Industrial,فحص دوري للمعدة,IMG_2739.jpg
+WO500158,S02,V-4945A,V100413,Noor Gaskets Engineering,Noor Gaskets Engineering,Routine inspection of compressor,IMG_9339.jpg
+WO500159,S11,,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,"Replace seal on motor C-1248, vibration high",
+WO500160,S05,E-4710B,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,Check motor bearing noise,IMG_2580.jpg
+WO500161,S05,M-2379,V100336,Falak Bearings Engineering,Falak Bearings Engineering,Check compressor bearing noise,IMG_3357.jpg
+WO500162,S07,,V100056,Gulf Valve Industrial,Gulf Valve Industrial,فحص دوري للمعدة,WO500162_1.jpg
+WO500163,S09,,V100175,Noor Gaskets Services,Noor Gaskets Services,Routine inspection of motor,
+WO500164,S05,M-4795,V100063,Zahra Controls Supplies,Zahra Controls Supplies,فحص دوري للمعدة,WO500164_1.jpg
+WO500165,S01,E-2287A,V100273,Al Faris Industrial,Al Faris Industrial,فحص دوري للمعدة,
+WO500166,S10,F-2229A,V100406,Gulf Valve Supplies,Gulf Valve Supplies,Routine inspection of pump,
+WO500167,S02,M-1826A,V100322,Zahra Controls Industrial,Zahra Controls Industrial,Routine inspection of compressor,IMG_3649.jpg
+WO500168,S06,F-1001,V100287,Qamar Cables Supplies,QamarCablesSupplies Est.,Check valve bearing noise,IMG_8063.jpg
+WO500169,S04,V-1922,V200013,Nahr Electric Industrial,Nahr Electric Industrial,Check pump bearing noise,IMG_6293.jpg
+WO500170,S03,,V100070,Gulf Valve Engineering,GULF VALVE ENGINEERING CO.,"Replace seal on compressor F-3127, vibration high",
+WO500171,S09,,V100070,Gulf Valve Engineering,GULF VALVE ENGINEERING CO.,فحص دوري للمعدة,IMG_4159.jpg
+WO500172,S02,,V100049,Al Faris Supplies,AL FARIS SUPPLIES CO.,Check motor bearing noise,IMG_2163.jpg
+WO500173,S05,,V100364,Qamar Cables Services,Qamar Cables Services,"Replace seal on valve P-2064A, vibration high",WO500173_1.jpg
+WO500174,S01,,V100371,Sahar Pumps Services,Sahhar Pumps Services,"Replace seal on motor M-3679, vibration high",IMG_9330.jpg
+WO500175,S12,F-4922,V100406,Gulf Valve Supplies,Gulf Valve Supplies,فحص دوري للمعدة,IMG_1149.jpg
+WO500176,S03,M-4536A,V100203,Al Faris Trading,Al Faris Trading,Routine inspection of pump,IMG_2825.jpg
+WO500177,S04,,V100392,Wadi Fittings Supplies,Wadi Fittings Supplies,"Replace seal on pump M-3137, vibration high",
+WO500178,S08,M-1122A,V200039,Falak Bearings Trading,Falak Bearings Trading,Check valve bearing noise,IMG_8424.jpg
+WO500179,S02,E-3856A,V100364,Qamar Cables Services,Qamar Cables Services,Routine inspection of pump,IMG_3364.jpg
+WO500180,S10,V-3602B,V100287,Qamar Cables Supplies,QamarCablesSupplies Est.,فحص دوري للمعدة,WO500180_1.jpg
+WO500181,S11,C-3432,V100308,Al Faris Services,Alfares Services,Routine inspection of pump,IMG_4527.jpg
+WO500182,S06,P-1736B,V100231,Noor Gaskets Trading,Noor Gaskets Trading,Check valve bearing noise,IMG_8251.jpg
+WO500183,S01,P-4397,V100357,Nahr Electric Engineering,Nahr Electric Engineering,Routine inspection of filter,WO500183_1.jpg
+WO500184,S07,,V100336,Falak Bearings Engineering,Falak Bearings Engineering,استبدال الختم للمعدة P-1520A بسبب الاهتزاز,IMG_4876.jpg
+WO500185,S08,F-3701,V100119,Najm Steel Trading,Najm Steel Trading,Check valve bearing noise,IMG_9899.jpg
+WO500186,S05,M-2643B,V100252,Basin Tools Supplies,Basin Tools Supplies,فحص دوري للمعدة,IMG_1150.jpg
+WO500187,S10,M-4691A,V100028,Delta Seals Supplies,Delta Seals Supplies,Check motor bearing noise,IMG_6966.jpg
+WO500188,S06,,V100161,Zahra Controls Trading,Zahra Controls Trading,"Replace seal on valve E-4951A, vibration high",IMG_5534.jpg
+WO500189,S08,,V100273,Al Faris Industrial,Al Faris Industrial,"Replace seal on pump M-1682B, vibration high",IMG_3290.jpg
+WO500190,S07,E-3526B,V100161,Zahra Controls Trading,Zahra Controls Trading,Routine inspection of filter,WO500190_1.jpg
+WO500191,S01,E-2035A,V100014,Sahar Pumps Industrial,Sahar Pumps Industrial,Check motor bearing noise,IMG_1981.jpg
+WO500192,S05,,V100126,Falak Bearings Industrial,Falak Bearings Industrial,"Replace seal on valve V-3904A, vibration high",WO500192_1.jpg
+WO500193,S03,,V200000,Rimal Hoses Engineering,Rimal Hoses Engineering,"Replace seal on filter V-2531A, vibration high",IMG_6875.jpg
+WO500194,S03,,V100112,Wadi Fittings Services,Wadi Fittings Services,"Replace seal on compressor P-2518B, vibration high",IMG_2972.jpg
+WO500195,S11,F-4750,V100133,Horizon Safety Engineering,Horizon Safety Engineering,Check valve bearing noise,
+WO500196,S02,E-3552B,V100392,Wadi Fittings Supplies,Wadi Fittings Supplies,فحص دوري للمعدة,IMG_8840.jpg
+WO500197,S06,P-4108A,V100252,Basin Tools Supplies,Basin Tools Supplies,Routine inspection of filter,IMG_5403.jpg
+WO500198,S10,,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,"Replace seal on compressor V-3861B, vibration high",IMG_2614.jpg
+WO500199,S02,,V100056,Gulf Valve Industrial,Gulf Valve Industrial,فحص دوري للمعدة,IMG_8450.jpg
+WO500200,S01,E-3267B,V100042,Al Faris Engineering,Alfares Engineering,Routine inspection of valve,IMG_9174.jpg
+WO500201,S09,E-4380,V100315,Horizon Safety Industrial,Horizon Safety Industrial,فحص دوري للمعدة,IMG_7016.jpg
+WO500202,S12,,V100210,Basin Tools Trading,Basin Tools Trading,"Replace seal on motor E-4246B, vibration high",
+WO500203,S12,V-2134A,V100399,Qamar Cables Trading,Qamar Cables Trading,Check compressor bearing noise,IMG_3797.jpg
+WO500204,S02,P-1767A,V100182,Noor Gaskets Supplies,NoorGasketsSupplies Est.,Routine inspection of compressor,IMG_3942.jpg
+WO500205,S09,,V100350,Falak Bearings Services,Falak Bearings Services,استبدال الختم للمعدة V-2566 بسبب الاهتزاز,IMG_6570.jpg
+WO500206,S05,F-3045B,V100126,Falak Bearings Industrial,Falak Bearings Industrial,Check filter bearing noise,IMG_5264.jpg
+WO500207,S09,M-3427B,V100406,Gulf Valve Supplies,Gulf Valve Supplies,فحص دوري للمعدة,IMG_5010.jpg
+WO500208,S08,E-1134B,V100133,Horizon Safety Engineering,Horizon Safety Engineering,فحص دوري للمعدة,
+WO500209,S08,C-1058A,V100056,Gulf Valve Industrial,Gulf Valve Industrial,Check compressor bearing noise,WO500209_1.jpg
+WO500210,S07,V-1832A,V100042,Al Faris Engineering,Alfares Engineering,Routine inspection of motor,WO500210_1.jpg
+WO500211,S04,P-2705,V100168,Falak Bearings Supplies,Falak Bearings Supplies,فحص دوري للمعدة,
+WO500212,S07,P-4361B,V100105,Horizon Safety Services,HorizonSafetyServices Est.,Routine inspection of compressor,IMG_4796.jpg
+WO500213,S10,F-3780B,V100406,Gulf Valve Supplies,Gulf Valve Supplies,فحص دوري للمعدة,IMG_5118.jpg
+WO500214,S10,,V100371,Sahar Pumps Services,Sahhar Pumps Services,"Replace seal on valve C-3076, vibration high",IMG_7421.jpg
+WO500215,S10,,V100364,Qamar Cables Services,Qamar Cables Services,"Replace seal on filter C-3409A, vibration high",
+WO500216,S05,M-4982,V100315,Horizon Safety Industrial,Horizon Safety Industrial,فحص دوري للمعدة,IMG_2300.jpg
+WO500217,S10,M-1306,V100259,Najm Steel Supplies,Najm Steel Supplies,Check pump bearing noise,IMG_1193.jpg
+WO500218,S06,,V100315,Horizon Safety Industrial,Horizon Safety Industrial,Check compressor bearing noise,IMG_7536.jpg
+WO500219,S02,C-4293,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,Routine inspection of filter,IMG_1748.jpg
+WO500220,S01,P-2051B,V100182,Noor Gaskets Supplies,NoorGasketsSupplies Est.,Check valve bearing noise,WO500220_1.jpg
+WO500221,S03,F-1948,V100231,Noor Gaskets Trading,Noor Gaskets Trading,Routine inspection of valve,IMG_7973.jpg
+WO500222,S11,,V100133,Horizon Safety Engineering,Horizon Safety Engineering,"Replace seal on valve F-4339B, vibration high",
+WO500223,S02,M-1933B,V100028,Delta Seals Supplies,Delta Seals Supplies,فحص دوري للمعدة,IMG_2977.jpg
+WO500224,S06,C-4502A,V100014,Sahar Pumps Industrial,Sahar Pumps Industrial,Check motor bearing noise,WO500224_1.jpg
+WO500225,S10,E-3520A,V100392,Wadi Fittings Supplies,Wadi Fittings Supplies,Check pump bearing noise,WO500225_1.jpg
+WO500226,S07,E-4711B,V100056,Gulf Valve Industrial,Gulf Valve Industrial,Routine inspection of compressor,
+WO500227,S08,,V100014,Sahar Pumps Industrial,Sahar Pumps Industrial,استبدال الختم للمعدة P-4003B بسبب الاهتزاز,IMG_4077.jpg
+WO500228,S08,V-2585B,V100378,Delta Seals Industrial,Delta Seals Industrial,فحص دوري للمعدة,WO500228_1.jpg
+WO500229,S08,,V100070,Gulf Valve Engineering,Gulf Valve Engineering Company LLC,"Replace seal on valve F-3666, vibration high",IMG_3479.jpg
+WO500230,S02,,V100126,Falak Bearings Industrial,Falak Bearings Industrial,Check filter bearing noise,IMG_7358.jpg
+WO500231,S04,,V100049,Al Faris Supplies,AL FARIS SUPPLIES CO.,"Replace seal on valve V-2198A, vibration high",WO500231_1.jpg
+WO500232,S09,,V100042,Al Faris Engineering,Alfares Engineering,"Replace seal on pump P-3742B, vibration high",IMG_2933.jpg
+WO500233,S10,,V100322,Zahra Controls Industrial,Zahra Controls Industrial,استبدال الختم للمعدة E-2991B بسبب الاهتزاز,IMG_5828.jpg
+WO500234,S10,E-1420B,V100385,Basin Tools Engineering,Basin Tools Engineering,فحص دوري للمعدة,IMG_8275.jpg
+WO500235,S12,P-4420B,V100413,Noor Gaskets Engineering,Noor Gaskets Engineering,Routine inspection of pump,IMG_7424.jpg
+WO500236,S12,,V100042,Al Faris Engineering,Alfares Engineering,استبدال الختم للمعدة V-1064 بسبب الاهتزاز,IMG_3860.jpg
+WO500237,S03,,V100413,Noor Gaskets Engineering,Noor Gaskets Engineering,فحص دوري للمعدة,WO500237_1.jpg
+WO500238,S11,M-1407A,V100119,Najm Steel Trading,Najm Steel Trading,Routine inspection of motor,WO500238_1.jpg
+WO500239,S06,,V100280,Basin Tools Services,Basin Tools Services,استبدال الختم للمعدة F-4203 بسبب الاهتزاز,
+WO500240,S12,P-4495A,V100217,Horizon Safety Supplies,Horizon Safety Supplies,فحص دوري للمعدة,
+WO500241,S05,E-4941,V100147,Rimal Hoses Services,RIMAL HOSES SERVICES CO.,Routine inspection of valve,IMG_8241.jpg
+WO500242,S11,,V100084,Najm Steel Services,Najm Steel Services,"Replace seal on pump F-1243, vibration high",IMG_4094.jpg
+WO500243,S05,,V100203,Al Faris Trading,Al Faris Trading,Routine inspection of valve,IMG_2821.jpg
+WO500244,S12,V-3401A,V100238,Gulf Valve Trading,Khaleej Valve Trading,Check pump bearing noise,IMG_9245.jpg
+WO500245,S07,P-2064B,V100385,Basin Tools Engineering,Basin Tools Engineering,Check motor bearing noise,IMG_8837.jpg
+WO500246,S01,P-1356,V100063,Zahra Controls Supplies,Zahra Controls Supplies,Routine inspection of filter,IMG_2377.jpg
+WO500247,S09,,V100280,Basin Tools Services,Basin Tools Services,استبدال الختم للمعدة E-4727 بسبب الاهتزاز,IMG_7421.jpg
+WO500248,S05,F-3109B,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,فحص دوري للمعدة,IMG_1850.jpg
+WO500249,S08,,V100182,Noor Gaskets Supplies,NoorGasketsSupplies Est.,"Replace seal on pump E-4782A, vibration high",IMG_9011.jpg
+WO500250,S09,,V200013,Nahr Electric Industrial,Nahr Electric Industrial,"Replace seal on valve E-4329B, vibration high",IMG_1661.jpg
+WO500251,S04,,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,استبدال الختم للمعدة M-4212B بسبب الاهتزاز,IMG_4391.jpg
+WO500252,S05,F-4146B,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,Routine inspection of compressor,IMG_3586.jpg
+WO500253,S03,C-3314,V100399,Qamar Cables Trading,Qamar Cables Trading,Check compressor bearing noise,WO500253_1.jpg
+WO500254,S12,C-4445B,V100105,Horizon Safety Services,HorizonSafetyServices Est.,Check pump bearing noise,IMG_8690.jpg
+WO500255,S12,P-3889B,V100308,Al Faris Services,Alfares Services,فحص دوري للمعدة,IMG_9268.jpg
+WO500256,S12,F-4352B,V100091,Sahar Pumps Trading,Sahar Pumps Trading,Routine inspection of pump,WO500256_1.jpg
+WO500257,S03,C-3163,V100210,Basin Tools Trading,Basin Tools Trading,فحص دوري للمعدة,
+WO500258,S05,C-2834B,V100063,Zahra Controls Supplies,Zahra Controls Supplies,فحص دوري للمعدة,
+WO500259,S05,E-4819A,V100336,Falak Bearings Engineering,Falak Bearings Engineering,Routine inspection of valve,IMG_6859.jpg
+WO500260,S04,V-4164B,V100280,Basin Tools Services,Basin Tools Services,Check compressor bearing noise,WO500260_1.jpg
+WO500261,S10,C-1674,V100238,Gulf Valve Trading,Khaleej Valve Trading,Routine inspection of filter,IMG_1125.jpg
+WO500262,S11,V-4738,V100217,Horizon Safety Supplies,Horizon Safety Supplies,Routine inspection of valve,WO500262_1.jpg
+WO500263,S09,,V100301,Qamar Cables Engineering,Qamar Cables Engineering,استبدال الختم للمعدة M-4838 بسبب الاهتزاز,IMG_5275.jpg
+WO500264,S04,P-1071A,V100308,Al Faris Services,Alfares Services,Routine inspection of compressor,IMG_2650.jpg
+WO500265,S11,C-2134,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,فحص دوري للمعدة,IMG_9784.jpg
+WO500266,S09,M-1647B,V100133,Horizon Safety Engineering,Horizon Safety Engineering,Check motor bearing noise,WO500266_1.jpg
+WO500267,S10,M-2970B,V100056,Gulf Valve Industrial,Gulf Valve Industrial,Routine inspection of pump,IMG_1372.jpg
+WO500268,S06,,V100231,Noor Gaskets Trading,Noor Gaskets Trading,"Replace seal on motor M-2704, vibration high",IMG_7494.jpg
+WO500269,S08,,V100203,Al Faris Trading,Al Faris Trading,Check compressor bearing noise,IMG_5506.jpg
+WO500270,S03,M-3317B,V100217,Horizon Safety Supplies,Horizon Safety Supplies,Check compressor bearing noise,IMG_7957.jpg
+WO500271,S03,C-4304B,V100231,Noor Gaskets Trading,Noor Gaskets Trading,Check filter bearing noise,IMG_4636.jpg
+WO500272,S09,P-4702B,V100287,Qamar Cables Supplies,QamarCablesSupplies Est.,Check compressor bearing noise,
+WO500273,S10,V-1029A,V100119,Najm Steel Trading,Najm Steel Trading,فحص دوري للمعدة,
+WO500274,S03,M-1154,V100091,Sahar Pumps Trading,Sahar Pumps Trading,فحص دوري للمعدة,WO500274_1.jpg
+WO500275,S10,,V100203,Al Faris Trading,Al Faris Trading,"Replace seal on valve V-3892A, vibration high",IMG_7275.jpg
+WO500276,S06,M-1922B,V100042,Al Faris Engineering,Alfares Engineering,Check pump bearing noise,IMG_3123.jpg
+WO500277,S09,P-4836A,V100238,Gulf Valve Trading,Khaleej Valve Trading,Routine inspection of filter,IMG_1375.jpg
+WO500278,S05,F-4240B,V100280,Basin Tools Services,Basin Tools Services,فحص دوري للمعدة,WO500278_1.jpg
+WO500279,S08,,V100273,Al Faris Industrial,Al Faris Industrial,استبدال الختم للمعدة M-1982B بسبب الاهتزاز,IMG_8656.jpg
+WO500280,S06,,V100294,Zahra Controls Engineering,Zahra Controls Engineering,استبدال الختم للمعدة C-3852B بسبب الاهتزاز,IMG_5496.jpg
+WO500281,S10,F-2745,V100238,Gulf Valve Trading,Khaleej Valve Trading,Check valve bearing noise,IMG_5218.jpg
+WO500282,S06,,V100014,Sahar Pumps Industrial,Sahar Pumps Industrial,استبدال الختم للمعدة V-3281A بسبب الاهتزاز,WO500282_1.jpg
+WO500283,S04,,V100224,Nahr Electric Supplies,Nahr Electric Supplies,استبدال الختم للمعدة V-4038B بسبب الاهتزاز,IMG_9113.jpg
+WO500284,S12,,V100357,Nahr Electric Engineering,Nahr Electric Engineering,فحص دوري للمعدة,IMG_8228.jpg
+WO500285,S12,,V100336,Falak Bearings Engineering,Falak Bearings Engineering,استبدال الختم للمعدة E-1880 بسبب الاهتزاز,IMG_3119.jpg
+WO500286,S12,P-1094A,V100245,Horizon Safety Trading,HorizonSafetyTrading Est.,فحص دوري للمعدة,IMG_3268.jpg
+WO500287,S11,,V100161,Zahra Controls Trading,Zahra Controls Trading,استبدال الختم للمعدة M-2625B بسبب الاهتزاز,WO500287_1.jpg
+WO500288,S06,M-4489A,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,Check pump bearing noise,IMG_4869.jpg
+WO500289,S06,,V100035,Zahra Controls Services,Zahra Controls Services Company LLC,"Replace seal on pump E-4535B, vibration high",IMG_5212.jpg
+WO500290,S06,M-2702,V100056,Gulf Valve Industrial,Gulf Valve Industrial,Check motor bearing noise,IMG_5610.jpg
+WO500291,S08,,V100378,Delta Seals Industrial,Delta Seals Industrial,استبدال الختم للمعدة M-3634B بسبب الاهتزاز,IMG_1369.jpg
+WO500292,S05,M-4930A,V100301,Qamar Cables Engineering,Qamar Cables Engineering,فحص دوري للمعدة,IMG_5852.jpg
+WO500293,S06,C-3325A,V100364,Qamar Cables Services,Qamar Cables Services,فحص دوري للمعدة,IMG_4244.jpg
+WO500294,S09,V-1404B,V100266,Sahar Pumps Engineering,Sahar Pumps Engineering,Check compressor bearing noise,
+WO500295,S06,M-4709,V100014,Sahar Pumps Industrial,Sahar Pumps Industrial,Check motor bearing noise,IMG_3333.jpg
+WO500296,S06,P-4950B,V100224,Nahr Electric Supplies,Nahr Electric Supplies,Check compressor bearing noise,IMG_2886.jpg
+WO500297,S07,F-2033B,V100210,Basin Tools Trading,Basin Tools Trading,Routine inspection of motor,
+WO500298,S05,,V100210,Basin Tools Trading,Basin Tools Trading,"Replace seal on filter E-2155B, vibration high",IMG_5359.jpg
+WO500299,S05,M-2764B,V100091,Sahar Pumps Trading,Sahar Pumps Trading,Check pump bearing noise,IMG_8104.jpg
+WO500300,S03,P-3528B,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,Check valve bearing noise,IMG_3090.jpg
+WO500301,S01,M-3278A,V100245,Horizon Safety Trading,HorizonSafetyTrading Est.,Check motor bearing noise,
+WO500302,S12,C-1110B,V100182,Noor Gaskets Supplies,NoorGasketsSupplies Est.,Routine inspection of compressor,
+WO500303,S12,,V100189,Qamar Cables Industrial,Qamar Cables Industrial,Check pump bearing noise,
+WO500304,S05,F-3537,V100119,Najm Steel Trading,Najm Steel Trading,Routine inspection of pump,
+WO500305,S01,E-1314A,V100224,Nahr Electric Supplies,Nahr Electric Supplies,Routine inspection of pump,IMG_3004.jpg
+WO500306,S05,P-3482,V100000,Rimal Hoses Engineering,Rimal Hoses Engineering,Routine inspection of compressor,IMG_3751.jpg
+WO500307,S06,,V100105,Horizon Safety Services,HorizonSafetyServices Est.,فحص دوري للمعدة,WO500307_1.jpg
+WO500308,S08,V-4100B,V100273,Al Faris Industrial,Al Faris Industrial,فحص دوري للمعدة,IMG_3840.jpg
+WO500309,S12,P-2996,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,Check valve bearing noise,IMG_7420.jpg
+WO500310,S06,P-1459,V100119,Najm Steel Trading,Najm Steel Trading,فحص دوري للمعدة,IMG_7513.jpg
+WO500311,S12,M-2185A,V100357,Nahr Electric Engineering,Nahr Electric Engineering,Check motor bearing noise,IMG_6440.jpg
+WO500312,S12,,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,"Replace seal on motor F-4338B, vibration high",WO500312_1.jpg
+WO500313,S12,C-2401B,V100000,Rimal Hoses Engineering,Rimal Hoses Engineering,Routine inspection of compressor,IMG_1685.jpg
+WO500314,S04,M-2069,V100378,Delta Seals Industrial,Delta Seals Industrial,فحص دوري للمعدة,WO500314_1.jpg
+WO500315,S07,C-3789A,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,فحص دوري للمعدة,
+WO500316,S01,F-2502B,V100126,Falak Bearings Industrial,Falak Bearings Industrial,فحص دوري للمعدة,IMG_1864.jpg
+WO500317,S12,,V100007,Nahr Electric Industrial,Nahr Electric Industrial,استبدال الختم للمعدة E-3404 بسبب الاهتزاز,IMG_9316.jpg
+WO500318,S12,,V100070,Gulf Valve Engineering,GULF VALVE ENGINEERING CO.,استبدال الختم للمعدة C-2923B بسبب الاهتزاز,IMG_6931.jpg
+WO500319,S08,P-3105,V100287,Qamar Cables Supplies,QamarCablesSupplies Est.,Routine inspection of compressor,IMG_6090.jpg
+WO500320,S01,E-3481A,V100301,Qamar Cables Engineering,Qamar Cables Engineering,Check pump bearing noise,IMG_6619.jpg
+WO500321,S06,,V100077,Nahr Electric Trading,Nahr Electric Trading,"Replace seal on compressor E-3132B, vibration high",
+WO500322,S09,,V100343,Delta Seals Trading,Delta Seals Trading,"Replace seal on compressor C-4032, vibration high",IMG_8086.jpg
+WO500323,S07,,V100399,Qamar Cables Trading,Qamar Cables Trading,"Replace seal on compressor F-2500B, vibration high",
+WO500324,S04,C-1300B,V100273,Al Faris Industrial,Al Faris Industrial,فحص دوري للمعدة,IMG_2436.jpg
+WO500325,S07,,V200065,Zahra Controls Services,Zahra Controls Services Company LLC,"Replace seal on compressor F-1914B, vibration high",WO500325_1.jpg
+WO500326,S06,P-4835A,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,فحص دوري للمعدة,IMG_5949.jpg
+WO500327,S03,C-2427A,V100406,Gulf Valve Supplies,Gulf Valve Supplies,Routine inspection of compressor,IMG_1630.jpg
+WO500328,S11,,V100357,Nahr Electric Engineering,Nahr Electric Engineering,"Replace seal on valve F-2660B, vibration high",WO500328_1.jpg
+WO500329,S08,M-2331A,V100322,Zahra Controls Industrial,Zahra Controls Industrial,فحص دوري للمعدة,IMG_7254.jpg
+WO500330,S01,P-1117,V100077,Nahr Electric Trading,Nahr Electric Trading,Routine inspection of compressor,
+WO500331,S10,M-3197,V100322,Zahra Controls Industrial,Zahra Controls Industrial,Check compressor bearing noise,IMG_8916.jpg
+WO500332,S02,V-3535A,V100133,Horizon Safety Engineering,Horizon Safety Engineering,Check pump bearing noise,IMG_3187.jpg
+WO500333,S07,F-3984,V100049,Al Faris Supplies,Al Faris Supplies Company LLC,فحص دوري للمعدة,IMG_5612.jpg
+WO500334,S02,V-3689B,V100252,Basin Tools Supplies,Basin Tools Supplies,Routine inspection of motor,IMG_6422.jpg
+WO500335,S09,E-2325,V100049,Al Faris Supplies,AL FARIS SUPPLIES CO.,Routine inspection of pump,IMG_3458.jpg
+WO500336,S08,P-3990A,V100280,Basin Tools Services,Basin Tools Services,فحص دوري للمعدة,WO500336_1.jpg
+WO500337,S09,P-3703,V100224,Nahr Electric Supplies,Nahr Electric Supplies,فحص دوري للمعدة,IMG_4113.jpg
+WO500338,S09,P-4581B,V100266,Sahar Pumps Engineering,Sahar Pumps Engineering,فحص دوري للمعدة,
+WO500339,S11,,V100266,Sahar Pumps Engineering,Sahar Pumps Engineering,"Replace seal on pump P-1712B, vibration high",IMG_8109.jpg
+WO500340,S01,C-1155,V100350,Falak Bearings Services,Falak Bearings Services,Routine inspection of pump,IMG_6628.jpg
+WO500341,S11,F-2492A,V100175,Noor Gaskets Services,Noor Gaskets Services,Routine inspection of filter,IMG_4864.jpg
+WO500342,S12,,V200000,Rimal Hoses Engineering,Rimal Hoses Engineering,Routine inspection of valve,WO500342_1.jpg
+WO500343,S07,,V100308,Al Faris Services,Alfares Services,استبدال الختم للمعدة E-2571B بسبب الاهتزاز,WO500343_1.jpg
+WO500344,S05,M-3255B,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,Routine inspection of filter,WO500344_1.jpg
+WO500345,S04,,V100308,Al Faris Services,Alfares Services,"Replace seal on pump E-1615A, vibration high",IMG_3931.jpg
+WO500346,S11,F-4477,V100175,Noor Gaskets Services,Noor Gaskets Services,Check compressor bearing noise,WO500346_1.jpg
+WO500347,S12,,V100245,Horizon Safety Trading,HorizonSafetyTrading Est.,"Replace seal on motor M-4889B, vibration high",IMG_5588.jpg
+WO500348,S04,C-3232B,V100301,Qamar Cables Engineering,Qamar Cables Engineering,Routine inspection of compressor,WO500348_1.jpg
+WO500349,S05,,V100028,Delta Seals Supplies,Delta Seals Supplies,"Replace seal on filter E-4136A, vibration high",IMG_9229.jpg
+WO500350,S09,V-2838,V200039,Falak Bearings Trading,Falak Bearings Trading,فحص دوري للمعدة,IMG_5386.jpg
+WO500351,S12,,V100168,Falak Bearings Supplies,Falak Bearings Supplies,استبدال الختم للمعدة F-1553 بسبب الاهتزاز,IMG_7030.jpg
+WO500352,S10,,V100322,Zahra Controls Industrial,Zahra Controls Industrial,Check compressor bearing noise,IMG_1002.jpg
+WO500353,S09,P-3631,V100217,Horizon Safety Supplies,Horizon Safety Supplies,Routine inspection of compressor,
+WO500354,S01,E-3718A,V100343,Delta Seals Trading,Delta Seals Trading,فحص دوري للمعدة,IMG_7864.jpg
+WO500355,S07,C-2821,V100098,Najm Steel Industrial,Najm Steel Industrial,فحص دوري للمعدة,IMG_9939.jpg
+WO500356,S03,E-1832B,V200026,Sahar Pumps Industrial,Sahar Pumps Industrial,فحص دوري للمعدة,IMG_7703.jpg
+WO500357,S01,F-4582A,V100175,Noor Gaskets Services,Noor Gaskets Services,Routine inspection of filter,IMG_8619.jpg
+WO500358,S04,C-2531B,V100140,Wadi Fittings Trading,Wadi Fittings Trading,Check filter bearing noise,IMG_6106.jpg
+WO500359,S03,M-3125B,V100056,Gulf Valve Industrial,Gulf Valve Industrial,Routine inspection of valve,IMG_2954.jpg
+WO500360,S01,,V100189,Qamar Cables Industrial,Qamar Cables Industrial,استبدال الختم للمعدة M-2366A بسبب الاهتزاز,IMG_1570.jpg
+WO500361,S02,,V100329,Sahar Pumps Supplies,Sahar Pumps Supplies,استبدال الختم للمعدة P-2173B بسبب الاهتزاز,IMG_3835.jpg
+WO500362,S12,,V100063,Zahra Controls Supplies,Zahra Controls Supplies,"Replace seal on motor E-4947B, vibration high",
+WO500363,S04,E-4598B,V100182,Noor Gaskets Supplies,NoorGasketsSupplies Est.,فحص دوري للمعدة,IMG_9831.jpg
+WO500364,S06,F-1926,V100280,Basin Tools Services,Basin Tools Services,Routine inspection of compressor,WO500364_1.jpg
+WO500365,S02,P-4264A,V100105,Horizon Safety Services,HorizonSafetyServices Est.,Check filter bearing noise,IMG_3258.jpg
+WO500366,S03,C-4554A,V100392,Wadi Fittings Supplies,Wadi Fittings Supplies,فحص دوري للمعدة,IMG_4076.jpg
+WO500367,S04,,V100406,Gulf Valve Supplies,Gulf Valve Supplies,"Replace seal on compressor V-3371A, vibration high",
+WO500368,S06,C-2006,V100084,Najm Steel Services,Najm Steel Services,فحص دوري للمعدة,IMG_6662.jpg
+WO500369,S04,M-3840B,V100175,Noor Gaskets Services,Noor Gaskets Services,Check valve bearing noise,
+WO500370,S08,E-1521,V100203,Al Faris Trading,Al Faris Trading,Routine inspection of motor,IMG_5074.jpg
+WO500371,S04,,V100077,Nahr Electric Trading,Nahr Electric Trading,استبدال الختم للمعدة E-2414A بسبب الاهتزاز,IMG_7840.jpg
+WO500372,S09,V-2393,V100077,Nahr Electric Trading,Nahr Electric Trading,Routine inspection of valve,IMG_3654.jpg
+WO500373,S08,C-4016A,V100336,Falak Bearings Engineering,Falak Bearings Engineering,Routine inspection of pump,WO500373_1.jpg
+WO500374,S10,P-3522B,V100091,Sahar Pumps Trading,Sahar Pumps Trading,Check valve bearing noise,IMG_2828.jpg
+WO500375,S08,P-1841,V100238,Gulf Valve Trading,Khaleej Valve Trading,فحص دوري للمعدة,IMG_6548.jpg
+WO500376,S04,F-3365,V100126,Falak Bearings Industrial,Falak Bearings Industrial,فحص دوري للمعدة,IMG_4514.jpg
+WO500377,S03,,V100105,Horizon Safety Services,HorizonSafetyServices Est.,"Replace seal on motor P-3185B, vibration high",WO500377_1.jpg
+WO500378,S04,,V100210,Basin Tools Trading,Basin Tools Trading,"Replace seal on motor C-3907B, vibration high",
+WO500379,S05,F-1985A,V200013,Nahr Electric Industrial,Nahr Electric Industrial,Routine inspection of compressor,IMG_8330.jpg
+WO500380,S06,M-4280B,V100077,Nahr Electric Trading,Nahr Electric Trading,فحص دوري للمعدة,IMG_4847.jpg
+WO500381,S07,P-3476B,V100322,Zahra Controls Industrial,Zahra Controls Industrial,Check compressor bearing noise,IMG_2617.jpg
+WO500382,S05,V-3873A,V100252,Basin Tools Supplies,Basin Tools Supplies,فحص دوري للمعدة,IMG_5554.jpg
+WO500383,S08,M-1376A,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,Check compressor bearing noise,WO500383_1.jpg
+WO500384,S04,C-3059B,V100294,Zahra Controls Engineering,Zahra Controls Engineering,Check compressor bearing noise,IMG_7735.jpg
+WO500385,S05,C-2090B,V100140,Wadi Fittings Trading,Wadi Fittings Trading,Check motor bearing noise,IMG_5517.jpg
+WO500386,S11,V-4581B,V100406,Gulf Valve Supplies,Gulf Valve Supplies,Check pump bearing noise,IMG_3429.jpg
+WO500387,S11,,V100203,Al Faris Trading,Al Faris Trading,استبدال الختم للمعدة E-3800A بسبب الاهتزاز,WO500387_1.jpg
+WO500388,S05,C-1536,V100070,Gulf Valve Engineering,GULF VALVE ENGINEERING CO.,Check compressor bearing noise,WO500388_1.jpg
+WO500389,S09,V-2776,V100119,Najm Steel Trading,Najm Steel Trading,Routine inspection of pump,IMG_2894.jpg
+WO500390,S07,,V100154,Najm Steel Engineering,Nejm Steel Engineering,استبدال الختم للمعدة V-3577A بسبب الاهتزاز,IMG_4020.jpg
+WO500391,S10,M-1067B,V100280,Basin Tools Services,Basin Tools Services,Check motor bearing noise,IMG_2726.jpg
+WO500392,S12,E-2243A,V100343,Delta Seals Trading,Delta Seals Trading,فحص دوري للمعدة,IMG_7470.jpg
+WO500393,S12,,V100028,Delta Seals Supplies,Delta Seals Supplies,استبدال الختم للمعدة M-3565 بسبب الاهتزاز,IMG_1477.jpg
+WO500394,S09,,V100105,Horizon Safety Services,HorizonSafetyServices Est.,Check motor bearing noise,WO500394_1.jpg
+WO500395,S05,F-4130B,V100168,Falak Bearings Supplies,Falak Bearings Supplies,Routine inspection of valve,IMG_9773.jpg
+WO500396,S04,M-1908B,V100336,Falak Bearings Engineering,Falak Bearings Engineering,Routine inspection of motor,IMG_9039.jpg
+WO500397,S07,P-3710B,V100196,Rimal Hoses Supplies,Rimal Hoses Supplies,فحص دوري للمعدة,IMG_9051.jpg
+WO500398,S01,,V100413,Noor Gaskets Engineering,Noor Gaskets Engineering,استبدال الختم للمعدة M-4179A بسبب الاهتزاز,IMG_9203.jpg
+WO500399,S08,E-2616B,V100210,Basin Tools Trading,Basin Tools Trading,Routine inspection of pump,

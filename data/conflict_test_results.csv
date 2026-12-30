@@ -1,0 +1,4 @@
+task_id,task,firm_model_accuracy_pct,alternative_model_accuracy_pct,firm_usd_per_1000,alternative_usd_per_1000,monthly_volume
+T01,Read typed invoices,95,95,15,7,6500
+T07,Check photo angle,95,95,12,0.9,8000
+T09,Suggest a job plan,80,64,36,15,38000

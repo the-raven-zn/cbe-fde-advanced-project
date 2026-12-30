@@ -1,0 +1,6 @@
+component,contract_end,notice_days,exit_weeks,note
+Models (through the gateway),2028-12-31,30,2,Change one setting and re-run tests
+Gateway,none,0,3,CBE's own code
+Workflow platform (proposed purchase),2030-06-30,180,17,Rebuild every flow
+Studio Agents (10 agents),2027-09-30,60,25,About 2.5 weeks per agent
+Data and search index,none,0,1,Open formats

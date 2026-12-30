@@ -1,0 +1,11 @@
+agent_id,name,built_by,purpose,reads,acts,autonomy,data_class,owner_named,last_tested,weekly_users
+A01,Invoice chaser,AP clerk,Emails suppliers about open invoices,SAP open items,"Sends email as the user, no review",Acts alone,Confidential,Y,never,11
+A02,Small PO approver,Procurement analyst (left the company),"Approves purchase orders up to USD 5,000",SAP MM,Approves POs,Acts alone,Confidential,N,never,5
+A03,Leave request helper,HR officer,Answers leave questions,HR records,None,Draft only,Personal,Y,never,120
+A04,Incident summary bot,HSE officer,Summarises incident reports,Incident reports,None,Draft only,Personal,Y,2027-01-20,18
+A05,Permit lookup,Operations coordinator (left the company),Finds permits,Permit scans,None,Draft only,Safety-critical,N,never,30
+A06,Parts finder,Maintenance planner,Finds spare parts,SAP MM,None,Draft only,Internal,Y,2027-03-02,60
+A07,Spreadsheet cleaner,Analyst (personal key to a public model),Cleans uploaded sheets,Uploaded files,None,Draft only,Confidential,N,never,3
+A08,Vendor onboarding checker,Procurement analyst,Checks vendor documents; sets status after a buyer approves,Vendor documents,Updates vendor status after approval,Acts after approval,Confidential,Y,never,8
+A09,Training reminder sender,HSE officer (left the company),Sends training reminders to staff,Training records,Sends messages to staff,Acts alone,Personal,N,never,1
+A10,Work-order closer,Maintenance planner,Closes finished work orders after the planner clicks,SAP PM,Changes status after approval,Acts after approval,Internal,Y,2027-04-14,22

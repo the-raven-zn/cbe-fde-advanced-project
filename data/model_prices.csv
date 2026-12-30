@@ -1,0 +1,7 @@
+task_id,task,monthly_volume_cases,large_usd_per_1000,mid_new_usd_per_1000,small_usd_per_1000
+T01,Read fields from typed invoices,6500,18,7,1
+T02,Read fields from scanned invoices,4500,18,7,1
+T04,Classify incident severity (safety),1900,20,8,1.5
+T06,Translate contractor reports to English,700,25,10,2
+T07,Check photo angle and quality,8000,16,6,0.9
+T09,Suggest a job plan,38000,40,15,2

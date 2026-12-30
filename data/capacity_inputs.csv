@@ -1,0 +1,10 @@
+item,value,unit,note
+invoices_per_month,11000,invoices,Procurement report
+pages_per_invoice,2.4,pages,Sample of 500 invoices
+model_calls_per_invoice,2,calls,"One to extract, one to validate"
+share_sent_to_human_review,0.3,fraction,Planned; unsure invoices go to a clerk
+review_minutes_per_case,3,minutes,Observed in the pilot
+file_size_per_invoice,0.6,MB,Scanned PDF
+retention_years,7,years,case/04
+pilot_invoices_per_month,500,invoices,Pilot at two sites
+peak_concurrent_clerks,25,people,Month-end

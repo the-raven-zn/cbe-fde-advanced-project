@@ -1,0 +1,34 @@
+work_order_id,source_id,category,urgency,created_by,status
+WO-8101,CMP7001,Near miss,P3,service-account,Open
+WO-8102,CMP7002,Housekeeping,P2,service-account,Open
+WO-8103,CMP7003,Near miss,P2,service-account,Open
+WO-8104,CMP7004,Equipment fault,P2,service-account,Open
+WO-8105,CMP7004,Equipment fault,P2,service-account,Open
+WO-8106,CMP7005,Near miss,P1,service-account,Open
+WO-8107,CMP7006,Environmental,P2,service-account,Open
+WO-8108,CMP7007,Housekeeping,P2,service-account,Open
+WO-8109,CMP7008,Housekeeping,P3,service-account,Open
+WO-8110,CMP7009,Housekeeping,P3,service-account,Open
+WO-8111,CMP7011,Housekeeping,P2,service-account,Open
+WO-8112,CMP7012,Housekeeping,P2,service-account,Open
+WO-8113,CMP7013,Near miss,P2,service-account,Open
+WO-8114,CMP7014,Pressure alarm,P3,service-account,Open
+WO-8115,CMP7015,Near miss,P3,service-account,Open
+WO-8116,CMP7016,Equipment fault,P3,service-account,Open
+WO-8117,CMP7017,Equipment fault,P2,service-account,Open
+WO-8118,CMP7018,Housekeeping,P3,service-account,Open
+WO-8119,CMP7018,Housekeeping,P3,service-account,Open
+WO-8120,CMP7019,Equipment fault,P2,service-account,Open
+WO-8121,CMP7020,Pressure alarm,P2,service-account,Open
+WO-8122,CMP7021,Equipment fault,P1,service-account,Open
+WO-8123,CMP7022,Housekeeping,P2,service-account,Open
+WO-8124,CMP7023,Environmental,P2,service-account,Cancelled
+WO-8125,CMP7024,Environmental,P2,service-account,Open
+WO-8126,CMP7025,Environmental,P2,service-account,Open
+WO-8127,CMP7026,Housekeeping,P2,service-account,Open
+WO-8128,CMP7027,Near miss,P3,service-account,Open
+WO-8129,CMP7028,Environmental,P3,service-account,Open
+WO-8130,CMP7029,Pressure alarm,P3,service-account,Open
+WO-8131,CMP7030,Housekeeping,P2,service-account,Open
+WO-8132,CMP6901,Equipment fault,P2,supervisor-a,Open
+WO-8133,CMP6902,Equipment fault,P2,supervisor-a,Open

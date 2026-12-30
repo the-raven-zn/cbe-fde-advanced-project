@@ -1,0 +1,15 @@
+# Self-check
+- [ ] Task 1.1: pytest build/b1_process_mining passes.
+- [ ] Task 1.2: Each score has a one-line reason from the data.
+- [ ] Task 2.1: The phase-one request is below budget and holds back money until a measurable gate.
+- [ ] Task 2.2: Each switch decision cites accuracy, slice results and cost.
+- [ ] Task 3.1: Tests pass.
+- [ ] Task 3.2: Tests pass.
+- [ ] Task 4.1: The gate blocks 1.4 and each reason is explained in plain language.
+- [ ] Task 4.2: Findings cover secrets, data leaving the country, injection, retries, logging and unapproved status changes.
+- [ ] Task 5.1: Tests pass.
+- [ ] Task 5.2: Tiers follow the rule exactly.
+- [ ] Task 6.1: Each rating cites evidence.
+- [ ] Task 6.2: Each asset has a clause number.
+- [ ] `pytest build -q` is green
+- [ ] Figures agree across documents

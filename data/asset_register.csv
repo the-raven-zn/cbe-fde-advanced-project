@@ -1,0 +1,9 @@
+asset_id,asset,contains_client_data,contains_client_business_rules_or_codes,general_method_inside
+AS01,Test set of CBE invoices and correct answers,Y,Y,N
+AS02,Scoring guide for reading handwritten forms,N,N,Y
+AS03,Prompts and rules for reading invoices (CBE codes inside),N,Y,Y
+AS04,Connector to CBE's SAP staging table,N,Y,N
+AS05,"Reliable write-back pattern (timeouts, retries, idempotency, reconciliation)",N,N,Y
+AS06,Security review checklist template,N,N,Y
+AS07,Filled-in CBE threat model,N,Y,N
+AS08,Cost model spreadsheet with CBE prices,N,Y,Y

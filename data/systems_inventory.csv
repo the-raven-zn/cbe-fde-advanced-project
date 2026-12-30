@@ -1,0 +1,9 @@
+component,product,layer,owner,contract_end,note
+ERP,"SAP S/4HANA (maintenance, materials, finance)",Data and applications,Tarek Hanna,2031-12-31,Staging table available; API has limited documentation
+Historian,PlantHist,Data,Wafa Barakat,2029-06-30,3 years of sensor data
+Documents,DocVault,Data,Tarek Hanna,2028-03-31,Scans of invoices and permits; keyword search only
+Site shares,12 shared drives,Data,Site managers,none,Photos named IMG_xxxx
+Cloud,Najm Cloud (in-country),Platform,Tarek Hanna,2029-12-31,Extension takes about 2 weeks
+Agent builder,Studio Agents,Applications,Tarek Hanna,2027-09-30,"10 agents, none approved"
+Gateway,none,Gateway,none,none,Missing
+Evaluation,none,Evaluation,none,none,Missing

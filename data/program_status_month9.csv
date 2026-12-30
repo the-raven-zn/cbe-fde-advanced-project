@@ -1,0 +1,6 @@
+line,stage,spent_usd,budget_usd,gate_measure,target,actual_at_month_9,note
+G,Done,205000,210000,Gateway and harness running nightly,Yes,Yes,On budget
+D,In progress,330000,520000,Vendors with two vendor numbers,2% or less,3.4%,Data team also supports an audit
+P1,Live,118000,120000,Value realised in first 3 months (USD),225000 or more,148000,Value counted only where idle days really fell
+P2,Pilot,160000,340000,Accuracy on own test set for 6 weeks in a row,90% or more,87% (Arabic scans 71%),0 of the last 6 weeks reached 90%
+P3,Not started,0,380000,Starts only after gate 2,n/a,n/a,Phase one money not released

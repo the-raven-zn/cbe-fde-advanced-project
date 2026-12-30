@@ -1,0 +1,121 @@
+case_id,task_id,task,site,language,document_type,large_correct,mid_new_correct,small_correct
+M001,T01,Read fields from typed invoices,S12,Arabic,typed,1,1,1
+M002,T01,Read fields from typed invoices,S08,English,typed,1,1,1
+M003,T01,Read fields from typed invoices,S07,Arabic,typed,1,1,1
+M004,T01,Read fields from typed invoices,S01,Arabic,typed,1,1,0
+M005,T01,Read fields from typed invoices,S09,English,typed,1,1,1
+M006,T01,Read fields from typed invoices,S11,Arabic,typed,1,1,1
+M007,T01,Read fields from typed invoices,S12,English,typed,1,1,1
+M008,T01,Read fields from typed invoices,S07,Arabic,typed,1,1,1
+M009,T01,Read fields from typed invoices,S06,English,typed,1,1,1
+M010,T01,Read fields from typed invoices,S01,English,typed,1,1,1
+M011,T01,Read fields from typed invoices,S04,English,typed,1,1,0
+M012,T01,Read fields from typed invoices,S01,Arabic,typed,0,1,1
+M013,T01,Read fields from typed invoices,S10,English,typed,1,1,1
+M014,T01,Read fields from typed invoices,S06,English,typed,1,1,1
+M015,T01,Read fields from typed invoices,S11,English,typed,1,1,1
+M016,T01,Read fields from typed invoices,S03,Arabic,typed,1,1,1
+M017,T01,Read fields from typed invoices,S10,Arabic,typed,1,1,1
+M018,T01,Read fields from typed invoices,S04,English,typed,1,0,1
+M019,T01,Read fields from typed invoices,S12,English,typed,1,1,0
+M020,T01,Read fields from typed invoices,S06,English,typed,1,1,0
+M021,T02,Read fields from scanned invoices,S09,English,scanned,1,0,1
+M022,T02,Read fields from scanned invoices,S07,English,scanned,0,1,1
+M023,T02,Read fields from scanned invoices,S07,Arabic,scanned,1,1,1
+M024,T02,Read fields from scanned invoices,S09,Arabic,scanned,1,0,1
+M025,T02,Read fields from scanned invoices,S07,Arabic,scanned,1,1,0
+M026,T02,Read fields from scanned invoices,S09,English,scanned,1,1,1
+M027,T02,Read fields from scanned invoices,S05,English,scanned,1,1,1
+M028,T02,Read fields from scanned invoices,S09,English,scanned,1,1,1
+M029,T02,Read fields from scanned invoices,S05,English,scanned,1,1,1
+M030,T02,Read fields from scanned invoices,S08,Arabic,scanned,1,1,1
+M031,T02,Read fields from scanned invoices,S09,Urdu,scanned,1,0,0
+M032,T02,Read fields from scanned invoices,S04,Arabic,scanned,1,1,1
+M033,T02,Read fields from scanned invoices,S05,Urdu,scanned,1,1,0
+M034,T02,Read fields from scanned invoices,S03,Arabic,scanned,1,1,1
+M035,T02,Read fields from scanned invoices,S02,English,scanned,1,1,0
+M036,T02,Read fields from scanned invoices,S10,Urdu,scanned,1,1,0
+M037,T02,Read fields from scanned invoices,S02,Arabic,scanned,1,1,1
+M038,T02,Read fields from scanned invoices,S12,Urdu,scanned,1,1,0
+M039,T02,Read fields from scanned invoices,S08,English,scanned,1,1,0
+M040,T02,Read fields from scanned invoices,S04,Arabic,scanned,0,1,0
+M041,T04,Classify incident severity (safety),S05,Urdu,typed,1,0,0
+M042,T04,Classify incident severity (safety),S02,Urdu,typed,1,1,1
+M043,T04,Classify incident severity (safety),S07,Urdu,typed,1,1,0
+M044,T04,Classify incident severity (safety),S03,Arabic,typed,1,1,0
+M045,T04,Classify incident severity (safety),S01,English,typed,1,1,1
+M046,T04,Classify incident severity (safety),S08,Arabic,typed,0,1,1
+M047,T04,Classify incident severity (safety),S06,English,typed,1,0,1
+M048,T04,Classify incident severity (safety),S11,Urdu,typed,1,1,0
+M049,T04,Classify incident severity (safety),S07,Arabic,typed,0,1,1
+M050,T04,Classify incident severity (safety),S03,Arabic,typed,1,1,1
+M051,T04,Classify incident severity (safety),S10,Arabic,typed,1,1,1
+M052,T04,Classify incident severity (safety),S12,English,typed,1,1,0
+M053,T04,Classify incident severity (safety),S07,Arabic,typed,1,0,0
+M054,T04,Classify incident severity (safety),S02,English,typed,1,1,1
+M055,T04,Classify incident severity (safety),S12,English,typed,1,1,1
+M056,T04,Classify incident severity (safety),S11,English,typed,1,1,1
+M057,T04,Classify incident severity (safety),S12,English,typed,1,1,1
+M058,T04,Classify incident severity (safety),S04,English,typed,0,1,1
+M059,T04,Classify incident severity (safety),S09,Arabic,typed,1,1,1
+M060,T04,Classify incident severity (safety),S05,Arabic,typed,1,1,0
+M061,T06,Translate contractor reports to English,S03,Urdu,typed,1,1,1
+M062,T06,Translate contractor reports to English,S11,Urdu,typed,0,1,1
+M063,T06,Translate contractor reports to English,S08,Arabic,typed,1,0,0
+M064,T06,Translate contractor reports to English,S12,Urdu,typed,1,1,1
+M065,T06,Translate contractor reports to English,S07,Urdu,typed,1,1,1
+M066,T06,Translate contractor reports to English,S02,Arabic,typed,1,1,0
+M067,T06,Translate contractor reports to English,S07,Arabic,typed,1,0,0
+M068,T06,Translate contractor reports to English,S12,Arabic,typed,1,1,0
+M069,T06,Translate contractor reports to English,S05,Arabic,typed,1,0,0
+M070,T06,Translate contractor reports to English,S08,Arabic,typed,1,1,0
+M071,T06,Translate contractor reports to English,S10,Arabic,typed,1,1,0
+M072,T06,Translate contractor reports to English,S12,Urdu,typed,1,0,0
+M073,T06,Translate contractor reports to English,S09,Urdu,typed,1,1,1
+M074,T06,Translate contractor reports to English,S12,Arabic,typed,1,1,0
+M075,T06,Translate contractor reports to English,S09,Urdu,typed,1,0,1
+M076,T06,Translate contractor reports to English,S03,Arabic,typed,1,1,1
+M077,T06,Translate contractor reports to English,S09,Arabic,typed,1,1,0
+M078,T06,Translate contractor reports to English,S09,Urdu,typed,0,0,1
+M079,T06,Translate contractor reports to English,S05,Urdu,typed,1,0,1
+M080,T06,Translate contractor reports to English,S05,Urdu,typed,1,1,0
+M081,T07,Check photo angle and quality,S02,None,photo,1,1,1
+M082,T07,Check photo angle and quality,S04,None,photo,1,1,0
+M083,T07,Check photo angle and quality,S10,None,photo,1,1,1
+M084,T07,Check photo angle and quality,S11,None,photo,1,1,1
+M085,T07,Check photo angle and quality,S08,None,photo,1,1,1
+M086,T07,Check photo angle and quality,S01,None,photo,1,0,1
+M087,T07,Check photo angle and quality,S07,None,photo,1,1,1
+M088,T07,Check photo angle and quality,S02,None,photo,1,1,1
+M089,T07,Check photo angle and quality,S05,None,photo,1,1,1
+M090,T07,Check photo angle and quality,S04,None,photo,1,1,1
+M091,T07,Check photo angle and quality,S06,None,photo,1,1,1
+M092,T07,Check photo angle and quality,S10,None,photo,1,1,1
+M093,T07,Check photo angle and quality,S03,None,photo,1,1,1
+M094,T07,Check photo angle and quality,S10,None,photo,0,1,1
+M095,T07,Check photo angle and quality,S02,None,photo,1,1,1
+M096,T07,Check photo angle and quality,S03,None,photo,1,1,1
+M097,T07,Check photo angle and quality,S12,None,photo,1,1,1
+M098,T07,Check photo angle and quality,S09,None,photo,1,1,1
+M099,T07,Check photo angle and quality,S07,None,photo,1,1,1
+M100,T07,Check photo angle and quality,S10,None,photo,1,1,1
+M101,T09,Suggest a job plan,S03,English,typed,1,0,1
+M102,T09,Suggest a job plan,S06,Arabic,typed,0,0,0
+M103,T09,Suggest a job plan,S02,Arabic,typed,1,0,0
+M104,T09,Suggest a job plan,S03,English,typed,1,1,1
+M105,T09,Suggest a job plan,S04,Arabic,typed,1,1,0
+M106,T09,Suggest a job plan,S04,Arabic,typed,0,0,0
+M107,T09,Suggest a job plan,S07,English,typed,1,1,0
+M108,T09,Suggest a job plan,S06,Arabic,typed,1,0,0
+M109,T09,Suggest a job plan,S10,English,typed,1,0,1
+M110,T09,Suggest a job plan,S04,English,typed,1,1,0
+M111,T09,Suggest a job plan,S09,Arabic,typed,1,0,0
+M112,T09,Suggest a job plan,S10,English,typed,1,1,0
+M113,T09,Suggest a job plan,S07,English,typed,1,1,0
+M114,T09,Suggest a job plan,S11,English,typed,1,0,0
+M115,T09,Suggest a job plan,S06,English,typed,1,0,1
+M116,T09,Suggest a job plan,S09,Arabic,typed,1,0,0
+M117,T09,Suggest a job plan,S11,English,typed,0,0,0
+M118,T09,Suggest a job plan,S04,English,typed,0,1,1
+M119,T09,Suggest a job plan,S12,English,typed,0,1,0
+M120,T09,Suggest a job plan,S09,Arabic,typed,0,1,0

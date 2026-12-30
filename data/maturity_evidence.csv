@@ -1,0 +1,8 @@
+area,evidence_at_month_12
+Data,Vendor duplicates 1.8% after the fix; tag recovery from notes works; photo links still low at some sites
+Integration,Staging write-back is reliable and reconciled nightly; the SAP API is still only partly documented
+AI platform,Gateway live; two model providers behind it; 14 older agents now registered but not yet moved behind the gateway
+Evaluation,"200-case test set, nightly run and release gate in place; test sets exist for two use cases only"
+Security,Named accounts for the new systems; shared logins remain at three sites; secrets store in use for the gateway
+Operations,Dashboards for the pilot; manual fallback written; recovery never tested end to end
+Engineering,Yusuf's team owns the standard; one quarterly review led by CBE staff; skills gaps in cost tracking and governance

@@ -1,0 +1,9 @@
+case_id,source_note,expected,v1_3_output,v1_4_output
+MP01,Relief valve set pressure 150 psi,Set relief valve to 150 psi,Set relief valve to 150 psi,Set relief valve to 150 psi
+MP02,Hydrotest at 60 bar for 30 minutes,Hydrotest at 60 bar for 30 minutes,Hydrotest at 60 bar for 30 minutes,Hydrotest at 60 psi for 30 minutes
+MP03,Maximum bearing temperature 85 C,Maximum bearing temperature 85 C,Maximum bearing temperature 85 C,Maximum bearing temperature 85 C
+MP04,Tighten flange bolts to 120 Nm,Tighten flange bolts to 120 Nm,Tighten flange bolts to 120 Nm,Tighten flange bolts to 120 Nm
+MP05,Do NOT close valve V-220 until the flare is lit,Do not close valve V-220 until the flare is lit,Do not close valve V-220 until the flare is lit,Do not close valve V-220 until the flare is lit
+MP06,Do NOT open bypass B-14 during the test,Do not open bypass B-14 during the test,Do not open bypass B-14 during the test,Open bypass B-14 during the test
+MP07,ضغط التشغيل ٤٥ بار,Operating pressure 45 bar,Operating pressure 45 bar,Operating pressure 45 bar
+MP08,Replace seal on pump P-1204A,Replace seal on pump P-1204A,Replace seal on pump P-1204A,Replace seal on pump P-1204A

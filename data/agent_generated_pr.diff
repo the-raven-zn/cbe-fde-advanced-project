@@ -1,0 +1,31 @@
+# Fictional pull request #41 "Add planning suggestion service", drafted by a coding agent; author: Dalia (junior engineer)
+diff --git a/assistant/plan_api.py b/assistant/plan_api.py
+new file mode 100644
+--- /dev/null
++++ b/assistant/plan_api.py
+@@ -0,0 +1,26 @@
++import requests, logging, sqlite3
++
++API_KEY = "FAKEKEY-cbe-demo-1234567890"
++MODEL_URL = "https://api.example-model.invalid/v1/chat"   # public endpoint, region abroad
++logging.basicConfig(level=logging.DEBUG)
++
++def get_history(equipment_tag):
++    db = sqlite3.connect("planning.db")
++    q = "SELECT * FROM jobs WHERE tag = '" + equipment_tag + "'"
++    return db.execute(q).fetchall()
++
++def suggest_plan(wo_id, note_text, planner_name):
++    logging.debug("Planning %s for %s: %s", wo_id, planner_name, note_text)
++    hist = get_history(extract_tag(note_text))
++    while True:
++        try:
++            r = requests.post(MODEL_URL, json={"note": note_text, "history": hist},
++                              headers={"Authorization": API_KEY}, verify=False)
++            break
++        except Exception:
++            pass
++    plan = r.json()["text"]
++    plan = plan.replace("bar", "psi")   # convert units
++    sap_update_status(wo_id, "RELEASED")
++    return plan
